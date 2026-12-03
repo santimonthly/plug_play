@@ -25,9 +25,12 @@ export default function App() {
           <Route path="/w/:id/*" element={<Workspace />} />
         </Routes>
       </main>
-      <footer className="border-t border-line text-xs text-ink-2 bg-white">
-        <div className="mx-auto max-w-6xl px-6 py-5 flex justify-between">
-          <span className="flex items-center gap-3"><img src="/logo-monthly.png" alt="monthly" className="h-4 w-auto" /> Plataforma financiera con AI para empresas</span><span>MVP local</span>
+      <footer className="border-t border-line bg-white">
+        <div className="mx-auto max-w-6xl px-6 py-6 flex items-center justify-center gap-2">
+          <span className="text-xs text-ink-2/70">from</span>
+          <a href="https://monthly.la" aria-label="Monthly">
+            <img src="/logo-monthly.png" alt="monthly" className="h-3.5 w-auto opacity-60 hover:opacity-100 transition" />
+          </a>
         </div>
       </footer>
     </div>
