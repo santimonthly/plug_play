@@ -1,0 +1,1165 @@
+{
+ "accounts": [
+  {
+   "code": "401.01.01",
+   "name": "Ventas de productos (IVA 16%) - offline",
+   "section": "Ingreso",
+   "category": "Ingreso neto",
+   "concept": "Ventas de productos - offline"
+  },
+  {
+   "code": "401.04.01",
+   "name": "Ventas de productos (IVA 0%) - offline",
+   "section": "Ingreso",
+   "category": "Ingreso neto",
+   "concept": "Ventas de productos - offline"
+  },
+  {
+   "code": "401.04.02",
+   "name": "Ventas de productos (IVA 0%) - online",
+   "section": "Ingreso",
+   "category": "Ingreso neto",
+   "concept": "Ventas de productos - online"
+  },
+  {
+   "code": "403.01.01",
+   "name": "Otros ingresos",
+   "section": "Ingreso",
+   "category": "Ingreso neto",
+   "concept": "Otros ingresos"
+  },
+  {
+   "code": "401.32.01",
+   "name": "Ingresos por intereses por pago anticipado a proveedores",
+   "section": "Ingreso",
+   "category": "Ingreso neto",
+   "concept": "Otros ingresos"
+  },
+  {
+   "code": "501.03.01",
+   "name": "Costo de materias primas",
+   "section": "Costo",
+   "category": "Materias primas y producción",
+   "concept": "Costo de materias primas"
+  },
+  {
+   "code": "501.03.02",
+   "name": "Envios de proveedor",
+   "section": "Costo",
+   "category": "Materias primas y producción",
+   "concept": "Envíos de proveedor"
+  },
+  {
+   "code": "501.03.03",
+   "name": "Costo de embalaje",
+   "section": "Costo",
+   "category": "Materias primas y producción",
+   "concept": "Costo de embalaje"
+  },
+  {
+   "code": "501.03.04",
+   "name": "Costo de mermas",
+   "section": "Costo",
+   "category": "Materias primas y producción",
+   "concept": "Mermas y ajustes de inventarios"
+  },
+  {
+   "code": "501.03.05",
+   "name": "Costo de fabricación",
+   "section": "Costo",
+   "category": "Materias primas y producción",
+   "concept": "Costo de fabricación"
+  },
+  {
+   "code": "501.06.01",
+   "name": "Sueldos y salarios",
+   "section": "Costo",
+   "category": "Mano de Obra directa",
+   "concept": "Sueldos y salarios"
+  },
+  {
+   "code": "501.06.03",
+   "name": "Tiempos extras",
+   "section": "Costo",
+   "category": "Mano de Obra directa",
+   "concept": "Tiempos extras y estímulos"
+  },
+  {
+   "code": "501.06.06",
+   "name": "Vacaciones",
+   "section": "Costo",
+   "category": "Mano de Obra directa",
+   "concept": "Prestaciones"
+  },
+  {
+   "code": "501.06.07",
+   "name": "Prima vacacional",
+   "section": "Costo",
+   "category": "Mano de Obra directa",
+   "concept": "Prestaciones"
+  },
+  {
+   "code": "501.06.08",
+   "name": "Prima dominical",
+   "section": "Costo",
+   "category": "Mano de Obra directa",
+   "concept": "Prestaciones"
+  },
+  {
+   "code": "501.06.09",
+   "name": "Días festivos",
+   "section": "Costo",
+   "category": "Mano de Obra directa",
+   "concept": "Prestaciones"
+  },
+  {
+   "code": "501.06.10",
+   "name": "Gratificaciones",
+   "section": "Costo",
+   "category": "Mano de Obra directa",
+   "concept": "Prestaciones"
+  },
+  {
+   "code": "501.06.11",
+   "name": "Primas de antigüedad",
+   "section": "Costo",
+   "category": "Mano de Obra directa",
+   "concept": "Prestaciones"
+  },
+  {
+   "code": "501.06.12",
+   "name": "Aguinaldo",
+   "section": "Costo",
+   "category": "Mano de Obra directa",
+   "concept": "Prestaciones"
+  },
+  {
+   "code": "501.06.16",
+   "name": "Transporte",
+   "section": "Costo",
+   "category": "Mano de Obra directa",
+   "concept": "Prestaciones"
+  },
+  {
+   "code": "501.06.19",
+   "name": "Fondo de ahorro",
+   "section": "Costo",
+   "category": "Mano de Obra directa",
+   "concept": "Prestaciones"
+  },
+  {
+   "code": "501.06.22",
+   "name": "Estímulo al personal",
+   "section": "Costo",
+   "category": "Mano de Obra directa",
+   "concept": "Tiempos extras y estímulos"
+  },
+  {
+   "code": "501.06.26",
+   "name": "Cuotas al IMSS",
+   "section": "Costo",
+   "category": "Mano de Obra directa",
+   "concept": "Cuotas IMSS, Infonavit y SAR"
+  },
+  {
+   "code": "501.06.27",
+   "name": "Aportaciones al infonavit",
+   "section": "Costo",
+   "category": "Mano de Obra directa",
+   "concept": "Cuotas IMSS, Infonavit y SAR"
+  },
+  {
+   "code": "501.06.28",
+   "name": "Aportaciones al SAR",
+   "section": "Costo",
+   "category": "Mano de Obra directa",
+   "concept": "Cuotas IMSS, Infonavit y SAR"
+  },
+  {
+   "code": "501.06.29",
+   "name": "Impuesto estatal sobre nóminas",
+   "section": "Costo",
+   "category": "Mano de Obra directa",
+   "concept": "Impuesto estatal sobre nóminas"
+  },
+  {
+   "code": "501.08.05",
+   "name": "Ajustes de inventarios",
+   "section": "Costo",
+   "category": "Materias primas y producción",
+   "concept": "Mermas y ajustes de inventarios"
+  },
+  {
+   "code": "501.08.10",
+   "name": "Muestras y regalo de producto (Comercial Offline)",
+   "section": "Costo",
+   "category": "Materias primas y producción",
+   "concept": "Muestras y regalo - Comercial"
+  },
+  {
+   "code": "501.08.11",
+   "name": "Muestras y regalo de producto (Marketing)",
+   "section": "Costo",
+   "category": "Materias primas y producción",
+   "concept": "Muestras y regalo - Marketing"
+  },
+  {
+   "code": "501.08.12",
+   "name": "Muestras y regalo de producto (Administracion)",
+   "section": "Costo",
+   "category": "Materias primas y producción",
+   "concept": "Muestras y regalo - Administración"
+  },
+  {
+   "code": "501.08.13",
+   "name": "Muestras y regalo de producto (Comercial Online)",
+   "section": "Costo",
+   "category": "Materias primas y producción",
+   "concept": "Muestras y regalo - Comercial"
+  },
+  {
+   "code": "501.08.31",
+   "name": "Envios a cliente - offline",
+   "section": "Costo",
+   "category": "Logística a cliente",
+   "concept": "Envíos a cliente - offline"
+  },
+  {
+   "code": "501.08.32",
+   "name": "Envios a cliente - online",
+   "section": "Costo",
+   "category": "Logística a cliente",
+   "concept": "Envíos a cliente - online"
+  },
+  {
+   "code": "402.01.01",
+   "name": "Descuentos condiciones comerciales",
+   "section": "Costo",
+   "category": "Devoluciones y descuentos",
+   "concept": "Descuentos condiciones comerciales"
+  },
+  {
+   "code": "402.01.02",
+   "name": "Descuentos mermas",
+   "section": "Costo",
+   "category": "Devoluciones y descuentos",
+   "concept": "Descuentos mermas"
+  },
+  {
+   "code": "402.01.03",
+   "name": "Descuentos promociones",
+   "section": "Costo",
+   "category": "Devoluciones y descuentos",
+   "concept": "Descuentos promociones"
+  },
+  {
+   "code": "402.01.04",
+   "name": "Descuentos multas y recargos de entregas (fill rate)",
+   "section": "Costo",
+   "category": "Devoluciones y descuentos",
+   "concept": "Descuentos multas y recargos (fill rate)"
+  },
+  {
+   "code": "402.01.05",
+   "name": "Descuentos entregas directas",
+   "section": "Costo",
+   "category": "Devoluciones y descuentos",
+   "concept": "Descuentos entregas directas"
+  },
+  {
+   "code": "402.02.01",
+   "name": "Devoluciones de venta",
+   "section": "Costo",
+   "category": "Devoluciones y descuentos",
+   "concept": "Devoluciones de venta"
+  },
+  {
+   "code": "402.02.03",
+   "name": "Devoluciones por refacturacion",
+   "section": "Costo",
+   "category": "Devoluciones y descuentos",
+   "concept": "Devoluciones por refacturación"
+  },
+  {
+   "code": "402.09.01",
+   "name": "Provisión descuentos condiciones comerciales (no fiscal)",
+   "section": "Costo",
+   "category": "Devoluciones y descuentos",
+   "concept": "Descuentos condiciones comerciales"
+  },
+  {
+   "code": "402.09.02",
+   "name": "Provisión descuentos mermas (no fiscal)",
+   "section": "Costo",
+   "category": "Devoluciones y descuentos",
+   "concept": "Descuentos mermas"
+  },
+  {
+   "code": "402.09.03",
+   "name": "Provisión descuentos promociones (no fiscal)",
+   "section": "Costo",
+   "category": "Devoluciones y descuentos",
+   "concept": "Descuentos promociones"
+  },
+  {
+   "code": "402.09.04",
+   "name": "Provisión descuentos logísticos (no fiscal)",
+   "section": "Costo",
+   "category": "Devoluciones y descuentos",
+   "concept": "Descuentos entregas directas"
+  },
+  {
+   "code": "501.08.14",
+   "name": "Muestras y regalo de producto (Patrocinios)",
+   "section": "Costo",
+   "category": "Materias primas y producción",
+   "concept": "Muestras y regalo - Comercial"
+  },
+  {
+   "code": "501.08.15",
+   "name": "Muestras y regalo de producto (Degustaciones)",
+   "section": "Costo",
+   "category": "Materias primas y producción",
+   "concept": "Muestras y regalo - Comercial"
+  },
+  {
+   "code": "601.01.01",
+   "name": "Sueldos y salarios",
+   "section": "Gasto",
+   "category": "Nómina y prestaciones",
+   "concept": "Sueldos y salarios"
+  },
+  {
+   "code": "601.03.01",
+   "name": "Tiempos extras",
+   "section": "Gasto",
+   "category": "Nómina y prestaciones",
+   "concept": "Tiempos extras"
+  },
+  {
+   "code": "601.06.01",
+   "name": "Vacaciones",
+   "section": "Gasto",
+   "category": "Nómina y prestaciones",
+   "concept": "Prestaciones"
+  },
+  {
+   "code": "601.07.01",
+   "name": "Prima vacacional",
+   "section": "Gasto",
+   "category": "Nómina y prestaciones",
+   "concept": "Prestaciones"
+  },
+  {
+   "code": "601.08.01",
+   "name": "Prima dominical",
+   "section": "Gasto",
+   "category": "Nómina y prestaciones",
+   "concept": "Prestaciones"
+  },
+  {
+   "code": "601.09.01",
+   "name": "Días festivos",
+   "section": "Gasto",
+   "category": "Nómina y prestaciones",
+   "concept": "Prestaciones"
+  },
+  {
+   "code": "601.10.01",
+   "name": "Gratificaciones",
+   "section": "Gasto",
+   "category": "Nómina y prestaciones",
+   "concept": "Prestaciones"
+  },
+  {
+   "code": "601.11.01",
+   "name": "Primas de antigüedad",
+   "section": "Gasto",
+   "category": "Nómina y prestaciones",
+   "concept": "Prestaciones"
+  },
+  {
+   "code": "601.12.01",
+   "name": "Aguinaldo",
+   "section": "Gasto",
+   "category": "Nómina y prestaciones",
+   "concept": "Prestaciones"
+  },
+  {
+   "code": "601.16.01",
+   "name": "Transporte",
+   "section": "Gasto",
+   "category": "Nómina y prestaciones",
+   "concept": "Prestaciones"
+  },
+  {
+   "code": "601.17.01",
+   "name": "Servicio médico",
+   "section": "Gasto",
+   "category": "Nómina y prestaciones",
+   "concept": "Prestaciones"
+  },
+  {
+   "code": "601.19.01",
+   "name": "Fondo de ahorro",
+   "section": "Gasto",
+   "category": "Nómina y prestaciones",
+   "concept": "Prestaciones"
+  },
+  {
+   "code": "601.25.01",
+   "name": "Otras prestaciones al personal",
+   "section": "Gasto",
+   "category": "Nómina y prestaciones",
+   "concept": "Prestaciones"
+  },
+  {
+   "code": "601.26.01",
+   "name": "Cuotas al IMSS",
+   "section": "Gasto",
+   "category": "Cargas sociales e impuestos",
+   "concept": "Cuotas IMSS, Infonavit y SAR"
+  },
+  {
+   "code": "601.27.01",
+   "name": "Aportaciones al infonavit",
+   "section": "Gasto",
+   "category": "Cargas sociales e impuestos",
+   "concept": "Cuotas IMSS, Infonavit y SAR"
+  },
+  {
+   "code": "601.28.01",
+   "name": "Aportaciones al SAR",
+   "section": "Gasto",
+   "category": "Cargas sociales e impuestos",
+   "concept": "Cuotas IMSS, Infonavit y SAR"
+  },
+  {
+   "code": "601.29.01",
+   "name": "Impuesto estatal sobre nóminas",
+   "section": "Gasto",
+   "category": "Cargas sociales e impuestos",
+   "concept": "Impuesto estatal sobre nóminas"
+  },
+  {
+   "code": "601.30.02",
+   "name": "Capacitación al personal",
+   "section": "Gasto",
+   "category": "Nómina y prestaciones",
+   "concept": "Capacitación y reclutamiento"
+  },
+  {
+   "code": "601.45.01",
+   "name": "Arrendamiento a personas físicas residentes nacionales",
+   "section": "Gasto",
+   "category": "Servicios, instalaciones y honorarios",
+   "concept": "Arrendamiento"
+  },
+  {
+   "code": "601.46.01",
+   "name": "Arrendamiento a personas morales residentes nacionales",
+   "section": "Gasto",
+   "category": "Servicios, instalaciones y honorarios",
+   "concept": "Arrendamiento"
+  },
+  {
+   "code": "601.56.01",
+   "name": "Mantenimiento y conservación",
+   "section": "Gasto",
+   "category": "Servicios, instalaciones y honorarios",
+   "concept": "Mantenimiento, limpieza y vigilancia"
+  },
+  {
+   "code": "601.58.01",
+   "name": "Otros impuestos y derechos",
+   "section": "Gasto",
+   "category": "Cargas sociales e impuestos",
+   "concept": "Recargos fiscales e impuestos"
+  },
+  {
+   "code": "601.59.01",
+   "name": "Recargos fiscales",
+   "section": "Gasto",
+   "category": "Cargas sociales e impuestos",
+   "concept": "Recargos fiscales e impuestos"
+  },
+  {
+   "code": "601.72.01",
+   "name": "Fletes y acarreos",
+   "section": "Gasto",
+   "category": "Ventas, marketing y logística",
+   "concept": "Fletes y gastos logísticos varios"
+  },
+  {
+   "code": "601.72.02",
+   "name": "Gastos logisticos varios",
+   "section": "Gasto",
+   "category": "Ventas, marketing y logística",
+   "concept": "Fletes y gastos logísticos varios"
+  },
+  {
+   "code": "601.74.01",
+   "name": "Comisiones sobre ventas",
+   "section": "Gasto",
+   "category": "Ventas, marketing y logística",
+   "concept": "Comisiones sobre ventas y por tarjetas"
+  },
+  {
+   "code": "601.74.02",
+   "name": "Costos de venta atribuidos a clientes",
+   "section": "Gasto",
+   "category": "Ventas, marketing y logística",
+   "concept": "Portales y costos atribuidos a clientes"
+  },
+  {
+   "code": "601.74.03",
+   "name": "Portales de clientes",
+   "section": "Gasto",
+   "category": "Ventas, marketing y logística",
+   "concept": "Portales y costos atribuidos a clientes"
+  },
+  {
+   "code": "601.75.01",
+   "name": "Comisiones por tarjetas de crédito",
+   "section": "Gasto",
+   "category": "Ventas, marketing y logística",
+   "concept": "Comisiones sobre ventas y por tarjetas"
+  },
+  {
+   "code": "601.83.01",
+   "name": "Gastos no deducibles (sin requisitos fiscales)",
+   "section": "Gasto",
+   "category": "Otros gastos",
+   "concept": "Gastos no deducibles"
+  },
+  {
+   "code": "601.84.01",
+   "name": "Other overheads",
+   "section": "Gasto",
+   "category": "Otros gastos",
+   "concept": "Otros gastos generales (overheads, eventos, saldos iniciales)"
+  },
+  {
+   "code": "601.84.02",
+   "name": "Activos fijos menores",
+   "section": "Gasto",
+   "category": "Otros gastos",
+   "concept": "Activos fijos menores"
+  },
+  {
+   "code": "601.84.03",
+   "name": "Otros gastos de fabricación",
+   "section": "Gasto",
+   "category": "Otros gastos",
+   "concept": "Otros gastos de fabricación"
+  },
+  {
+   "code": "601.84.10",
+   "name": "Saldos Iniciales",
+   "section": "Gasto",
+   "category": "Otros gastos",
+   "concept": "Otros gastos generales (overheads, eventos, saldos iniciales)"
+  },
+  {
+   "code": "601.84.11",
+   "name": "Eventos internos de la compañia",
+   "section": "Gasto",
+   "category": "Otros gastos",
+   "concept": "Otros gastos generales (overheads, eventos, saldos iniciales)"
+  },
+  {
+   "code": "602.48.01",
+   "name": "Combustibles y lubricantes",
+   "section": "Gasto",
+   "category": "Ventas, marketing y logística",
+   "concept": "Viáticos, viajes y combustibles"
+  },
+  {
+   "code": "602.49.01",
+   "name": "Viáticos y gastos de viaje",
+   "section": "Gasto",
+   "category": "Ventas, marketing y logística",
+   "concept": "Viáticos, viajes y combustibles"
+  },
+  {
+   "code": "602.61.01",
+   "name": "Publicidad digital",
+   "section": "Gasto",
+   "category": "Ventas, marketing y logística",
+   "concept": "Publicidad digital"
+  },
+  {
+   "code": "602.61.02",
+   "name": "Publicidad y/o inversion en punto de venta",
+   "section": "Gasto",
+   "category": "Ventas, marketing y logística",
+   "concept": "Punto de venta, promotoría y degustaciones"
+  },
+  {
+   "code": "602.61.03",
+   "name": "Publicidad externa",
+   "section": "Gasto",
+   "category": "Ventas, marketing y logística",
+   "concept": "Publicidad externa"
+  },
+  {
+   "code": "602.61.04",
+   "name": "Produccion de campañas",
+   "section": "Gasto",
+   "category": "Ventas, marketing y logística",
+   "concept": "Producción de campañas, eventos y expos"
+  },
+  {
+   "code": "602.61.05",
+   "name": "Produccion de eventos",
+   "section": "Gasto",
+   "category": "Ventas, marketing y logística",
+   "concept": "Producción de campañas, eventos y expos"
+  },
+  {
+   "code": "602.61.06",
+   "name": "Expos",
+   "section": "Gasto",
+   "category": "Ventas, marketing y logística",
+   "concept": "Producción de campañas, eventos y expos"
+  },
+  {
+   "code": "602.61.07",
+   "name": "Material promocional",
+   "section": "Gasto",
+   "category": "Ventas, marketing y logística",
+   "concept": "Material promocional"
+  },
+  {
+   "code": "602.61.08",
+   "name": "Degustaciones",
+   "section": "Gasto",
+   "category": "Ventas, marketing y logística",
+   "concept": "Punto de venta, promotoría y degustaciones"
+  },
+  {
+   "code": "602.61.09",
+   "name": "Promotoría de agencia",
+   "section": "Gasto",
+   "category": "Ventas, marketing y logística",
+   "concept": "Punto de venta, promotoría y degustaciones"
+  },
+  {
+   "code": "603.34.01",
+   "name": "Honorarios a personas físicas residentes nacionales",
+   "section": "Gasto",
+   "category": "Servicios, instalaciones y honorarios",
+   "concept": "Honorarios nacionales (físicas y morales)"
+  },
+  {
+   "code": "603.35.01",
+   "name": "Honorarios a personas físicas residentes nacionales partes relacionadas",
+   "section": "Gasto",
+   "category": "Servicios, instalaciones y honorarios",
+   "concept": "Honorarios partes relacionadas"
+  },
+  {
+   "code": "603.36.01",
+   "name": "Honorarios a personas físicas residentes del extranjero",
+   "section": "Gasto",
+   "category": "Servicios, instalaciones y honorarios",
+   "concept": "Honorarios residentes del extranjero"
+  },
+  {
+   "code": "603.38.01",
+   "name": "Honorarios a personas morales residentes nacionales",
+   "section": "Gasto",
+   "category": "Servicios, instalaciones y honorarios",
+   "concept": "Honorarios nacionales (físicas y morales)"
+  },
+  {
+   "code": "603.40.01",
+   "name": "Honorarios a personas morales residentes del extranjero",
+   "section": "Gasto",
+   "category": "Servicios, instalaciones y honorarios",
+   "concept": "Honorarios residentes del extranjero"
+  },
+  {
+   "code": "603.50.01",
+   "name": "Teléfono, internet",
+   "section": "Gasto",
+   "category": "Servicios, instalaciones y honorarios",
+   "concept": "Teléfono, internet, agua y energía"
+  },
+  {
+   "code": "603.51.01",
+   "name": "Agua potable (SIAPA)",
+   "section": "Gasto",
+   "category": "Servicios, instalaciones y honorarios",
+   "concept": "Teléfono, internet, agua y energía"
+  },
+  {
+   "code": "603.51.02",
+   "name": "Agua de consumo",
+   "section": "Gasto",
+   "category": "Servicios, instalaciones y honorarios",
+   "concept": "Teléfono, internet, agua y energía"
+  },
+  {
+   "code": "603.52.01",
+   "name": "Energía eléctrica",
+   "section": "Gasto",
+   "category": "Servicios, instalaciones y honorarios",
+   "concept": "Teléfono, internet, agua y energía"
+  },
+  {
+   "code": "603.53.01",
+   "name": "Vigilancia y seguridad",
+   "section": "Gasto",
+   "category": "Servicios, instalaciones y honorarios",
+   "concept": "Mantenimiento, limpieza y vigilancia"
+  },
+  {
+   "code": "603.54.01",
+   "name": "Limpieza",
+   "section": "Gasto",
+   "category": "Servicios, instalaciones y honorarios",
+   "concept": "Mantenimiento, limpieza y vigilancia"
+  },
+  {
+   "code": "603.55.01",
+   "name": "Papelería y artículos de oficina",
+   "section": "Gasto",
+   "category": "Servicios, instalaciones y honorarios",
+   "concept": "Papelería, cuotas y suscripciones"
+  },
+  {
+   "code": "603.57.01",
+   "name": "Seguros y fianzas",
+   "section": "Gasto",
+   "category": "Servicios, instalaciones y honorarios",
+   "concept": "Seguros y fianzas"
+  },
+  {
+   "code": "603.60.01",
+   "name": "Cuotas y suscripciones",
+   "section": "Gasto",
+   "category": "Servicios, instalaciones y honorarios",
+   "concept": "Papelería, cuotas y suscripciones"
+  },
+  {
+   "code": "603.62.01",
+   "name": "Capacitación al personal",
+   "section": "Gasto",
+   "category": "Nómina y prestaciones",
+   "concept": "Capacitación y reclutamiento"
+  },
+  {
+   "code": "603.62.02",
+   "name": "Reclutamiento y seleccion",
+   "section": "Gasto",
+   "category": "Nómina y prestaciones",
+   "concept": "Capacitación y reclutamiento"
+  },
+  {
+   "code": "603.64.01",
+   "name": "Asistencia técnica",
+   "section": "Gasto",
+   "category": "Servicios, instalaciones y honorarios",
+   "concept": "Asistencia técnica"
+  },
+  {
+   "code": "603.77.01",
+   "name": "Uniformes",
+   "section": "Gasto",
+   "category": "Nómina y prestaciones",
+   "concept": "Uniformes"
+  },
+  {
+   "code": "601.84.12",
+   "name": "Análisis de laboratorio  Control de calidad",
+   "section": "Gasto",
+   "category": "Otros gastos",
+   "concept": "Análisis de laboratorio - Control de calidad"
+  },
+  {
+   "code": "601.84.13",
+   "name": "Benchmarking de producto  muestras de mercado",
+   "section": "Gasto",
+   "category": "Otros gastos",
+   "concept": "Benchmarking de producto"
+  },
+  {
+   "code": "601.84.14",
+   "name": "Consejo de administración",
+   "section": "Gasto",
+   "category": "Otros gastos",
+   "concept": "Consejo de administración"
+  },
+  {
+   "code": "601.72.03",
+   "name": "Descuentos logisticos facturados por clientes",
+   "section": "Gasto",
+   "category": "Ventas, marketing y logística",
+   "concept": "Fletes y gastos logísticos varios"
+  },
+  {
+   "code": "601.72.04",
+   "name": "Cobros por destruccion de mermas facturados por clientes",
+   "section": "Gasto",
+   "category": "Ventas, marketing y logística",
+   "concept": "Fletes y gastos logísticos varios"
+  },
+  {
+   "code": "602.84.05",
+   "name": "Fill rate facturado por clientes",
+   "section": "Gasto",
+   "category": "Ventas, marketing y logística",
+   "concept": "Punto de venta, promotoría y degustaciones"
+  },
+  {
+   "code": "613.02.01",
+   "name": "Depreciación de maquinaria y equipo",
+   "section": "Otras",
+   "category": "Depreciación y amortización",
+   "concept": "Depreciación de maquinaria y equipo"
+  },
+  {
+   "code": "613.04.01",
+   "name": "Depreciación de mobiliario y equipo de oficina",
+   "section": "Otras",
+   "category": "Depreciación y amortización",
+   "concept": "Depreciación de mobiliario y equipo de oficina"
+  },
+  {
+   "code": "613.05.01",
+   "name": "Depreciación de equipo de cómputo",
+   "section": "Otras",
+   "category": "Depreciación y amortización",
+   "concept": "Depreciación de equipo de cómputo"
+  },
+  {
+   "code": "613.16.01",
+   "name": "Depreciación de maquinaria y equipo de generación de energía de fuentes renovables o de sistemas de cogeneración de electricidad eficiente",
+   "section": "Otras",
+   "category": "Depreciación y amortización",
+   "concept": "Depreciación de maquinaria y equipo de generación de energía de fuentes renovables o de sistemas de cogeneración de electricidad eficiente"
+  },
+  {
+   "code": "613.17.01",
+   "name": "Depreciación de adaptaciones y mejoras",
+   "section": "Otras",
+   "category": "Depreciación y amortización",
+   "concept": "Depreciación de adaptaciones y mejoras"
+  },
+  {
+   "code": "701.01.01",
+   "name": "Pérdida cambiaria",
+   "section": "Otras",
+   "category": "Fluctuación Cambiaria",
+   "concept": "Pérdida cambiaria"
+  },
+  {
+   "code": "701.04.02",
+   "name": "Intereses creditos simples",
+   "section": "Otras",
+   "category": "Gasto financiero",
+   "concept": "Intereses creditos simples"
+  },
+  {
+   "code": "701.04.03",
+   "name": "Intereses creditos revolventes",
+   "section": "Otras",
+   "category": "Gasto financiero",
+   "concept": "Intereses creditos revolventes"
+  },
+  {
+   "code": "701.04.04",
+   "name": "Gastos financieros factoraje",
+   "section": "Otras",
+   "category": "Otros Ingresos/Gastos",
+   "concept": "Gastos financieros factoraje"
+  },
+  {
+   "code": "701.10.01",
+   "name": "Comisiones bancarias",
+   "section": "Otras",
+   "category": "Otros Ingresos/Gastos",
+   "concept": "Comisiones bancarias"
+  },
+  {
+   "code": "702.01.01",
+   "name": "Utilidad cambiaria",
+   "section": "Otras",
+   "category": "Fluctuación Cambiaria",
+   "concept": "Utilidad cambiaria"
+  },
+  {
+   "code": "703.21.01",
+   "name": "Otros gastos",
+   "section": "Otras",
+   "category": "Otros Ingresos/Gastos",
+   "concept": "Otros gastos"
+  },
+  {
+   "code": "704.21.01",
+   "name": "Ingresos por estimulos fiscales",
+   "section": "Otras",
+   "category": "Otros Ingresos/Gastos",
+   "concept": "Ingresos por estimulos fiscales"
+  },
+  {
+   "code": "704.23.01",
+   "name": "Otros productos",
+   "section": "Otras",
+   "category": "Otros Ingresos/Gastos",
+   "concept": "Otros productos"
+  },
+  {
+   "code": "702.02.01",
+   "name": "Intereses ganados bancarios",
+   "section": "Otras",
+   "category": "Gasto financiero",
+   "concept": "Intereses ganados bancarios"
+  },
+  {
+   "code": "701.04.01",
+   "name": "Interes a cargo bancario nacional",
+   "section": "Otras",
+   "category": "Gasto financiero",
+   "concept": "Interes a cargo bancario nacional"
+  },
+  {
+   "code": "701.08.01",
+   "name": "Intereses a cargo de personas morales nacional",
+   "section": "Otras",
+   "category": "Gasto financiero",
+   "concept": "Intereses a cargo de personas morales nacional"
+  },
+  {
+   "code": "703.21.02",
+   "name": "Diferencias por redondeo en cobranza",
+   "section": "Otras",
+   "category": "Otros Ingresos/Gastos",
+   "concept": "Diferencias por redondeo en cobranza"
+  },
+  {
+   "code": "999000002",
+   "name": "Cash Difference Loss",
+   "section": "Otras",
+   "category": "Otros Ingresos/Gastos",
+   "concept": "Cash Difference Loss"
+  },
+  {
+   "code": "899.01.01",
+   "name": "Otras cuentas de orden",
+   "section": "Pasivo",
+   "category": "Utilidades Retenidas",
+   "concept": ""
+  },
+  {
+   "code": "899.01.99",
+   "name": "Taxable Cash Flow Tax Basis",
+   "section": "Pasivo",
+   "category": "Utilidades Retenidas",
+   "concept": ""
+  }
+ ],
+ "groups": [
+  {
+   "prefix": "101",
+   "name": "Caja",
+   "category": "Caja Chica"
+  },
+  {
+   "prefix": "102",
+   "name": "Bancos",
+   "category": "Bancos"
+  },
+  {
+   "prefix": "103",
+   "name": "Inversiones",
+   "category": "Inversiones Temporales"
+  },
+  {
+   "prefix": "104",
+   "name": "Otros equivalentes de efectivo (plataformas de cobro)",
+   "category": "Inversiones Temporales"
+  },
+  {
+   "prefix": "105",
+   "name": "Clientes",
+   "category": "Clientes"
+  },
+  {
+   "prefix": "107",
+   "name": "Deudores diversos",
+   "category": "Cuentas por Cobrar"
+  },
+  {
+   "prefix": "113",
+   "name": "Impuestos a favor",
+   "category": "Impuestos por Cobrar"
+  },
+  {
+   "prefix": "114",
+   "name": "Pagos provisionales",
+   "category": "Cuentas por Cobrar"
+  },
+  {
+   "prefix": "115",
+   "name": "Inventarios",
+   "category": "Inventario"
+  },
+  {
+   "prefix": "118",
+   "name": "IVA acreditable pagado",
+   "category": "Impuestos por Cobrar"
+  },
+  {
+   "prefix": "119",
+   "name": "IVA acreditable pendiente de pago",
+   "category": "Impuestos por Cobrar"
+  },
+  {
+   "prefix": "120",
+   "name": "Anticipos a proveedores",
+   "category": "Pagos Anticipados"
+  },
+  {
+   "prefix": "153",
+   "name": "Maquinaria y equipo",
+   "category": "Activo Fijo"
+  },
+  {
+   "prefix": "155",
+   "name": "Mobiliario y equipo de oficina",
+   "category": "Activo Fijo"
+  },
+  {
+   "prefix": "156",
+   "name": "Equipo de cómputo",
+   "category": "Activo Fijo"
+  },
+  {
+   "prefix": "164",
+   "name": "Troqueles, moldes, matrices y herramental",
+   "category": "Activo Fijo"
+  },
+  {
+   "prefix": "168",
+   "name": "Maquinaria y equipo de energía renovable",
+   "category": "Activo Fijo"
+  },
+  {
+   "prefix": "169",
+   "name": "Otra maquinaria y equipo",
+   "category": "Activo Fijo"
+  },
+  {
+   "prefix": "170",
+   "name": "Adaptaciones y mejoras",
+   "category": "Activo Fijo"
+  },
+  {
+   "prefix": "171",
+   "name": "Depreciación acumulada",
+   "category": "Depreciación Acumulada"
+  },
+  {
+   "prefix": "173",
+   "name": "Gastos diferidos",
+   "category": "Otros Activos LP"
+  },
+  {
+   "prefix": "183",
+   "name": "Amortización acumulada",
+   "category": "Amortización Acumulada"
+  },
+  {
+   "prefix": "184",
+   "name": "Depósitos en garantía",
+   "category": "Otros Activos LP"
+  },
+  {
+   "prefix": "108",
+   "name": "Estimación de cuentas incobrables",
+   "category": "Clientes"
+  },
+  {
+   "prefix": "109",
+   "name": "Pagos anticipados",
+   "category": "Pagos Anticipados"
+  },
+  {
+   "prefix": "201",
+   "name": "Proveedores",
+   "category": "Proveedores"
+  },
+  {
+   "prefix": "202",
+   "name": "Factoraje financiero",
+   "category": "Cuentas por Pagar"
+  },
+  {
+   "prefix": "204",
+   "name": "Tarjetas de crédito y créditos revolventes",
+   "category": "Deuda Corto Plazo"
+  },
+  {
+   "prefix": "205",
+   "name": "Acreedores diversos",
+   "category": "Cuentas por Pagar"
+  },
+  {
+   "prefix": "208",
+   "name": "IVA trasladado cobrado",
+   "category": "Impuestos por Pagar"
+  },
+  {
+   "prefix": "209",
+   "name": "IVA trasladado no cobrado",
+   "category": "Impuestos por Pagar"
+  },
+  {
+   "prefix": "210",
+   "name": "Provisiones de sueldos y salarios",
+   "category": "Cuentas por Pagar"
+  },
+  {
+   "prefix": "211",
+   "name": "Provisiones de seguridad social",
+   "category": "Cuentas por Pagar"
+  },
+  {
+   "prefix": "213",
+   "name": "Impuestos por pagar",
+   "category": "Impuestos por Pagar"
+  },
+  {
+   "prefix": "216",
+   "name": "Impuestos retenidos por pagar",
+   "category": "Impuestos por Pagar"
+  },
+  {
+   "prefix": "217",
+   "name": "Pagos hechos por terceros",
+   "category": "Cuentas por Pagar"
+  },
+  {
+   "prefix": "252",
+   "name": "Créditos bancarios a largo plazo",
+   "category": "Deuda Largo Plazo"
+  },
+  {
+   "prefix": "253",
+   "name": "Otros pasivos a largo plazo",
+   "category": "Otros Pasivos LP"
+  },
+  {
+   "prefix": "301",
+   "name": "Aportaciones para futuros aumentos de capital",
+   "category": "Capital de Accionistas"
+  },
+  {
+   "prefix": "304",
+   "name": "Resultados de ejercicios anteriores",
+   "category": "Utilidades Retenidas"
+  }
+ ]
+}

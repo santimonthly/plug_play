@@ -1,0 +1,103 @@
+# Monthly plug & play — MVP
+
+Una empresa encuentra su perfil, lo reclama, sube sus libros contables y obtiene su
+modelo financiero Monthly (estado de resultados, balance, flujo e indicadores) después de pagar.
+
+```
+Perfil → Reclamar → Subir libros → Balanza y validación → Mapeo → Adelanto → Pago → Plataforma
+```
+
+## Correr en local
+
+Requisitos: Python 3.11+ y Node 20+.
+
+```bash
+# 1. Motor (API) — terminal 1
+cd engine
+python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+uvicorn app.main:app --reload --port 8000
+
+# 2. Web — terminal 2
+cd web
+npm install
+npm run dev        # http://localhost:5173
+```
+
+Para probar: busca "Come Verde", reclama el perfil y sube el libro mayor de Odoo.
+Si subes solo 2026, el balance arranca en cero: sube también la historia (ver abajo)
+o una balanza de saldos iniciales.
+
+## Cómo está armado
+
+| Paso | Dónde | IA |
+|---|---|---|
+| Leer libro mayor de Odoo (CSV/XLSX) | `engine/app/ledger.py` | No |
+| Balanza mensual + validaciones de cuadre | `engine/app/trial_balance.py` | No |
+| Mapeo de cuentas al Input | `engine/app/mapping.py` | Opcional (agente) |
+| Modelo: ER, balance, flujo, KPIs | `engine/app/model.py` | No |
+| Exportar el Input para el Excel | `engine/app/export.py` | No |
+| API | `engine/app/main.py` | — |
+| Web | `web/src/` | — |
+
+**Regla:** la IA interpreta y mapea; las sumas y los cálculos son código.
+
+### Mapeo
+
+Para cada cuenta, en orden:
+1. **Memoria**: mapeos que ya hicieron los financieros (`engine/seed/mapping_library.json`,
+   sacado del Input de Come Verde) + lo que confirman los clientes (`storage/library_learned.json`).
+2. **Reglas del código agrupador SAT** (Odoo México lo usa).
+3. **Parecido de nombre** contra la memoria.
+4. **Agente** (si `MONTHLY_AGENT_URL` está configurado) para lo dudoso. Contrato en
+   [`docs/contrato-agente.md`](docs/contrato-agente.md).
+
+Debajo de 80% de confianza, la cuenta va a la cola de confirmación del cliente.
+
+Prueba con Come Verde, **solo con reglas** (sin memoria): 237 de 243 cuentas iguales a
+como las mapearon los financieros; 39 van a revisión; 2 se van con confianza alta pero
+distinto (factoraje y comisiones bancarias → el motor dice "Gasto financiero", los
+financieros pusieron "Otros Ingresos/Gastos").
+
+### Verificación contra el Excel
+
+`engine/tests/test_comeverde.py` compara el motor contra la hoja **Cálculos** de
+Come Verde a oct-26: resumen del ER, balance, flujo (operación, inversión,
+financiamiento, libre) y KPIs (LTM, días clientes/inventario/proveedores, ciclo de
+conversión, liquidez, deuda neta/EBITDA, cobertura, ROE, ROA, NOPAT, runway).
+Todo coincide.
+
+Los archivos del cliente **no** van en el repo. Para correr la prueba:
+
+```bash
+cd engine
+python scripts/consolidado_a_mayor.py <Consolidado.csv> <carpeta>/historico_2024_2025.csv
+cp <Libro_Mayor_2026.csv> <carpeta>/Grupo_Comeverde-Archivo_de_Trabajo_Oct26Libro_Mayor_Ene-Oct_2026.csv
+MONTHLY_FIXTURES=<carpeta> pytest
+```
+
+Notas que salieron al replicar el Excel:
+- **FCF LTM**: mes a mes el Excel calcula flujo libre = operación − capex, pero el
+  "FCF LTM" suma el flujo de efectivo total. El motor usa operación − capex en ambos.
+- **Días inventario** se calcula contra ingreso promedio (no contra costo), igual que el Excel.
+- La línea revolvente de Santander (202.01.02) está mapeada a "Cuentas por Pagar",
+  no a deuda; por eso Deuda neta / EBITDA sale negativa.
+
+## Directorio de empresas
+
+`engine/seed/companies.json` trae perfiles demo. Para cargar el DENUE (INEGI):
+
+```bash
+python engine/scripts/import_denue.py denue.csv --min-personal "11 a 30 personas"
+```
+
+Escribe `engine/storage/companies.json`. Solo datos públicos del establecimiento.
+
+## Lo que falta para producción
+
+- Supabase: auth, storage privado para libros y tablas (`supabase/migrations/0001_init.sql`).
+- Pago real (Stripe / Mercado Pago) en `POST /checkout`.
+- Verificación del reclamo (correo con dominio de la empresa o revisión manual).
+- Más formatos de libros (CONTPAQi, Aspel, XML del SAT).
+- Benchmarks anónimos por giro en el perfil público.
+- Correos de "reclama tu perfil" desde un dominio aparte de monthly.la.

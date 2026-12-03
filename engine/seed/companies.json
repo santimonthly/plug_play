@@ -1,0 +1,10 @@
+[
+ {"slug":"grupo-come-verde","name":"Grupo Come Verde","legal_name":"","industry":"Elaboración y venta de alimentos","city":"","state":"Jalisco","size":"51 a 100 personas","website":"","source":"Demo (cliente Monthly)","founded":""},
+ {"slug":"panaderia-la-espiga-demo","name":"Panadería La Espiga (demo)","legal_name":"","industry":"Panificación","city":"Monterrey","state":"Nuevo León","size":"11 a 30 personas","website":"laespiga-demo.mx","source":"Demo","founded":""},
+ {"slug":"transportes-norte-demo","name":"Transportes del Norte (demo)","legal_name":"","industry":"Autotransporte de carga","city":"Saltillo","state":"Coahuila","size":"101 a 250 personas","website":"transnorte-demo.mx","source":"Demo","founded":""},
+ {"slug":"clinica-dental-sonrie-demo","name":"Clínica Dental Sonríe (demo)","legal_name":"","industry":"Consultorios dentales","city":"Guadalajara","state":"Jalisco","size":"6 a 10 personas","website":"sonrie-demo.mx","source":"Demo","founded":""},
+ {"slug":"ferreteria-el-tornillo-demo","name":"Ferretería El Tornillo (demo)","legal_name":"","industry":"Comercio al por menor de ferretería","city":"Puebla","state":"Puebla","size":"11 a 30 personas","website":"","source":"Demo","founded":""},
+ {"slug":"software-andino-demo","name":"Software Andino (demo)","legal_name":"","industry":"Desarrollo de software","city":"Ciudad de México","state":"Ciudad de México","size":"31 a 50 personas","website":"andino-demo.mx","source":"Demo","founded":""},
+ {"slug":"cafe-altura-demo","name":"Café Altura (demo)","legal_name":"","industry":"Tostado y venta de café","city":"Xalapa","state":"Veracruz","size":"11 a 30 personas","website":"cafealtura-demo.mx","source":"Demo","founded":""},
+ {"slug":"textiles-del-bajio-demo","name":"Textiles del Bajío (demo)","legal_name":"","industry":"Fabricación de prendas de vestir","city":"León","state":"Guanajuato","size":"101 a 250 personas","website":"","source":"Demo","founded":""}
+]

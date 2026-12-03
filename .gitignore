@@ -1,0 +1,12 @@
+node_modules/
+dist/
+__pycache__/
+.pytest_cache/
+.venv/
+engine/storage/
+*.tmp
+.env
+# Archivos de clientes: nunca al repo
+data/
+fixtures/
+*.xlsx

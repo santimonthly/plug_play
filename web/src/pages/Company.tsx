@@ -1,0 +1,51 @@
+import { useEffect, useState } from 'react'
+import { Link, useParams } from 'react-router-dom'
+import { api, type Company as C } from '../api'
+
+const Row = ({ k, v }: { k: string; v?: string }) => (
+  <div className="flex justify-between gap-6 py-2 border-b border-line last:border-0 text-sm">
+    <span className="text-ink-2">{k}</span><span className="text-right">{v || '—'}</span>
+  </div>
+)
+
+export default function Company() {
+  const { slug = '' } = useParams()
+  const [c, setC] = useState<C | null>(null)
+  const [err, setErr] = useState('')
+  useEffect(() => { api.company(slug).then(setC).catch((e) => setErr(e.message)) }, [slug])
+  if (err) return <div className="mx-auto max-w-3xl px-6 py-14 text-bad">{err}</div>
+  if (!c) return null
+  return (
+    <div className="mx-auto max-w-5xl px-6 py-12 grid gap-8 md:grid-cols-[1fr_320px]">
+      <div>
+        <p className="label">Perfil de empresa</p>
+        <h1 className="text-3xl font-semibold tracking-tight mt-1">{c.name}</h1>
+        <p className="text-ink-2 mt-1">{c.industry}</p>
+        <div className="card p-5 mt-6">
+          <Row k="Ubicación" v={[c.city, c.state].filter(Boolean).join(', ')} />
+          <Row k="Tamaño" v={c.size} />
+          <Row k="Sitio web" v={c.website} />
+          <Row k="Razón social" v={c.legal_name} />
+        </div>
+        <p className="text-xs text-ink-2 mt-3">
+          Fuente: {c.source}. Solo mostramos datos públicos. La información financiera que subas es privada y nunca aparece aquí.
+        </p>
+        <div className="card p-5 mt-6 bg-paper">
+          <p className="font-medium">Compárate con empresas como la tuya</p>
+          <p className="text-sm text-ink-2 mt-1">Próximamente: márgenes y días de cobro de empresas de {c.industry.toLowerCase()}, siempre agregados y anónimos.</p>
+        </div>
+      </div>
+      <aside className="card p-5 h-fit">
+        <p className="font-medium">¿Es tu empresa?</p>
+        <p className="text-sm text-ink-2 mt-2">
+          Reclama el perfil, sube tus libros contables y recibe tu modelo financiero: estado de resultados, balance,
+          flujo de efectivo e indicadores mes a mes.
+        </p>
+        <Link to={`/reclamar/${c.slug}`} className="btn-primary w-full mt-5">Reclamar perfil</Link>
+        <Link to={`/eliminar`} className="block text-center text-xs text-ink-2 mt-3 hover:underline" onClick={(e) => { e.preventDefault(); alert('En producción: formulario para solicitar que se elimine este perfil.') }}>
+          Solicitar eliminar este perfil
+        </Link>
+      </aside>
+    </div>
+  )
+}
