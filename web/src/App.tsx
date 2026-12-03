@@ -9,9 +9,7 @@ export default function App() {
     <div className="min-h-screen flex flex-col">
       <header className="sticky top-0 z-20 px-4 pt-3">
         <div className="mx-auto max-w-6xl h-16 px-6 rounded-full flex items-center justify-between text-white bg-brand/95 backdrop-blur-md shadow-[0_14px_30px_-18px_rgb(61_82_255/0.9)]">
-          <Link to="/" className="text-2xl font-semibold tracking-tight leading-none">
-            <span className="relative">m<span className="absolute -top-0.5 left-0 h-1 w-1.5 rounded-full bg-mint" aria-hidden /></span>onthly
-          </Link>
+          <Link to="/" aria-label="Monthly"><img src="/logo-monthly-white.png" alt="monthly" className="h-7 w-auto" /></Link>
           <nav className="flex items-center gap-2 text-[15px]">
             <Link to="/" className="hidden sm:inline px-3 hover:text-mint">Buscar empresas</Link>
             <a href="https://monthly.la" className="btn-outline-light !py-1.5">Agenda llamada</a>
@@ -29,7 +27,7 @@ export default function App() {
       </main>
       <footer className="border-t border-line text-xs text-ink-2 bg-white">
         <div className="mx-auto max-w-6xl px-6 py-5 flex justify-between">
-          <span>© Monthly · Plataforma financiera con AI para empresas</span><span>MVP local</span>
+          <span className="flex items-center gap-3"><img src="/logo-monthly.png" alt="monthly" className="h-4 w-auto" /> Plataforma financiera con AI para empresas</span><span>MVP local</span>
         </div>
       </footer>
     </div>
