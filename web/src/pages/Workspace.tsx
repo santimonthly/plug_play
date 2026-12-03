@@ -317,7 +317,7 @@ function PreviewView({ ws, onPaid }: { ws: WS; onPaid: () => void }) {
         </div>
       </div>
       <aside className="rounded-2xl bg-brand-panel text-white p-6 h-fit shadow-[0_20px_40px_-22px_rgb(61_82_255/0.9)]">
-        <p className="text-xs font-semibold uppercase tracking-[0.12em] text-mint">Monthly</p>
+        <p className="text-xs font-semibold uppercase tracking-[0.14em] text-white/75">Monthly</p>
         <p className="text-4xl font-semibold mt-1 num">${p.price_mxn.toLocaleString('es-MX')} <span className="text-sm font-normal text-white/70">MXN / mes</span></p>
         <p className="text-sm text-white/80 mt-2">Modelo completo mes a mes, indicadores, descarga del input para Excel y actualización cada mes al subir tus libros.</p>
         <button className="btn-light w-full mt-5" disabled={busy} onClick={pay}>{busy ? 'Procesando…' : 'Pagar y desbloquear'}</button>

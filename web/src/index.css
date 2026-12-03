@@ -22,14 +22,20 @@
 .font-medium, .font-bold, .font-extrabold, b, strong, th { font-weight: 600 !important; }
 
 body {
-  @apply bg-paper text-ink antialiased;
+  @apply text-ink antialiased;
   font-weight: 400;
+  background:
+    radial-gradient(900px 380px at 0% 0%, rgb(16 232 160 / 0.13), transparent 70%),
+    radial-gradient(1000px 420px at 100% 0%, rgb(83 102 255 / 0.16), transparent 70%),
+    #f7f8fe;
+  background-repeat: no-repeat;
 }
 .num { font-variant-numeric: tabular-nums; }
 
 @utility card {
-  @apply bg-white border border-line rounded-2xl;
-  box-shadow: 0 1px 2px rgb(16 20 58 / 0.04), 0 10px 30px -16px rgb(83 102 255 / 0.25);
+  @apply bg-white rounded-3xl;
+  border: 1px solid rgb(226 229 245 / 0.7);
+  box-shadow: 0 1px 2px rgb(16 20 58 / 0.03), 0 12px 32px -20px rgb(83 102 255 / 0.25);
 }
 @utility btn {
   @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-2.5 text-[15px] font-semibold transition disabled:opacity-50 disabled:cursor-not-allowed;
@@ -37,8 +43,8 @@ body {
 /* Botón principal sobre fondo claro: azul Monthly */
 @utility btn-primary {
   @apply btn text-white;
-  background: linear-gradient(180deg, #6475ff 0%, #5366ff 100%);
-  box-shadow: 0 10px 24px -12px rgb(83 102 255 / 0.9);
+  background: linear-gradient(110deg, #5366ff 0%, #5366ff 35%, #5366ff66 130%);
+  box-shadow: 0 10px 24px -12px rgb(83 102 255 / 0.8);
   &:hover:not(:disabled) { filter: brightness(1.05); }
 }
 /* Botón sobre fondo azul: blanco con texto azul */
@@ -54,7 +60,8 @@ body {
   @apply btn border border-white/50 text-white hover:bg-white/10;
 }
 @utility input {
-  @apply w-full rounded-xl border border-line bg-white px-4 py-2.5 text-[15px] outline-none transition focus:border-brand focus:ring-4 focus:ring-brand-40/30;
+  @apply w-full rounded-full border border-transparent px-4 py-2.5 text-[15px] text-ink outline-none transition focus:border-brand-40 focus:ring-4 focus:ring-brand-40/20;
+  background-color: #eef0fb;
 }
 @utility label {
   @apply text-xs font-semibold uppercase tracking-[0.14em] text-brand;
@@ -78,19 +85,32 @@ body {
 }
 /* Bloque azul sólido con brillo verde */
 @utility bg-brand-panel {
-  background:
-    radial-gradient(420px 220px at 100% 100%, rgb(16 232 160 / 0.35), transparent 70%),
-    linear-gradient(160deg, #3d52ff 0%, #5366ff 70%);
+  background: linear-gradient(150deg, #5366ff 0%, #5366ff 45%, #5366ff66 140%), #ffffff;
 }
 @utility bg-brand-gradient {
-  background: linear-gradient(135deg, #5366ff 0%, #10e8a0 130%);
+  background: linear-gradient(135deg, #5366ff 0%, #5366ff 40%, #5366ff66 120%), #ffffff;
+}
+/* Barra de filtros y barra segmentada (estilo plataforma) */
+@utility filterbar {
+  @apply bg-white rounded-full px-5 py-3 flex flex-wrap items-center gap-x-5 gap-y-2;
+  box-shadow: 0 12px 32px -22px rgb(83 102 255 / 0.4);
+}
+@utility segbar {
+  @apply rounded-full p-1.5 flex flex-wrap items-center;
+  background: rgb(255 255 255 / 0.65);
+  border: 1px solid rgb(255 255 255 / 0.9);
+  backdrop-filter: blur(8px);
+}
+/* Panel tipo AskMara: lavanda → menta muy suave */
+@utility bg-soft {
+  background: linear-gradient(160deg, rgb(83 102 255 / 0.12) 0%, rgb(83 102 255 / 0.06) 50%, rgb(16 232 160 / 0.12) 100%), #ffffff;
 }
 /* Píldora activa: fondo blanco con borde degradado azul → verde */
 @utility pill-active {
   border: 2px solid transparent;
   background:
     linear-gradient(#fff, #fff) padding-box,
-    linear-gradient(90deg, #5366ff, #10e8a0) border-box;
+    linear-gradient(90deg, #5366ff, #5366ff66) border-box;
 }
 @utility border-gradient {
   border: 1.5px solid transparent;
