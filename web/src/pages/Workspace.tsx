@@ -39,7 +39,7 @@ export default function Workspace() {
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div>
           <p className="label">{ws.verified ? 'Perfil verificado' : 'Verificación pendiente'}</p>
-          <h1 className="text-2xl font-semibold tracking-tight">{ws.company?.name}</h1>
+          <h1 className="text-4xl font-semibold tracking-tight text-gradient pb-1">{ws.company?.name}</h1>
         </div>
         <ol className="flex flex-wrap gap-1 text-sm">
           {STEPS.map((s, i) => {
@@ -50,7 +50,7 @@ export default function Workspace() {
                 <button
                   disabled={!enabled}
                   onClick={() => setView(s.id)}
-                  className={`rounded-full px-3 py-1.5 border transition ${active ? 'bg-brand text-white border-brand' : enabled ? 'border-line bg-white hover:border-brand-2' : 'border-transparent text-ink-2/50'}`}
+                  className={`rounded-full px-4 py-1.5 transition ${active ? 'pill-active font-semibold text-ink' : enabled ? 'border-2 border-transparent text-ink-2 hover:text-brand' : 'border-2 border-transparent text-ink-2/40'}`}
                 >
                   <span className="num mr-1 opacity-70">{i + 1}</span>{s.label}
                 </button>
@@ -96,7 +96,7 @@ function Upload({ ws, onDone, onChange }: { ws: WS; onDone: () => void; onChange
     <div className="grid gap-6 md:grid-cols-[1fr_340px]">
       <div className="space-y-4">
         <div className="card p-6">
-          <h2 className="font-medium">1. Libro mayor</h2>
+          <h2 className="font-semibold">1. Libro mayor</h2>
           <p className="text-sm text-ink-2 mt-1">
             Exportación de Odoo (CSV o Excel) con Código, Nombre de cuenta, Fecha, Debe y Haber. Puedes subir varios
             años; los juntamos.
@@ -105,7 +105,7 @@ function Upload({ ws, onDone, onChange }: { ws: WS; onDone: () => void; onChange
           <button className="btn-ghost mt-4" onClick={() => mayorRef.current?.click()} disabled={!!busy}>Elegir archivos</button>
         </div>
         <div className="card p-6">
-          <h2 className="font-medium">2. Saldos iniciales <span className="text-ink-2 font-normal">(opcional)</span></h2>
+          <h2 className="font-semibold">2. Saldos iniciales <span className="text-ink-2 font-normal">(opcional)</span></h2>
           <p className="text-sm text-ink-2 mt-1">
             Si no subes la historia completa, una balanza con Código, Cuenta y Saldo al cierre del mes anterior (deudor
             positivo) para que el balance arranque bien.
@@ -116,7 +116,7 @@ function Upload({ ws, onDone, onChange }: { ws: WS; onDone: () => void; onChange
         {checks && <Checks checks={checks} />}
       </div>
       <aside className="card p-5 h-fit">
-        <p className="font-medium">Archivos</p>
+        <p className="font-semibold">Archivos</p>
         {ws.files.length === 0 && <p className="text-sm text-ink-2 mt-2">Aún no subes nada.</p>}
         <ul className="mt-3 space-y-2">
           {ws.files.map((f) => (
@@ -147,7 +147,7 @@ function Validation({ ws, onNext }: { ws: WS; onNext: () => void }) {
   return (
     <div className="grid gap-6 md:grid-cols-[1fr_300px]">
       <div>
-        <h2 className="font-medium">Balanza de comprobación</h2>
+        <h2 className="font-semibold">Balanza de comprobación</h2>
         <p className="text-sm text-ink-2 mt-1">Antes de mapear revisamos que los números cuadren. Esto es aritmética, sin IA.</p>
         <div className="mt-4"><Checks checks={b.checks} /></div>
       </div>
@@ -203,7 +203,7 @@ function Mapping({ ws, onDone }: { ws: WS; onDone: () => void }) {
     <div>
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div>
-          <h2 className="font-medium">Mapeo de cuentas al modelo</h2>
+          <h2 className="font-semibold">Mapeo de cuentas al modelo</h2>
           <p className="text-sm text-ink-2 mt-1">
             Mapeamos {stats.total} cuentas: {stats.memoria} por modelos anteriores, {stats.reglas} por reglas del código agrupador SAT
             {stats.cliente ? `, ${stats.cliente} confirmadas por ti` : ''}. Solo te pedimos confirmar las dudosas.
@@ -220,7 +220,7 @@ function Mapping({ ws, onDone }: { ws: WS; onDone: () => void }) {
         <div className="card mt-6 overflow-x-auto">
           <table className="w-full text-sm">
             <thead className="text-left text-ink-2 border-b border-line">
-              <tr><th className="p-3 font-medium">Cuenta</th><th className="p-3 font-medium">Categoría del modelo</th><th className="p-3 font-medium">Concepto</th><th className="p-3 font-medium text-right">Confianza</th></tr>
+              <tr><th className="p-3 font-semibold">Cuenta</th><th className="p-3 font-semibold">Categoría del modelo</th><th className="p-3 font-semibold">Concepto</th><th className="p-3 font-semibold text-right">Confianza</th></tr>
             </thead>
             <tbody>
               {visible.map((r) => {
@@ -245,7 +245,7 @@ function Mapping({ ws, onDone }: { ws: WS; onDone: () => void }) {
                         <div className="flex flex-wrap gap-1 mt-2">
                           {r.candidates.map((c) => (
                             <button key={c.category} title={c.reason} onClick={() => set(r, { category: c.category })}
-                              className={`text-xs rounded-full border px-2 py-0.5 ${v.category === c.category ? 'border-brand-2 text-brand-2' : 'border-line text-ink-2'}`}>
+                              className={`text-xs rounded-full border px-2 py-0.5 ${v.category === c.category ? 'border-brand bg-brand-40/15 text-brand-2' : 'border-line text-ink-2'}`}>
                               {c.category} · {Math.round(c.confidence * 100)}%
                             </button>
                           ))}
@@ -297,7 +297,7 @@ function PreviewView({ ws, onPaid }: { ws: WS; onPaid: () => void }) {
     <div className="grid gap-6 md:grid-cols-[1fr_320px]">
       <div className="space-y-4">
         <div>
-          <h2 className="font-medium">Tu modelo está listo · {monthLabel(p.month)}</h2>
+          <h2 className="font-semibold">Tu modelo está listo · {monthLabel(p.month)}</h2>
           <p className="text-sm text-ink-2 mt-1">Calculamos {p.months} meses. El balance {p.checks.balance_cuadra ? 'cuadra' : 'NO cuadra'} y el flujo {p.checks.flujo_cuadra ? 'cuadra' : 'NO cuadra'} contra bancos.</p>
         </div>
         <div className="grid gap-3 sm:grid-cols-3">
@@ -307,7 +307,7 @@ function PreviewView({ ws, onPaid }: { ws: WS; onPaid: () => void }) {
         </div>
         <BarChart title="Ingreso por mes" data={p.series.map((s) => ({ month: s.month, value: s.Ingreso }))} />
         <div className="card p-5">
-          <p className="text-sm font-medium">Se desbloquea con tu plataforma</p>
+          <p className="text-sm font-semibold">Se desbloquea con tu plataforma</p>
           <ul className="mt-3 grid gap-2 sm:grid-cols-2 text-sm">
             {p.locked.map((l) => (
               <li key={l} className="flex items-center gap-2"><span aria-hidden className="text-ink-2">🔒</span>
@@ -316,17 +316,17 @@ function PreviewView({ ws, onPaid }: { ws: WS; onPaid: () => void }) {
           </ul>
         </div>
       </div>
-      <aside className="card p-5 h-fit">
-        <p className="label">Monthly</p>
-        <p className="text-3xl font-semibold mt-1 num">${p.price_mxn.toLocaleString('es-MX')} <span className="text-sm font-normal text-ink-2">MXN / mes</span></p>
-        <p className="text-sm text-ink-2 mt-2">Modelo completo mes a mes, indicadores, descarga del input para Excel y actualización cada mes al subir tus libros.</p>
-        <button className="btn-primary w-full mt-5" disabled={busy} onClick={pay}>{busy ? 'Procesando…' : 'Pagar y desbloquear'}</button>
-        <p className="text-xs text-ink-2 mt-3">MVP: el pago está simulado. Aquí va Stripe o Mercado Pago.</p>
+      <aside className="rounded-2xl bg-brand-panel text-white p-6 h-fit shadow-[0_20px_40px_-22px_rgb(61_82_255/0.9)]">
+        <p className="text-xs font-semibold uppercase tracking-[0.12em] text-mint">Monthly</p>
+        <p className="text-4xl font-semibold mt-1 num">${p.price_mxn.toLocaleString('es-MX')} <span className="text-sm font-normal text-white/70">MXN / mes</span></p>
+        <p className="text-sm text-white/80 mt-2">Modelo completo mes a mes, indicadores, descarga del input para Excel y actualización cada mes al subir tus libros.</p>
+        <button className="btn-light w-full mt-5" disabled={busy} onClick={pay}>{busy ? 'Procesando…' : 'Pagar y desbloquear'}</button>
+        <p className="text-xs text-white/60 mt-3">MVP: el pago está simulado. Aquí va Stripe o Mercado Pago.</p>
       </aside>
     </div>
   )
 }
 
 const Tile = ({ k, v }: { k: string; v: string }) => (
-  <div className="card p-4"><div className="text-xs text-ink-2">{k}</div><div className="text-xl font-semibold num mt-1">{v}</div></div>
+  <div className="card accent-bar p-4"><div className="text-xs text-ink-2">{k}</div><div className="text-xl font-semibold num mt-1">{v}</div></div>
 )

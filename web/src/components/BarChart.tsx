@@ -13,12 +13,12 @@ export default function BarChart({ title, data, height = 180 }: { title: string;
   const ticks = [max, (max + min) / 2, min].filter((v, i, a) => a.indexOf(v) === i)
   return (
     <figure className="card p-4">
-      <figcaption className="text-sm font-medium mb-2">{title}</figcaption>
+      <figcaption className="text-sm font-semibold mb-2">{title}</figcaption>
       <div className="relative">
         <svg viewBox={`0 0 ${W} ${H}`} className="w-full" role="img" aria-label={title}>
           {ticks.map((t) => (
             <g key={t}>
-              <line x1={padL} x2={W} y1={y(t)} y2={y(t)} stroke="#e6e6e3" strokeWidth={1} />
+              <line x1={padL} x2={W} y1={y(t)} y2={y(t)} stroke="#e4e6f2" strokeWidth={1} />
               <text x={padL - 8} y={y(t) + 4} textAnchor="end" fontSize={11} fill="#666">{moneyShort(t)}</text>
             </g>
           ))}
@@ -35,7 +35,7 @@ export default function BarChart({ title, data, height = 180 }: { title: string;
             return (
               <g key={d.month} onMouseEnter={() => setHover(i)} onMouseLeave={() => setHover(null)}>
                 <rect x={padL + i * bw} y={padT} width={bw} height={H - padT - padB} fill="transparent" />
-                <path d={path} fill="#257de0" opacity={hover == null || hover === i ? 1 : 0.45} />
+                <path d={path} fill="#5366ff" opacity={hover == null || hover === i ? 1 : 0.45} />
                 {(i % Math.ceil(data.length / 12) === 0) && (
                   <text x={x + w / 2} y={H - 6} textAnchor="middle" fontSize={11} fill="#666">{monthLabel(d.month)}</text>
                 )}

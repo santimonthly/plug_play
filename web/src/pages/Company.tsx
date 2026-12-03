@@ -19,7 +19,7 @@ export default function Company() {
     <div className="mx-auto max-w-5xl px-6 py-12 grid gap-8 md:grid-cols-[1fr_320px]">
       <div>
         <p className="label">Perfil de empresa</p>
-        <h1 className="text-3xl font-semibold tracking-tight mt-1">{c.name}</h1>
+        <h1 className="text-5xl font-semibold tracking-tight mt-1 text-gradient pb-1">{c.name}</h1>
         <p className="text-ink-2 mt-1">{c.industry}</p>
         <div className="card p-5 mt-6">
           <Row k="Ubicación" v={[c.city, c.state].filter(Boolean).join(', ')} />
@@ -30,19 +30,19 @@ export default function Company() {
         <p className="text-xs text-ink-2 mt-3">
           Fuente: {c.source}. Solo mostramos datos públicos. La información financiera que subas es privada y nunca aparece aquí.
         </p>
-        <div className="card p-5 mt-6 bg-paper">
-          <p className="font-medium">Compárate con empresas como la tuya</p>
+        <div className="card p-5 mt-6 bg-brand-40/10 border-brand-40">
+          <p className="font-semibold">Compárate con empresas como la tuya</p>
           <p className="text-sm text-ink-2 mt-1">Próximamente: márgenes y días de cobro de empresas de {c.industry.toLowerCase()}, siempre agregados y anónimos.</p>
         </div>
       </div>
-      <aside className="card p-5 h-fit">
-        <p className="font-medium">¿Es tu empresa?</p>
-        <p className="text-sm text-ink-2 mt-2">
+      <aside className="rounded-2xl bg-brand-panel text-white p-6 h-fit shadow-[0_20px_40px_-22px_rgb(61_82_255/0.9)]">
+        <p className="text-xl font-semibold">¿Es tu empresa?</p>
+        <p className="text-white/85 mt-2">
           Reclama el perfil, sube tus libros contables y recibe tu modelo financiero: estado de resultados, balance,
           flujo de efectivo e indicadores mes a mes.
         </p>
-        <Link to={`/reclamar/${c.slug}`} className="btn-primary w-full mt-5">Reclamar perfil</Link>
-        <Link to={`/eliminar`} className="block text-center text-xs text-ink-2 mt-3 hover:underline" onClick={(e) => { e.preventDefault(); alert('En producción: formulario para solicitar que se elimine este perfil.') }}>
+        <Link to={`/reclamar/${c.slug}`} className="btn-light w-full mt-5">Reclamar perfil →</Link>
+        <Link to={`/eliminar`} className="block text-center text-xs text-white/70 mt-3 hover:underline" onClick={(e) => { e.preventDefault(); alert('En producción: formulario para solicitar que se elimine este perfil.') }}>
           Solicitar eliminar este perfil
         </Link>
       </aside>

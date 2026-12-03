@@ -45,8 +45,8 @@ export default function Dashboard({ id }: { id: string }) {
     <div className="card overflow-x-auto">
       <table className="w-full text-sm num">
         <thead className="text-ink-2 border-b border-line">
-          <tr><th className="p-2.5 text-left font-medium sticky left-0 bg-white min-w-64">Concepto</th>
-            {cols.map((c) => <th key={c} className="p-2.5 text-right font-medium whitespace-nowrap">{monthLabel(c)}</th>)}</tr>
+          <tr><th className="p-2.5 text-left font-semibold sticky left-0 bg-white min-w-64">Concepto</th>
+            {cols.map((c) => <th key={c} className="p-2.5 text-right font-semibold whitespace-nowrap">{monthLabel(c)}</th>)}</tr>
         </thead>
         <tbody>{children}</tbody>
       </table>
@@ -64,7 +64,7 @@ export default function Dashboard({ id }: { id: string }) {
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div className="flex flex-wrap gap-1">
           {TABS.map((t) => (
-            <button key={t} onClick={() => setTab(t)} className={`rounded-lg px-3 py-1.5 text-sm ${tab === t ? 'bg-ink text-white' : 'hover:bg-white border border-transparent hover:border-line'}`}>{t}</button>
+            <button key={t} onClick={() => setTab(t)} className={`rounded-full px-4 py-1.5 text-[15px] transition ${tab === t ? 'pill-active font-semibold text-ink' : 'border-2 border-transparent text-ink-2 hover:text-brand'}`}>{t}</button>
           ))}
         </div>
         <div className="flex items-center gap-3">
@@ -92,7 +92,7 @@ export default function Dashboard({ id }: { id: string }) {
                 ['Current ratio', num(k['Current Ratio'], 2), `Quick ${num(k['Quick Ratio'], 2)}`],
                 ['ROE', pct(k['ROE']), `ROA ${pct(k['ROA'])}`],
               ].map(([a, b, c]) => (
-                <div key={a} className="card p-4"><div className="text-xs text-ink-2">{a}</div><div className="text-xl font-semibold num mt-1">{b}</div><div className="text-xs text-ink-2 mt-1 num">{c}</div></div>
+                <div key={a} className="card accent-bar p-4"><div className="text-xs text-ink-2">{a}</div><div className="text-xl font-semibold num mt-1">{b}</div><div className="text-xs text-ink-2 mt-1 num">{c}</div></div>
               ))}
             </div>
             <div className="grid gap-4 lg:grid-cols-2">

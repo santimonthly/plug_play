@@ -23,8 +23,8 @@ export default function Claim() {
   return (
     <div className="mx-auto max-w-md px-6 py-14">
       <p className="label">Reclamar perfil</p>
-      <h1 className="text-2xl font-semibold mt-1">{c?.name}</h1>
-      <form onSubmit={submit} className="card p-6 mt-6 space-y-4">
+      <h1 className="text-4xl font-semibold tracking-tight mt-1 text-gradient pb-1">{c?.name}</h1>
+      <form onSubmit={submit} className="card border-gradient p-6 mt-6 space-y-4">
         <label className="block"><span className="text-sm">Tu nombre</span>
           <input className="input mt-1" required value={f.name} onChange={(e) => setF({ ...f, name: e.target.value })} /></label>
         <label className="block"><span className="text-sm">Correo de trabajo</span>

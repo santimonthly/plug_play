@@ -1,24 +1,108 @@
 @import "tailwindcss";
 
+/* Identidad Monthly: azul #5366FF, verde #10E8A0, azul al 40% (#5366FF66).
+   Tipografía: solo Titillium Web 400 (normal) y 600 (semibold). */
 @theme {
-  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
-  --color-ink: #191919;
-  --color-ink-2: #666666;
-  --color-line: #e6e6e3;
-  --color-paper: #fafaf8;
-  --color-brand: #1f3d2b;
-  --color-brand-2: #2f6b47;
-  --color-series: #257de0;
-  --color-good: #0aac23;
+  --font-sans: "Titillium Web", ui-sans-serif, system-ui, sans-serif;
+  --color-ink: #10143a;
+  --color-ink-2: #5d6385;
+  --color-line: #e2e5f5;
+  --color-paper: #f7f8fe;
+  --color-brand: #5366ff;
+  --color-brand-2: #3f51ef;
+  --color-brand-40: #5366ff66;
+  --color-mint: #10e8a0;
+  --color-mint-ink: #07966a;
+  --color-good: #07966a;
   --color-warn: #b7791f;
-  --color-bad: #c53030;
+  --color-bad: #d6334a;
 }
 
-body { @apply bg-paper text-ink antialiased; font-feature-settings: "tnum" 1; }
+/* Cualquier peso que no sea 400 se fuerza a 600 */
+.font-medium, .font-bold, .font-extrabold, b, strong, th { font-weight: 600 !important; }
+
+body {
+  @apply bg-paper text-ink antialiased;
+  font-weight: 400;
+}
 .num { font-variant-numeric: tabular-nums; }
-@utility card { @apply bg-white border border-line rounded-xl; }
-@utility btn { @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2 text-sm font-medium transition disabled:opacity-50 disabled:cursor-not-allowed; }
-@utility btn-primary { @apply btn bg-brand text-white hover:bg-brand-2; }
-@utility btn-ghost { @apply btn border border-line bg-white hover:bg-paper; }
-@utility input { @apply w-full rounded-lg border border-line bg-white px-3 py-2 text-sm outline-none focus:border-brand-2 focus:ring-2 focus:ring-brand-2/15; }
-@utility label { @apply text-xs font-medium uppercase tracking-wide text-ink-2; }
+
+@utility card {
+  @apply bg-white border border-line rounded-2xl;
+  box-shadow: 0 1px 2px rgb(16 20 58 / 0.04), 0 10px 30px -16px rgb(83 102 255 / 0.25);
+}
+@utility btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-2.5 text-[15px] font-semibold transition disabled:opacity-50 disabled:cursor-not-allowed;
+}
+/* Botón principal sobre fondo claro: azul Monthly */
+@utility btn-primary {
+  @apply btn text-white;
+  background: linear-gradient(180deg, #6475ff 0%, #5366ff 100%);
+  box-shadow: 0 10px 24px -12px rgb(83 102 255 / 0.9);
+  &:hover:not(:disabled) { filter: brightness(1.05); }
+}
+/* Botón sobre fondo azul: blanco con texto azul */
+@utility btn-light {
+  @apply btn bg-white text-brand;
+  box-shadow: 0 10px 24px -12px rgb(16 20 58 / 0.4);
+}
+/* Contorno: azul al 40% */
+@utility btn-ghost {
+  @apply btn border border-brand-40 bg-white/60 text-brand hover:bg-white;
+}
+@utility btn-outline-light {
+  @apply btn border border-white/50 text-white hover:bg-white/10;
+}
+@utility input {
+  @apply w-full rounded-xl border border-line bg-white px-4 py-2.5 text-[15px] outline-none transition focus:border-brand focus:ring-4 focus:ring-brand-40/30;
+}
+@utility label {
+  @apply text-xs font-semibold uppercase tracking-[0.14em] text-brand;
+}
+/* Títulos con degradado azul → verde */
+@utility text-gradient {
+  background: linear-gradient(90deg, #5366ff 0%, #4c8fd6 45%, #10e8a0 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+@utility text-gradient-light {
+  background: linear-gradient(90deg, #ffffff 20%, #10e8a0 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+/* Fondo del hero: azul intenso que se desvanece a blanco */
+@utility bg-hero {
+  background: linear-gradient(180deg, #3d52ff 0%, #5366ff 40%, #8f9cff 72%, #dfe3ff 90%, #f7f8fe 100%);
+}
+/* Bloque azul sólido con brillo verde */
+@utility bg-brand-panel {
+  background:
+    radial-gradient(420px 220px at 100% 100%, rgb(16 232 160 / 0.35), transparent 70%),
+    linear-gradient(160deg, #3d52ff 0%, #5366ff 70%);
+}
+@utility bg-brand-gradient {
+  background: linear-gradient(135deg, #5366ff 0%, #10e8a0 130%);
+}
+/* Píldora activa: fondo blanco con borde degradado azul → verde */
+@utility pill-active {
+  border: 2px solid transparent;
+  background:
+    linear-gradient(#fff, #fff) padding-box,
+    linear-gradient(90deg, #5366ff, #10e8a0) border-box;
+}
+@utility border-gradient {
+  border: 1.5px solid transparent;
+  background:
+    linear-gradient(#fff, #fff) padding-box,
+    linear-gradient(120deg, #5366ff, #10e8a0) border-box;
+}
+@utility accent-bar {
+  position: relative;
+  overflow: hidden;
+  &::before {
+    content: ""; position: absolute; left: 0; right: 0; top: 0; height: 3px;
+    background: linear-gradient(90deg, #5366ff, #10e8a0);
+  }
+}
