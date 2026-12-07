@@ -114,3 +114,27 @@ El logo sale del sitio web de cada empresa (favicon). Si no tiene sitio, se mues
 - Más formatos de libros (CONTPAQi, Aspel, XML del SAT).
 - Benchmarks anónimos por giro en el perfil público.
 - Correos de "reclama tu perfil" desde un dominio aparte de monthly.la.
+
+### Logos
+
+Cada empresa toma su logo en este orden:
+1. **Logo scrapeado** de su sitio (Supabase Storage, bucket `logos`; columna `directorio_marcas.logo_url`).
+2. **Favicon** de su dominio, propio o **heredado de su marca** (p. ej. "Cemex Agregados" usa cemexmexico.com).
+3. **Emoji de su industria**.
+4. Su inicial.
+
+Herencia por marca: `select * from directorio_recalcular_marcas();` (en Supabase).
+Una palabra cuenta como marca solo si **es** el dominio (cemex → cemex.com / cemexmexico.com), la mayoría
+de las empresas con esa palabra y sitio usan ese dominio, y hay al menos 2 establecimientos con sitio propio.
+El buscador agrupa las unidades de una marca en una sola fila ("Cemex · 12 unidades").
+
+Scraper de logos (reanudable, respeta robots.txt):
+
+```bash
+cd engine && source .venv/bin/activate
+pip install -r scripts/requirements-scraper.txt
+export SUPABASE_URL=https://qvmvqvgubwnngivxusqg.supabase.co
+export SUPABASE_SERVICE_ROLE_KEY=...   # Supabase → Settings → API keys. Nunca al repo.
+python scripts/scrape_logos.py --limit 200     # prueba
+python scripts/scrape_logos.py --concurrency 25
+```

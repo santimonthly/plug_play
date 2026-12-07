@@ -74,6 +74,14 @@ def get_company(slug: str):
     return c
 
 
+@app.get("/api/companies/{slug}/units")
+def company_units(slug: str):
+    c = store.company(slug)
+    if not c:
+        raise HTTPException(404, "Empresa no encontrada.")
+    return {"brand": c.get("brand_name", ""), "items": store.brand_units(c.get("brand", ""))}
+
+
 class Claim(BaseModel):
     name: str
     email: EmailStr

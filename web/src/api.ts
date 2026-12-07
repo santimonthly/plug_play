@@ -2,6 +2,7 @@ export type Company = {
   slug: string; name: string; legal_name?: string; industry: string; city: string; state: string
   size: string; website: string; source: string
   activity?: string; tag?: string; emoji?: string; sector?: string; description?: string
+  logo_domain?: string; logo_url?: string; brand?: string; brand_name?: string; units?: number; grouped?: boolean
 }
 
 export type Workspace = {
@@ -59,6 +60,7 @@ const json = (method: string, body: unknown): RequestInit => ({
 export const api = {
   companies: (q: string) => req<{ total: number; items: Company[] }>(`/companies?q=${encodeURIComponent(q)}`),
   company: (slug: string) => req<Company>(`/companies/${slug}`),
+  units: (slug: string) => req<{ brand: string; items: { slug: string; name: string; legal_name: string; activity: string; size: string }[] }>(`/companies/${slug}/units`),
   claim: (slug: string, body: { name: string; email: string; role: string }) => req<Workspace>(`/companies/${slug}/claim`, json('POST', body)),
   workspace: (id: string) => req<Workspace>(`/workspaces/${id}`),
   upload: (id: string, files: File[], kind: 'mayor' | 'saldos') => {

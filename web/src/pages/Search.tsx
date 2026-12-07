@@ -127,10 +127,12 @@ export default function Search() {
                     onMouseDown={(e) => { e.preventDefault(); pick(c) }}
                     className={`mx-1.5 flex cursor-pointer items-center gap-3 rounded-xl px-3 py-2.5 ${i === active ? 'bg-[#eef0fb]' : ''}`}
                   >
-                    <Logo name={c.name} website={c.website} size={26} />
-                    <span className="font-semibold text-ink whitespace-nowrap max-w-[55%] truncate">{c.name}</span>
-                    <span className="truncate text-ink-2">{c.emoji ? `${c.emoji} ` : ''}{c.industry || c.activity}</span>
-                    <span className="ml-auto shrink-0 font-mono text-xs text-ink-2">{c.website ? c.website.replace(/^(https?:\/\/)?(www\.)?/, '') : (c.city || c.state)}</span>
+                    <Logo name={c.name} logoUrl={c.logo_url} domain={c.logo_domain} website={c.website} emoji={c.emoji} size={26} />
+                    <span className="font-semibold text-ink whitespace-nowrap max-w-[55%] truncate">{c.grouped ? c.brand_name : c.name}</span>
+                    {c.grouped
+                      ? <span className="shrink-0 rounded-full bg-[#eef0fb] px-2 py-0.5 text-xs text-brand">{c.units} unidades</span>
+                      : <span className="truncate text-ink-2">{c.emoji ? `${c.emoji} ` : ''}{c.industry || c.activity}</span>}
+                    <span className="ml-auto shrink-0 font-mono text-xs text-ink-2">{c.logo_domain || (c.website ? c.website.replace(/^(https?:\/\/)?(www\.)?/, '') : (c.city || c.state))}</span>
                   </li>
                 ))}
                 {loading && items.length === 0 && <li className="px-5 py-3 text-sm text-ink-2">Buscando…</li>}

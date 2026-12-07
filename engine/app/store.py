@@ -81,6 +81,11 @@ def _from_db(r: dict) -> dict:
         "description": r.get("definicion") or "",
         "size": r.get("tamano") or "",
         "website": (r.get("sitio_web") or "").strip().lower(),
+        "logo_domain": r.get("dominio") or "",
+        "logo_url": r.get("logo_url") or "",
+        "brand": r.get("marca") or "",
+        "brand_name": nice_name(r.get("marca") or ""),
+        "units": int(r.get("unidades") or 0),
         "city": "",
         "state": "",
         "source": "DENUE (INEGI)",
@@ -106,8 +111,36 @@ def search_companies(q: str, limit: int = 8) -> list[dict]:
         return (seed if nq else seed_companies())[:limit]
     if len(nq.strip()) < 2:
         return []
-    db = [_from_db(r) for r in _sb("directorio_buscar", {"q": q, "lim": limit})]
-    return (seed + db)[:limit]
+    rows = [_from_db(r) for r in _sb("directorio_buscar", {"q": q, "lim": limit * 3})]
+    # Una sola fila por marca (p. ej. "Cemex · 12 unidades"), como en Explee
+    # Representante de cada marca: la unidad cuyo nombre empieza con la marca (no "MX-PD-099 Minas")
+    rep: dict[str, dict] = {}
+    for c in rows:
+        b = c["brand"]
+        if b and c["units"] > 1:
+            starts = n(c["name"]).upper().startswith(b)
+            if b not in rep or (starts and not n(rep[b]["name"]).upper().startswith(b)):
+                rep[b] = c
+    out, seen = [], set()
+    for c in rows:
+        b = c["brand"]
+        if b and c["units"] > 1:
+            if b in seen:
+                continue
+            seen.add(b)
+            c = {**rep[b], "grouped": True}
+        out.append(c)
+    return (seed + out)[:limit]
+
+
+def brand_units(brand: str, limit: int = 30) -> list[dict]:
+    if not (SB_URL and SB_KEY and brand):
+        return []
+    return [
+        {"slug": f"e-{r['id']}", "name": nice_name(r.get("nombre") or ""), "legal_name": nice_name(r.get("razon_social") or ""),
+         "activity": r.get("actividad") or "", "size": r.get("tamano") or ""}
+        for r in _sb("directorio_unidades", {"p_marca": brand, "lim": limit})
+    ]
 
 
 def companies() -> list[dict]:  # compatibilidad
