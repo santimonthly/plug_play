@@ -8,6 +8,16 @@ import datetime as dt
 import re
 import unicodedata
 
+import os
+from pathlib import Path
+
+_env = Path(__file__).resolve().parent.parent / ".env"
+if _env.exists():
+    for _line in _env.read_text(encoding="utf-8").splitlines():
+        if "=" in _line and not _line.lstrip().startswith("#"):
+            _k, _v = _line.split("=", 1)
+            os.environ.setdefault(_k.strip(), _v.strip())
+
 from fastapi import FastAPI, File, Form, HTTPException, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import PlainTextResponse
@@ -48,12 +58,12 @@ def _public_ws(ws: dict) -> dict:
 
 # ------------------------------------------------------------------ empresas
 @app.get("/api/companies")
-def list_companies(q: str = "", limit: int = 30):
-    items = store.companies()
-    if q:
-        nq = _norm(q)
-        items = [c for c in items if nq in _norm(" ".join(str(c.get(k, "")) for k in ("name", "legal_name", "industry", "city", "state")))]
-    return {"total": len(items), "items": items[:limit]}
+def list_companies(q: str = "", limit: int = 8):
+    try:
+        items = store.search_companies(q, min(limit, 20))
+    except Exception as e:  # Supabase caído o sin red: no tumbar la página
+        raise HTTPException(503, f"No pude consultar el directorio: {e}")
+    return {"total": len(items), "items": items, "source": "supabase" if store.SB_URL else "seed"}
 
 
 @app.get("/api/companies/{slug}")
@@ -76,7 +86,7 @@ def claim(slug: str, body: Claim):
     if not c:
         raise HTTPException(404, "Empresa no encontrada.")
     domain = body.email.split("@")[1].lower()
-    site = re.sub(r"^https?://(www\.)?", "", (c.get("website") or "").lower()).split("/")[0]
+    site = re.sub(r"^(https?://)?(www\.)?", "", (c.get("website") or "").strip().lower()).split("/")[0]
     verified = bool(site) and (domain == site or domain.endswith("." + site))
     ws = store.new_workspace(
         {

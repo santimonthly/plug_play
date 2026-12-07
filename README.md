@@ -83,15 +83,28 @@ Notas que salieron al replicar el Excel:
 - La línea revolvente de Santander (202.01.02) está mapeada a "Cuentas por Pagar",
   no a deuda; por eso Deuda neta / EBITDA sale negativa.
 
-## Directorio de empresas
+## Directorio de empresas (Supabase)
 
-`engine/seed/companies.json` trae perfiles demo. Para cargar el DENUE (INEGI):
+El buscador consulta las ~198 mil empresas del DENUE en el proyecto de Supabase
+**monthly-Base**, por medio de dos funciones de solo lectura:
 
-```bash
-python engine/scripts/import_denue.py denue.csv --min-personal "11 a 30 personas"
+- `directorio_buscar(q, lim)`: primero las empresas cuyo nombre empieza con el texto
+  (índice de prefijo) y después las que lo contienen (trigramas). Ordena primero las que tienen sitio web y luego por tamaño.
+- `directorio_empresa(empresa_id)`: el perfil público de una empresa.
+
+Solo exponen columnas públicas (nombre, razón social, actividad, industria, sector,
+tamaño, sitio web). Las tablas siguen sin acceso para `anon`.
+No tocan `buscar_empresas`, que es la del agente.
+
+Configúralo en `engine/.env` (ver `engine/.env.example`):
+
+```
+SUPABASE_URL=https://qvmvqvgubwnngivxusqg.supabase.co
+SUPABASE_ANON_KEY=sb_publishable_...
 ```
 
-Escribe `engine/storage/companies.json`. Solo datos públicos del establecimiento.
+Sin `.env`, el buscador usa los perfiles demo de `engine/seed/companies.json`.
+El logo sale del sitio web de cada empresa (favicon). Si no tiene sitio, se muestra su inicial.
 
 ## Lo que falta para producción
 

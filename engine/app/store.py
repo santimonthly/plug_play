@@ -30,15 +30,95 @@ def _write(p: Path, data) -> None:
 
 
 # ------------------------------------------------------------------ empresas
-def companies() -> list[dict]:
+# Directorio: si hay SUPABASE_URL y SUPABASE_ANON_KEY, se busca en la base del DENUE
+# (funciones directorio_buscar / directorio_empresa). Los perfiles demo del seed
+# (p. ej. Grupo Come Verde) siguen disponibles para pruebas.
+SB_URL = os.environ.get("SUPABASE_URL", "").rstrip("/")
+SB_KEY = os.environ.get("SUPABASE_ANON_KEY", "")
+
+_LOWER = {"de", "del", "la", "las", "el", "los", "y", "e", "en", "para", "por", "con", "and", "the", "of", "a"}
+_SOC = {"SA", "CV", "RL", "SAPI", "SAB", "SC", "AC", "S", "DE", "SOFOM", "ENR", "SAS"}
+
+
+def nice_name(raw: str) -> str:
+    """ACEROS CAMESA SA DE CV -> Aceros Camesa SA de CV (siglas cortas se quedan en mayúscula)."""
+    words = (raw or "").split()
+    out = []
+    for i, w in enumerate(words):
+        lw = w.lower()
+        if i > 0 and lw in _LOWER and w.upper() not in ("SA", "CV"):
+            out.append(lw)
+        elif w.isupper() and (len(w) <= 3 or w in _SOC) and not w.isdigit():
+            out.append(w)
+        else:
+            out.append(w[:1].upper() + w[1:].lower())
+    return " ".join(out)
+
+
+def _sb(fn: str, payload: dict) -> list[dict]:
+    import httpx
+
+    r = httpx.post(
+        f"{SB_URL}/rest/v1/rpc/{fn}",
+        json=payload,
+        headers={"apikey": SB_KEY, "Authorization": f"Bearer {SB_KEY}", "Content-Type": "application/json"},
+        timeout=10,
+    )
+    r.raise_for_status()
+    return r.json()
+
+
+def _from_db(r: dict) -> dict:
+    return {
+        "slug": f"e-{r['id']}",
+        "name": nice_name(r.get("nombre") or r.get("razon_social") or ""),
+        "legal_name": nice_name(r.get("razon_social") or ""),
+        "industry": r.get("industria") or r.get("actividad") or "",
+        "activity": r.get("actividad") or "",
+        "tag": r.get("tag") or "",
+        "emoji": r.get("emoji") or "",
+        "sector": r.get("sector") or "",
+        "description": r.get("definicion") or "",
+        "size": r.get("tamano") or "",
+        "website": (r.get("sitio_web") or "").strip().lower(),
+        "city": "",
+        "state": "",
+        "source": "DENUE (INEGI)",
+    }
+
+
+def seed_companies() -> list[dict]:
     custom = ROOT / "companies.json"
     if custom.exists():
         return _read(custom, [])
     return _read(SEED / "companies.json", [])
 
 
+def search_companies(q: str, limit: int = 8) -> list[dict]:
+    import unicodedata
+
+    def n(x: str) -> str:
+        return unicodedata.normalize("NFKD", x or "").encode("ascii", "ignore").decode().lower()
+
+    nq = n(q)
+    seed = [c for c in seed_companies() if nq and nq in n(c["name"])]
+    if not (SB_URL and SB_KEY):
+        return (seed if nq else seed_companies())[:limit]
+    if len(nq.strip()) < 2:
+        return []
+    db = [_from_db(r) for r in _sb("directorio_buscar", {"q": q, "lim": limit})]
+    return (seed + db)[:limit]
+
+
+def companies() -> list[dict]:  # compatibilidad
+    return seed_companies()
+
+
 def company(slug: str) -> dict | None:
-    return next((c for c in companies() if c["slug"] == slug), None)
+    if slug.startswith("e-") and slug[2:].isdigit() and SB_URL and SB_KEY:
+        rows = _sb("directorio_empresa", {"empresa_id": int(slug[2:])})
+        return _from_db(rows[0]) if rows else None
+    return next((c for c in seed_companies() if c["slug"] == slug), None)
 
 
 # ---------------------------------------------------------------- workspaces

@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { api, type Company } from '../api'
 import TrendCard from '../components/TrendCard'
+import Logo from '../components/Logo'
 import Sankey, { type SLink, type SNode } from '../components/Sankey'
 
 /* ------------------------------------------------ datos de ejemplo (ficticios) */
@@ -56,10 +57,10 @@ export default function Search() {
   const boxRef = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
-    if (!q.trim()) { setItems([]); return }
+    if (q.trim().length < 2) { setItems([]); return }
     setLoading(true)
     const t = setTimeout(() => {
-      api.companies(q.trim()).then((r) => { setItems(r.items.slice(0, 6)); setActive(0) }).catch(() => setItems([])).finally(() => setLoading(false))
+      api.companies(q.trim()).then((r) => { setItems(r.items.slice(0, 8)); setActive(0) }).catch(() => setItems([])).finally(() => setLoading(false))
     }, 120)
     return () => clearTimeout(t)
   }, [q])
@@ -78,7 +79,7 @@ export default function Search() {
     if (e.key === 'Enter') { e.preventDefault(); pick(items[active]) }
     if (e.key === 'Escape') setOpen(false)
   }
-  const showList = open && q.trim().length > 0
+  const showList = open && q.trim().length >= 2
 
   return (
     <div>
@@ -116,7 +117,7 @@ export default function Search() {
               >→</button>
             </div>
             {showList && (
-              <ul id="sugerencias" role="listbox" className="absolute z-10 mt-2 w-full overflow-hidden rounded-2xl bg-white py-1.5 shadow-[0_20px_44px_-18px_rgb(16_20_58/0.5)] ring-1 ring-line">
+              <ul id="sugerencias" role="listbox" className="absolute z-10 mt-2 w-[min(42rem,92vw)] left-1/2 -translate-x-1/2 overflow-hidden rounded-2xl bg-white py-1.5 shadow-[0_20px_44px_-18px_rgb(16_20_58/0.5)] ring-1 ring-line">
                 {items.map((c, i) => (
                   <li
                     key={c.slug}
@@ -126,12 +127,13 @@ export default function Search() {
                     onMouseDown={(e) => { e.preventDefault(); pick(c) }}
                     className={`mx-1.5 flex cursor-pointer items-center gap-3 rounded-xl px-3 py-2.5 ${i === active ? 'bg-[#eef0fb]' : ''}`}
                   >
-                    <span className="grid h-6 w-6 shrink-0 place-items-center rounded-md bg-brand text-[11px] font-semibold text-white">{c.name.charAt(0).toLowerCase()}</span>
-                    <span className="font-semibold text-ink whitespace-nowrap">{c.name}</span>
-                    <span className="truncate text-ink-2">{c.industry}</span>
-                    <span className="ml-auto shrink-0 font-mono text-xs text-ink-2">{c.city || c.state}</span>
+                    <Logo name={c.name} website={c.website} size={26} />
+                    <span className="font-semibold text-ink whitespace-nowrap max-w-[55%] truncate">{c.name}</span>
+                    <span className="truncate text-ink-2">{c.emoji ? `${c.emoji} ` : ''}{c.industry || c.activity}</span>
+                    <span className="ml-auto shrink-0 font-mono text-xs text-ink-2">{c.website ? c.website.replace(/^(https?:\/\/)?(www\.)?/, '') : (c.city || c.state)}</span>
                   </li>
                 ))}
+                {loading && items.length === 0 && <li className="px-5 py-3 text-sm text-ink-2">Buscando…</li>}
                 {!loading && items.length === 0 && (
                   <li className="px-5 py-3 text-sm text-ink-2">No encontramos «{q}». Revisa el nombre o prueba con la razón social.</li>
                 )}

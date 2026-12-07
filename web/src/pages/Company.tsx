@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { api, type Company as C } from '../api'
+import Logo from '../components/Logo'
 
 const Row = ({ k, v }: { k: string; v?: string }) => (
   <div className="flex justify-between gap-6 py-2 border-b border-line last:border-0 text-sm">
@@ -19,20 +20,34 @@ export default function Company() {
     <div className="mx-auto max-w-5xl px-6 py-12 grid gap-8 md:grid-cols-[1fr_320px]">
       <div>
         <p className="label">Perfil de empresa</p>
-        <h1 className="text-5xl font-semibold tracking-tight mt-1 text-gradient pb-1">{c.name}</h1>
-        <p className="text-ink-2 mt-1">{c.industry}</p>
-        <div className="card p-5 mt-6">
-          <Row k="Ubicación" v={[c.city, c.state].filter(Boolean).join(', ')} />
+        <div className="mt-2 flex items-center gap-4">
+          <Logo name={c.name} website={c.website} size={64} className="!rounded-2xl" />
+          <div className="min-w-0">
+            <h1 className="text-4xl sm:text-5xl font-semibold tracking-tight text-gradient pb-1 leading-tight">{c.name}</h1>
+            <p className="text-ink-2 mt-0.5">{c.emoji ? `${c.emoji} ` : ''}{c.industry}{c.tag && c.tag !== c.industry ? ` · ${c.tag}` : ''}</p>
+          </div>
+        </div>
+        {(c.description || c.activity) && (
+          <div className="card p-5 mt-6">
+            <p className="label">Qué hace</p>
+            {c.description && <p className="mt-2 text-[17px] text-ink">{c.description}</p>}
+            {c.activity && <p className="mt-2 text-sm text-ink-2">Actividad registrada: {c.activity}</p>}
+          </div>
+        )}
+        <div className="card p-5 mt-4">
+          <Row k="Sector" v={c.sector} />
+          <Row k="Industria" v={c.industry} />
           <Row k="Tamaño" v={c.size} />
           <Row k="Sitio web" v={c.website} />
           <Row k="Razón social" v={c.legal_name} />
+          {(c.city || c.state) && <Row k="Ubicación" v={[c.city, c.state].filter(Boolean).join(', ')} />}
         </div>
         <p className="text-xs text-ink-2 mt-3">
           Fuente: {c.source}. Solo mostramos datos públicos. La información financiera que subas es privada y nunca aparece aquí.
         </p>
         <div className="card p-5 mt-6 bg-brand-40/10 border-brand-40">
           <p className="font-semibold">Compárate con empresas como la tuya</p>
-          <p className="text-sm text-ink-2 mt-1">Próximamente: márgenes y días de cobro de empresas de {c.industry.toLowerCase()}, siempre agregados y anónimos.</p>
+          <p className="text-sm text-ink-2 mt-1">Próximamente: márgenes y días de cobro de empresas de {(c.industry || 'tu industria').toLowerCase()}, siempre agregados y anónimos.</p>
         </div>
       </div>
       <aside className="rounded-2xl bg-brand-panel text-white p-6 h-fit shadow-[0_20px_40px_-22px_rgb(61_82_255/0.9)]">
