@@ -33,9 +33,16 @@ export default function Company() {
         </div>
         {(c.description || c.activity) && (
           <div className="card p-5 mt-6">
-            <p className="label">Qué hace</p>
-            {c.description && <p className="mt-2 text-[17px] text-ink">{c.description}</p>}
-            {c.activity && <p className="mt-2 text-sm text-ink-2">Actividad registrada: {c.activity}</p>}
+            <p className="label">A qué se dedica</p>
+            {c.description ? (
+              <>
+                <p className="mt-2 text-[17px] text-ink">{c.description}</p>
+                <p className="mt-2 text-xs text-ink-2">Según su sitio web{c.logo_domain ? ` (${c.logo_domain})` : ''}.</p>
+              </>
+            ) : (
+              <p className="mt-2 text-[17px] text-ink">{c.activity}<span className="block mt-1 text-xs text-ink-2">Actividad registrada en el DENUE (INEGI). Aún no tenemos información de su sitio web.</span></p>
+            )}
+            {c.description && c.activity && <p className="mt-2 text-sm text-ink-2">Actividad registrada: {c.activity}</p>}
           </div>
         )}
         <div className="card p-5 mt-4">

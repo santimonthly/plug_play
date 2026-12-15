@@ -131,7 +131,7 @@ export default function Search() {
                     <span className="font-semibold text-ink whitespace-nowrap max-w-[55%] truncate">{c.grouped ? c.brand_name : c.name}</span>
                     {c.grouped
                       ? <span className="shrink-0 rounded-full bg-[#eef0fb] px-2 py-0.5 text-xs text-brand">{c.units} unidades</span>
-                      : <span className="truncate text-ink-2">{c.emoji ? `${c.emoji} ` : ''}{c.industry || c.activity}</span>}
+                      : <span className="truncate text-ink-2">{c.description || `${c.emoji ? `${c.emoji} ` : ''}${c.industry || c.activity}`}</span>}
                     <span className="ml-auto shrink-0 font-mono text-xs text-ink-2">{c.logo_domain || (c.website ? c.website.replace(/^(https?:\/\/)?(www\.)?/, '') : (c.city || c.state))}</span>
                   </li>
                 ))}

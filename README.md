@@ -138,3 +138,10 @@ export SUPABASE_SERVICE_ROLE_KEY=...   # Supabase → Settings → API keys. Nun
 python scripts/scrape_logos.py --limit 200     # prueba
 python scripts/scrape_logos.py --concurrency 25
 ```
+
+### Descripciones ("a qué se dedica")
+
+`engine/scripts/describe_companies.py` lee el sitio de cada empresa (inicio + "Nosotros") y un modelo de
+Claude escribe 1-2 oraciones usando **solo** ese texto. Si no queda claro, guarda `sin_info` y el perfil
+muestra la actividad registrada en el DENUE. Necesita `ANTHROPIC_API_KEY` además de la secret key de Supabase.
+Genera `descripciones_muestra.csv` para revisar la calidad.

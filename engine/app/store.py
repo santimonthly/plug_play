@@ -78,7 +78,8 @@ def _from_db(r: dict) -> dict:
         "tag": r.get("tag") or "",
         "emoji": r.get("emoji") or "",
         "sector": r.get("sector") or "",
-        "description": r.get("definicion") or "",
+        "description": r.get("descripcion") or "",       # a qué se dedica, según su sitio web
+        "industry_definition": r.get("definicion") or "",
         "size": r.get("tamano") or "",
         "website": (r.get("sitio_web") or "").strip().lower(),
         "logo_domain": r.get("dominio") or "",

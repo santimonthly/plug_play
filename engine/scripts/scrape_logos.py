@@ -15,7 +15,7 @@ Orden de búsqueda del logo:
 Uso (desde engine/, con el venv activo):
   pip install -r scripts/requirements-scraper.txt
   export SUPABASE_URL=https://qvmvqvgubwnngivxusqg.supabase.co
-  export SUPABASE_SERVICE_ROLE_KEY=...   # Supabase → Settings → API. NUNCA lo subas a git.
+  export SUPABASE_SERVICE_ROLE_KEY=...   # Settings → API Keys: secret key (sb_secret_...) o service_role legacy. NUNCA a git.
   python scripts/scrape_logos.py --limit 200          # prueba
   python scripts/scrape_logos.py --concurrency 30     # todo (se puede cortar y reanudar)
 
@@ -48,7 +48,8 @@ MIN_PX = 48
 TIPOS = {"image/png": "png", "image/jpeg": "jpg", "image/webp": "webp", "image/svg+xml": "svg",
          "image/x-icon": "ico", "image/vnd.microsoft.icon": "ico", "image/gif": "gif"}
 
-SB_HEADERS = {"apikey": SB_KEY, "Authorization": f"Bearer {SB_KEY}"}
+# Llaves nuevas (sb_secret_...) van solo en "apikey"; las legacy (eyJ...) también como Bearer.
+SB_HEADERS = {"apikey": SB_KEY} if SB_KEY.startswith("sb_") else {"apikey": SB_KEY, "Authorization": f"Bearer {SB_KEY}"}
 
 
 # ------------------------------------------------------------------ Supabase

@@ -1,7 +1,7 @@
 export type Company = {
   slug: string; name: string; legal_name?: string; industry: string; city: string; state: string
   size: string; website: string; source: string
-  activity?: string; tag?: string; emoji?: string; sector?: string; description?: string
+  activity?: string; tag?: string; emoji?: string; sector?: string; description?: string; industry_definition?: string
   logo_domain?: string; logo_url?: string; brand?: string; brand_name?: string; units?: number; grouped?: boolean
 }
 
