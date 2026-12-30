@@ -37,7 +37,11 @@ export default function Company() {
             {c.description ? (
               <>
                 <p className="mt-2 text-[17px] text-ink">{c.description}</p>
-                <p className="mt-2 text-xs text-ink-2">Según su sitio web{c.logo_domain ? ` (${c.logo_domain})` : ''}.</p>
+                <p className="mt-2 text-xs text-ink-2">
+                  {c.description_source === 'linkedin'
+                    ? <>Según su página de LinkedIn{c.linkedin_url ? <> (<a href={c.linkedin_url} target="_blank" rel="noopener noreferrer" className="underline hover:text-brand">ver</a>)</> : ''}.</>
+                    : <>Según su sitio web{c.logo_domain ? ` (${c.logo_domain})` : ''}.</>}
+                </p>
               </>
             ) : (
               <p className="mt-2 text-[17px] text-ink">{c.activity}<span className="block mt-1 text-xs text-ink-2">Actividad registrada en el DENUE (INEGI). Aún no tenemos información de su sitio web.</span></p>
@@ -48,8 +52,18 @@ export default function Company() {
         <div className="card p-5 mt-4">
           <Row k="Sector" v={c.sector} />
           <Row k="Industria" v={c.industry} />
+          {c.linkedin_industry && <Row k="Industria (LinkedIn)" v={c.linkedin_industry} />}
           <Row k="Tamaño" v={c.size} />
+          {c.linkedin_employees && <Row k="Personas en LinkedIn" v={c.linkedin_employees} />}
           <Row k="Sitio web" v={c.website} />
+          {c.linkedin_url && (
+            <div className="flex justify-between gap-6 py-2 border-b border-line last:border-0 text-sm">
+              <span className="text-ink-2">LinkedIn</span>
+              <a href={c.linkedin_url} target="_blank" rel="noopener noreferrer" className="text-right truncate hover:text-brand underline">
+                {c.linkedin_url.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '')}
+              </a>
+            </div>
+          )}
           <Row k="Razón social" v={c.legal_name} />
           {(c.city || c.state) && <Row k="Ubicación" v={[c.city, c.state].filter(Boolean).join(', ')} />}
         </div>
@@ -69,7 +83,7 @@ export default function Company() {
           </div>
         )}
         <p className="text-xs text-ink-2 mt-3">
-          Fuente: {c.source}. Solo mostramos datos públicos. La información financiera que subas es privada y nunca aparece aquí.
+          Fuente: {c.source}{c.linkedin_url ? ' y LinkedIn' : ''}. Solo mostramos datos públicos. La información financiera que subas es privada y nunca aparece aquí.
         </p>
         <div className="card p-5 mt-6 bg-brand-40/10 border-brand-40">
           <p className="font-semibold">Compárate con empresas como la tuya</p>

@@ -23,8 +23,8 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import PlainTextResponse
 from pydantic import BaseModel, EmailStr
 
-from . import store
-from .catalog import CATEGORY_TO_SECTION, CATEGORY_TO_SEGMENT, catalog_dict
+from . import alta, lector, store
+from .catalog import CATEGORY_TO_SECTION, CATEGORY_TO_SEGMENT, PL_CATEGORIES, catalog_dict
 from .export import input_csv
 from .ledger import merge_ledgers, parse_odoo_ledger, parse_opening_balances
 from .mapping import REVIEW_THRESHOLD, load_library, suggest_mapping
@@ -156,40 +156,59 @@ def _library() -> dict:
 
 @app.post("/api/workspaces/{ws_id}/process")
 def process(ws_id: str):
-    """Lee los libros, arma la balanza, valida y propone el mapeo."""
+    """Lee los libros (cualquier formato que conozca el Lector), arma la balanza, valida y hace el alta:
+    la IA propone las categorías de la empresa y el mapeo de cada cuenta. Nadie tiene que aprobarlo;
+    lo dudoso queda en una categoría segura y marcado para auditoría."""
     ws = _ws(ws_id)
     if not any(f["kind"] == "mayor" for f in ws["files"]):
-        raise HTTPException(400, "Sube al menos un libro mayor.")
+        raise HTTPException(400, "Sube al menos un archivo con tu contabilidad.")
     d = store.uploads_dir(ws_id)
-    ledgers, opening, errors = [], {}, []
-    for f in ws["files"]:
-        data = (d / f["name"]).read_bytes()
+    tb, notas, cuentas_ultimo, empresa_libros, movimientos = None, [], None, None, 0
+    errores_lector = []
+    if not any(f["kind"] == "saldos" for f in ws["files"]):
         try:
-            if f["kind"] == "mayor":
-                ledgers.append(parse_odoo_ledger(data, f["name"]))
-            else:
-                opening.update(parse_opening_balances(data, f["name"]))
-        except Exception as e:
-            errors.append(f"{f['name']}: {e}")
-    if errors:
-        raise HTTPException(422, " · ".join(errors))
-    led = merge_ledgers(ledgers)
-    tb = build_trial_balance(led, opening)
-    mapping = suggest_mapping(tb, _library())
+            tb, notas, extra = lector.leer_archivos([str(d / f["name"]) for f in ws["files"] if f["kind"] == "mayor"])
+            cuentas_ultimo = extra["cuentas_ultimo_mes"]
+        except lector.LectorError as e:
+            errores_lector.append(str(e))
+    if tb is None:
+        # libro mayor de Odoo con saldos iniciales aparte: el lector original del motor
+        ledgers, opening, errors = [], {}, []
+        for f in ws["files"]:
+            data = (d / f["name"]).read_bytes()
+            try:
+                if f["kind"] == "mayor":
+                    ledgers.append(parse_odoo_ledger(data, f["name"]))
+                else:
+                    opening.update(parse_opening_balances(data, f["name"]))
+            except Exception as e:
+                errors.append(f"{f['name']}: {e}")
+        if errors:
+            raise HTTPException(422, " · ".join(errores_lector or errors))
+        led = merge_ledgers(ledgers)
+        tb = build_trial_balance(led, opening)
+        empresa_libros = led.company
+        movimientos = sum(a.n_movements for a in led.accounts.values())
+    company = store.company(ws["company_slug"]) or {}
+    mapping, info = alta.proponer_mapeo(tb, cuentas_ultimo, company, reglas_motor=lambda t: suggest_mapping(t, _library()))
     store.save_blob(ws_id, "balanza", tb.to_dict())
     store.save_blob(ws_id, "mapping", mapping)
+    store.save_blob(ws_id, "alta", {**info, "lector": notas})
     ws["step"] = "validacion" if not tb.ok else "mapeo"
     ws["stats"] = {
-        "empresa_en_libros": led.company,
+        "empresa_en_libros": empresa_libros,
         "cuentas": len(tb.accounts),
-        "movimientos": sum(a.n_movements for a in led.accounts.values()),
+        "movimientos": movimientos,
         "meses": tb.months,
-        "a_revisar": sum(1 for m in mapping if m["needs_review"]),
+        "formato": notas[0] if notas else "Libro mayor de Odoo",
+        "metodo_mapeo": info["metodo"],
+        "marcadas": sum(1 for m in mapping if m.get("flagged")),
+        "a_revisar": 0,
         "mapeadas": len(mapping),
     }
     ws.pop("model_ready", None)
     store.save_ws(ws)
-    return {"workspace": _public_ws(ws), "checks": [c.__dict__ for c in tb.checks], "ok": tb.ok}
+    return {"workspace": _public_ws(ws), "checks": [c.__dict__ for c in tb.checks], "ok": tb.ok, "notas": notas}
 
 
 @app.get("/api/workspaces/{ws_id}/balanza")
@@ -204,6 +223,32 @@ def get_balanza(ws_id: str):
 @app.get("/api/catalog")
 def get_catalog():
     return {**catalog_dict(), "review_threshold": REVIEW_THRESHOLD}
+
+
+def _categorias(ws_id: str) -> list[dict]:
+    info = store.load_blob(ws_id, "alta", {}) or {}
+    return info.get("categorias") or [{"section": s, "category": c, "segment": seg}
+                                      for s, cats in PL_CATEGORIES.items() for c, seg in cats]
+
+
+@app.get("/api/workspaces/{ws_id}/catalog")
+def get_ws_catalog(ws_id: str):
+    """Las categorías de esta empresa (las que definió el alta) y las fijas del balance."""
+    _ws(ws_id)
+    pl: dict[str, list[dict]] = {s: [] for s in PL_CATEGORIES}
+    for c in _categorias(ws_id):
+        pl.setdefault(c["section"], []).append({"category": c["category"], "segment": c.get("segment", "")})
+    return {"pl": pl, "bs": catalog_dict()["bs"], "review_threshold": REVIEW_THRESHOLD}
+
+
+@app.get("/api/workspaces/{ws_id}/alta")
+def get_alta(ws_id: str):
+    """Qué hizo el alta: método (IA o reglas), notas de la IA, avisos de la validación y cuentas marcadas."""
+    _ws(ws_id)
+    info = store.load_blob(ws_id, "alta", {}) or {}
+    mapping = store.load_blob(ws_id, "mapping", [])
+    return {**{k: info.get(k) for k in ("metodo", "notas", "avisos", "lector", "modelo")},
+            "marcadas": [m for m in mapping if m.get("flagged")]}
 
 
 @app.get("/api/workspaces/{ws_id}/mapping")
@@ -228,13 +273,19 @@ def put_mapping(ws_id: str, edits: list[MappingEdit]):
         m = by_code.get(e.code)
         if not m:
             continue
-        if e.category not in CATEGORY_TO_SECTION:
+        propias = {c["category"]: c for c in _categorias(ws_id)}
+        if e.category in propias:
+            sec, seg = propias[e.category]["section"], propias[e.category].get("segment", "")
+        elif e.category in CATEGORY_TO_SECTION and CATEGORY_TO_SECTION[e.category] not in PL_CATEGORIES:
+            sec, seg = CATEGORY_TO_SECTION[e.category], ""
+        else:
             raise HTTPException(400, f"Categoría desconocida: {e.category}")
-        sec = CATEGORY_TO_SECTION[e.category]
         m.update(
             category=e.category,
             section=sec,
-            segment=CATEGORY_TO_SEGMENT.get(e.category, ""),
+            segment=seg,
+            flagged=False,
+            flag_reason="",
             concept=(e.concept or m.get("concept") or m["name"]) if sec in ("Ingreso", "Costo", "Gasto", "Otras") else "",
             confirmed=True,
             needs_review=False,
@@ -253,10 +304,9 @@ def _run(ws_id: str) -> dict:
     if not tb_d["ok"]:
         raise HTTPException(400, "La balanza no cuadra: corrige los libros antes de correr el modelo.")
     mapping = store.load_blob(ws_id, "mapping", [])
-    pending = [m["code"] for m in mapping if m["needs_review"]]
-    if pending:
-        raise HTTPException(409, f"Faltan {len(pending)} cuentas por confirmar en el mapeo.")
-    res = run_model(trial_balance_from_dict(tb_d), mapping)
+    # el mapeo no espera aprobación: lo marcado ya está en una categoría segura y se revisa después
+    res = run_model(trial_balance_from_dict(tb_d), mapping, _categorias(ws_id))
+    res["marcadas"] = sum(1 for m in mapping if m.get("flagged"))
     store.save_blob(ws_id, "model", res)
     return res
 
@@ -294,6 +344,8 @@ def preview(ws_id: str):
         "checks": res["checks"],
         "paid": ws.get("paid", False),
         "price_mxn": PRICE_MXN,
+        "metodo_mapeo": (ws.get("stats") or {}).get("metodo_mapeo"),
+        "marcadas": res.get("marcadas", 0),
     }
 
 
@@ -339,4 +391,14 @@ def export_input(ws_id: str):
 
 @app.get("/api/health")
 def health():
-    return {"ok": True}
+    """ia: si el motor encontró la llave para el alta con IA. Si es false, el mapeo se hace con reglas."""
+    return {"ok": True, "ia": alta.ia_disponible(), "proveedor": os.getenv("PROVEEDOR") or "anthropic"}
+
+
+@app.on_event("startup")
+def _aviso_ia():
+    if alta.ia_disponible():
+        print(f"Alta de cliente: con IA ({os.getenv('PROVEEDOR') or 'anthropic'}, {os.getenv('MODELO_MAPA') or 'claude-sonnet-5-5'})", flush=True)
+    else:
+        print("OJO Alta de cliente: SIN IA. No encontré ANTHROPIC_API_KEY (ni PROVEEDOR=vertex con GCP_PROYECTO) en "
+              "engine/.env ni en la terminal. El mapeo se hará con reglas.", flush=True)

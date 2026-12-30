@@ -3,13 +3,14 @@ export type Company = {
   size: string; website: string; source: string
   activity?: string; tag?: string; emoji?: string; sector?: string; description?: string; industry_definition?: string
   logo_domain?: string; logo_url?: string; brand?: string; brand_name?: string; units?: number; grouped?: boolean
+  linkedin_url?: string; linkedin_industry?: string; linkedin_employees?: string; description_source?: string
 }
 
 export type Workspace = {
   id: string; company_slug: string; claimant: { name: string; email: string; role: string }
   verified: boolean; files: { name: string; kind: 'mayor' | 'saldos'; size: number }[]
   step: 'subir' | 'validacion' | 'mapeo' | 'adelanto' | 'plataforma'; paid: boolean
-  stats?: { empresa_en_libros?: string; cuentas: number; movimientos: number; meses: string[]; a_revisar: number; mapeadas: number }
+  stats?: { empresa_en_libros?: string; cuentas: number; movimientos: number; meses: string[]; a_revisar: number; mapeadas: number; marcadas?: number; metodo_mapeo?: 'ia' | 'reglas'; formato?: string }
   company?: Company
 }
 
@@ -19,6 +20,7 @@ export type MappingRow = {
   code: string; name: string; kind: string; section: string; category: string; segment: string
   concept: string; confidence: number; reason: string; source: string; needs_review: boolean
   confirmed: boolean; candidates: { category: string; confidence: number; reason: string }[]; total: number
+  flagged?: boolean; flag_reason?: string
 }
 
 export type Catalog = {
@@ -30,6 +32,7 @@ export type Catalog = {
 export type Preview = {
   month: string; months: number; open: Record<string, number>; series: { month: string; Ingreso: number }[]
   locked: string[]; paid: boolean; price_mxn: number; checks: Record<string, boolean>
+  metodo_mapeo?: 'ia' | 'reglas'; marcadas?: number
 }
 
 type Vals = Record<string, number>
@@ -70,9 +73,11 @@ export const api = {
     return req<Workspace>(`/workspaces/${id}/files`, { method: 'POST', body: fd })
   },
   deleteFile: (id: string, name: string) => req<Workspace>(`/workspaces/${id}/files/${encodeURIComponent(name)}`, { method: 'DELETE' }),
-  process: (id: string) => req<{ workspace: Workspace; checks: Check[]; ok: boolean }>(`/workspaces/${id}/process`, { method: 'POST' }),
+  process: (id: string) => req<{ workspace: Workspace; checks: Check[]; ok: boolean; notas?: string[] }>(`/workspaces/${id}/process`, { method: 'POST' }),
   balanza: (id: string) => req<{ months: string[]; checks: Check[]; ok: boolean; has_opening: boolean }>(`/workspaces/${id}/balanza`),
   catalog: () => req<Catalog>('/catalog'),
+  wsCatalog: (id: string) => req<Catalog>(`/workspaces/${id}/catalog`),
+  alta: (id: string) => req<{ metodo: 'ia' | 'reglas'; notas: string[]; avisos: string[]; lector: string[]; marcadas: MappingRow[] }>(`/workspaces/${id}/alta`),
   mapping: (id: string) => req<MappingRow[]>(`/workspaces/${id}/mapping`),
   saveMapping: (id: string, edits: { code: string; category: string; concept: string }[]) =>
     req<{ pending: number; updated: number }>(`/workspaces/${id}/mapping`, json('PUT', edits)),

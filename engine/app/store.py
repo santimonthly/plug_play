@@ -30,7 +30,8 @@ def _write(p: Path, data) -> None:
 
 
 # ------------------------------------------------------------------ empresas
-# Directorio: si hay SUPABASE_URL y SUPABASE_ANON_KEY, se busca en la base del DENUE
+# Directorio: si hay SUPABASE_URL y SUPABASE_ANON_KEY, se busca en el directorio unificado (LinkedIn + Base Monthly;
+# el DENUE quedó apagado, ver supabase/migrations/0012)
 # (funciones directorio_buscar / directorio_empresa). Los perfiles demo del seed
 # (p. ej. Grupo Come Verde) siguen disponibles para pruebas.
 SB_URL = os.environ.get("SUPABASE_URL", "").rstrip("/")
@@ -89,7 +90,28 @@ def _from_db(r: dict) -> dict:
         "units": int(r.get("unidades") or 0),
         "city": "",
         "state": "",
-        "source": "DENUE (INEGI)",
+        "source": "LinkedIn y Base de empresas Monthly",
+    }
+
+
+def _linkedin(dominio: str) -> dict:
+    """Industria, empleados y link de LinkedIn (solo empresas confirmadas por su sitio). Sin la migración 0003, nada."""
+    from .industrias_linkedin import empleados, en_espanol
+
+    if not dominio:
+        return {}
+    try:
+        rows = _sb("directorio_linkedin", {"p_dominio": dominio})
+    except Exception:
+        return {}
+    if not rows:
+        return {}
+    r = rows[0]
+    return {
+        "linkedin_url": r.get("linkedin_url") or "",
+        "linkedin_industry": en_espanol(r.get("linkedin_industria") or ""),
+        "linkedin_employees": empleados(r.get("linkedin_empleados") or ""),
+        "description_source": r.get("descripcion_fuente") or "",
     }
 
 
@@ -151,7 +173,11 @@ def companies() -> list[dict]:  # compatibilidad
 def company(slug: str) -> dict | None:
     if slug.startswith("e-") and slug[2:].isdigit() and SB_URL and SB_KEY:
         rows = _sb("directorio_empresa", {"empresa_id": int(slug[2:])})
-        return _from_db(rows[0]) if rows else None
+        if not rows:
+            return None
+        c = _from_db(rows[0])
+        c.update(_linkedin(c["logo_domain"]))
+        return c
     return next((c for c in seed_companies() if c["slug"] == slug), None)
 
 

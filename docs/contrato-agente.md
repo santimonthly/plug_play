@@ -1,3 +1,5 @@
+> **Nota (plug_play 8):** los agentes ya corren dentro del motor (`engine/agentes/`, `app/lector.py`, `app/alta.py`), así que este contrato por HTTP ya no se usa en el flujo principal. Se deja por si el alta se separa como servicio.
+
 # Contrato entre el motor y los agentes de Monthly
 
 El motor resuelve solo la mayoría del mapeo (memoria de modelos anteriores + reglas del

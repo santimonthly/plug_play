@@ -10,3 +10,12 @@ engine/storage/
 data/
 fixtures/
 *.xlsx
+
+# Datos pesados o con licencia: se quedan en la Mac, no van al repo
+engine/logos_3d/
+engine/logos_fuente/
+engine/_to_delete/
+*.csv
+.env.*
+!.env.example
+.DS_Store

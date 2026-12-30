@@ -1,0 +1,1123 @@
+{
+ "cliente": "Azul de México",
+ "giro": "distribuidora de materiales y equipo industrial",
+ "categorias": {
+  "Ingreso": [
+   "Ingreso por ventas",
+   "Devoluciones y rebajas"
+  ],
+  "Costo": [
+   "Costo de ventas",
+   "Fletes",
+   "Otros costos"
+  ],
+  "Gasto": [
+   "Sueldos y salarios",
+   "Gastos varios",
+   "Honorarios",
+   "Mantenimiento",
+   "Propaganda y publicidad"
+  ]
+ },
+ "cuentas": [
+  {
+   "seccion": "Ingreso",
+   "codigo": null,
+   "nombre": "VENTAS AL 16%",
+   "categoria": "Ingreso por ventas",
+   "concepto": null
+  },
+  {
+   "seccion": "Ingreso",
+   "codigo": null,
+   "nombre": "VENTAS CON REMISIONES MCIA POR FACTURAR",
+   "categoria": "Ingreso por ventas",
+   "concepto": null
+  },
+  {
+   "seccion": "Ingreso",
+   "codigo": null,
+   "nombre": "VENTAS COBRADAS",
+   "categoria": "Ingreso por ventas",
+   "concepto": null
+  },
+  {
+   "seccion": "Ingreso",
+   "codigo": null,
+   "nombre": "REBAJAS I.V.A. AL 16%",
+   "categoria": "Devoluciones y rebajas",
+   "concepto": null
+  },
+  {
+   "seccion": "Ingreso",
+   "codigo": null,
+   "nombre": "REBAJAS APLICACION CFDI EGRESO",
+   "categoria": "Devoluciones y rebajas",
+   "concepto": null
+  },
+  {
+   "seccion": "Ingreso",
+   "codigo": null,
+   "nombre": "DEVOLUCIONES I.V.A. 16%",
+   "categoria": "Devoluciones y rebajas",
+   "concepto": null
+  },
+  {
+   "seccion": "Ingreso",
+   "codigo": null,
+   "nombre": "DEVOLUCIONES APLICACION CFDI EGRESO",
+   "categoria": "Devoluciones y rebajas",
+   "concepto": null
+  },
+  {
+   "seccion": "Costo",
+   "codigo": null,
+   "nombre": "INVENTARIO INICIAL DE MATERIALES",
+   "categoria": "Costo de ventas",
+   "concepto": null
+  },
+  {
+   "seccion": "Costo",
+   "codigo": null,
+   "nombre": "COMPRAS DE MERCANCIAS Y MATERIALES",
+   "categoria": "Costo de ventas",
+   "concepto": null
+  },
+  {
+   "seccion": "Costo",
+   "codigo": null,
+   "nombre": "FLETES Y ACARREOS PERSONAS FISICAS",
+   "categoria": "Fletes",
+   "concepto": null
+  },
+  {
+   "seccion": "Costo",
+   "codigo": null,
+   "nombre": "OTROS GASTOS FLETES PERSONAS FISICAS",
+   "categoria": "Fletes",
+   "concepto": null
+  },
+  {
+   "seccion": "Costo",
+   "codigo": null,
+   "nombre": "FLETES Y ACARREOS PERSONAS MORALES",
+   "categoria": "Fletes",
+   "concepto": null
+  },
+  {
+   "seccion": "Costo",
+   "codigo": null,
+   "nombre": "OTROS GASTOS FLETES PERSONAS MORALES",
+   "categoria": "Fletes",
+   "concepto": null
+  },
+  {
+   "seccion": "Costo",
+   "codigo": null,
+   "nombre": "SEGURO DE ENVIO DE MERCANCIA",
+   "categoria": "Otros costos",
+   "concepto": null
+  },
+  {
+   "seccion": "Costo",
+   "codigo": null,
+   "nombre": "GASTOS DE VIAJE",
+   "categoria": "Otros costos",
+   "concepto": null
+  },
+  {
+   "seccion": "Costo",
+   "codigo": null,
+   "nombre": "VIATICOS",
+   "categoria": "Otros costos",
+   "concepto": null
+  },
+  {
+   "seccion": "Costo",
+   "codigo": null,
+   "nombre": "ALIMENTOS",
+   "categoria": "Otros costos",
+   "concepto": null
+  },
+  {
+   "seccion": "Costo",
+   "codigo": null,
+   "nombre": "MANO DE OBRA EXTERNA",
+   "categoria": "Otros costos",
+   "concepto": null
+  },
+  {
+   "seccion": "Costo",
+   "codigo": null,
+   "nombre": "MANIOBRAS",
+   "categoria": "Otros costos",
+   "concepto": null
+  },
+  {
+   "seccion": "Costo",
+   "codigo": null,
+   "nombre": "NO DEDUCIBLES",
+   "categoria": "Otros costos",
+   "concepto": null
+  },
+  {
+   "seccion": "Costo",
+   "codigo": null,
+   "nombre": "GASTOS SIN REQUISITOS FISCALES",
+   "categoria": "Otros costos",
+   "concepto": null
+  },
+  {
+   "seccion": "Costo",
+   "codigo": null,
+   "nombre": "Mantenimiento Maquinaria Equipo Transp",
+   "categoria": "Otros costos",
+   "concepto": null
+  },
+  {
+   "seccion": "Costo",
+   "codigo": null,
+   "nombre": "Material de empaque y embalaje",
+   "categoria": "Otros costos",
+   "concepto": null
+  },
+  {
+   "seccion": "Costo",
+   "codigo": null,
+   "nombre": "Uniformes y equipos de protección",
+   "categoria": "Otros costos",
+   "concepto": null
+  },
+  {
+   "seccion": "Costo",
+   "codigo": null,
+   "nombre": "Artículos de llimpieza y desinfección",
+   "categoria": "Otros costos",
+   "concepto": null
+  },
+  {
+   "seccion": "Costo",
+   "codigo": null,
+   "nombre": "Herramientas",
+   "categoria": "Otros costos",
+   "concepto": null
+  },
+  {
+   "seccion": "Costo",
+   "codigo": null,
+   "nombre": "FLETES Y ACARREOS PERSONAS FISICAS",
+   "categoria": "Fletes",
+   "concepto": null
+  },
+  {
+   "seccion": "Costo",
+   "codigo": null,
+   "nombre": "OTROS GASTOS FLETES PERSONAS FISICAS",
+   "categoria": "Fletes",
+   "concepto": null
+  },
+  {
+   "seccion": "Costo",
+   "codigo": null,
+   "nombre": "FLETES Y ACARREOS PERSONAS MORALES",
+   "categoria": "Fletes",
+   "concepto": null
+  },
+  {
+   "seccion": "Costo",
+   "codigo": null,
+   "nombre": "OTROS GASTOS FLETES PERSONAS MORALES",
+   "categoria": "Fletes",
+   "concepto": null
+  },
+  {
+   "seccion": "Costo",
+   "codigo": null,
+   "nombre": "REBAJAS SOBRE COMPRA",
+   "categoria": "Costo de ventas",
+   "concepto": null
+  },
+  {
+   "seccion": "Costo",
+   "codigo": null,
+   "nombre": "INVENTARIO FINAL DE MATERIALES",
+   "categoria": "Costo de ventas",
+   "concepto": null
+  },
+  {
+   "seccion": "Costo",
+   "codigo": null,
+   "nombre": "INVENTARIO PRODUCTO EN PROCESO ENSAMBLE",
+   "categoria": "Costo de ventas",
+   "concepto": null
+  },
+  {
+   "seccion": "Costo",
+   "codigo": null,
+   "nombre": "INVENTARIO PRODUCTO TERMINADO ENSAMBLE",
+   "categoria": "Costo de ventas",
+   "concepto": null
+  },
+  {
+   "seccion": "Costo",
+   "codigo": null,
+   "nombre": "ARRANQUES Y GUARDIAS",
+   "categoria": "Otros costos",
+   "concepto": null
+  },
+  {
+   "seccion": "Costo",
+   "codigo": null,
+   "nombre": "Compras (Spectank)",
+   "categoria": "Otros costos",
+   "concepto": null
+  },
+  {
+   "seccion": "Costo",
+   "codigo": null,
+   "nombre": "Otros Gastos de Compra (Spectank)",
+   "categoria": "Otros costos",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "SUELDOS Y SALARIOS",
+   "categoria": "Sueldos y salarios",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "COMPENSACIONES",
+   "categoria": "Sueldos y salarios",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "DOMINGOS Y DIAS FESTIVOS",
+   "categoria": "Sueldos y salarios",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "PRIMA DOMINICAL",
+   "categoria": "Sueldos y salarios",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "VACACIONES",
+   "categoria": "Sueldos y salarios",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "PRIMA VACACIONAL",
+   "categoria": "Sueldos y salarios",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "AGUINALDO",
+   "categoria": "Sueldos y salarios",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "CUOTA PATRONAL IMSS MENSUAL",
+   "categoria": "Sueldos y salarios",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "CUOTA PATRONAL IMSS BIMESTRAL",
+   "categoria": "Sueldos y salarios",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "SEGURO DE RETIRO",
+   "categoria": "Sueldos y salarios",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "INFONAVIT",
+   "categoria": "Sueldos y salarios",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "IMPUESTO ESTATAL",
+   "categoria": "Sueldos y salarios",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "PROVISION DE PASIVO LABORAL",
+   "categoria": "Sueldos y salarios",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "PROVISION DE BONO ANUAL",
+   "categoria": "Sueldos y salarios",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "CAPACITACION Y ADIESTRAMIENTO",
+   "categoria": "Sueldos y salarios",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "Uniformes y Equipos de Protección",
+   "categoria": "Gastos varios",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "HONORARIOS PERSONAS MORALES",
+   "categoria": "Honorarios",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "HONORARIOS PERSONAS FISICAS",
+   "categoria": "Honorarios",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "SEGUROS DEVENGADOS",
+   "categoria": "Gastos varios",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "RENTA DE LOCAL",
+   "categoria": "Gastos varios",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "MANTENIMIENTO DE LOCAL",
+   "categoria": "Mantenimiento",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "MANTENIMIENTO DE MOBILIARIO Y EQUIPO",
+   "categoria": "Mantenimiento",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "MANTENIMIENTO DE EQUIPO DE TRANSPORTE",
+   "categoria": "Mantenimiento",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "MANTENIMIENTO DE EQUIPO ALM, CARGA , HER",
+   "categoria": "Mantenimiento",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "GASTOS RECURSOS HUMANOS",
+   "categoria": "Gastos varios",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "PUBLICIDAD Y PROPAGANDA",
+   "categoria": "Propaganda y publicidad",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "GASOLINA Y LUBRICANTES",
+   "categoria": "Gastos varios",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "TENENCIA Y CONTROL V. EQ. DE TRANSPORTE",
+   "categoria": "Gastos varios",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "TELEFONO RENTA Y LLAMADAS LOCALES Y NACI",
+   "categoria": "Gastos varios",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "TELEFONO LLAMADAS A CELULARES",
+   "categoria": "Gastos varios",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "TELEFONO RED CELULARES",
+   "categoria": "Gastos varios",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "MATERIAL DE EMPAQUE Y EMBALAJE",
+   "categoria": "Gastos varios",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "PAPELERIA Y ARTICULOS DE OFICINA",
+   "categoria": "Gastos varios",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "LIMPIEZA",
+   "categoria": "Gastos varios",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "ENERGIA ELECTRICA",
+   "categoria": "Gastos varios",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "INTERNET",
+   "categoria": "Gastos varios",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "CUOTAS Y SUSCRIPCIONES",
+   "categoria": "Gastos varios",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "Vigilancia y Seguridad",
+   "categoria": "Gastos varios",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "ARTICULOS DE LIMPIEZA Y BOTIQUIN",
+   "categoria": "Gastos varios",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "SERVICIO DE EDI",
+   "categoria": "Gastos varios",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "RECOLECCION DE BASURA",
+   "categoria": "Gastos varios",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "GASTOS DE FIN DE AÑO",
+   "categoria": "Gastos varios",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "GASTOS DE VIAJE",
+   "categoria": "Gastos varios",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "VIATICOS",
+   "categoria": "Gastos varios",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "ALIMENTOS",
+   "categoria": "Gastos varios",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "IMPUESTO ESPECIAL 3%",
+   "categoria": "Gastos varios",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "HONORARIOS ASIMILADOS A SALARIOS",
+   "categoria": "Honorarios",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "INDEMNIZACIONES",
+   "categoria": "Gastos varios",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "RASTREO GPS",
+   "categoria": "Gastos varios",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "PRIMAS DE ANTIGUEDAD",
+   "categoria": "Gastos varios",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "Asistencia Técnica y Mantto Eq d Cómputo",
+   "categoria": "Gastos varios",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "Servicio médico y de laboratorio",
+   "categoria": "Gastos varios",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "Accesorios de Cómputo, Software y Consum",
+   "categoria": "Gastos varios",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "IEPS",
+   "categoria": "Gastos varios",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "Impuesto Estatal Sobre Hospedaje",
+   "categoria": "Gastos varios",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "Otros Impuestos y Derechos",
+   "categoria": "Gastos varios",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "Recargos",
+   "categoria": "Gastos varios",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "Paquetería y Mensajería",
+   "categoria": "Gastos varios",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-001-059",
+   "nombre": "Estimulos al personal",
+   "categoria": "Gastos varios",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "CUENTAS INCOBRABLES",
+   "categoria": "Gastos varios",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "NO DEDUCIBLES",
+   "categoria": "Gastos varios",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": null,
+   "nombre": "GASTOS DE OPERACION VARIOS",
+   "categoria": "Gastos varios",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": null,
+   "nombre": "DEPRECIACION EQUIPO DE ALMACENAMIENTO",
+   "categoria": "Depreciación y amortización",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": null,
+   "nombre": "DEPRECIACION DE CARGA Y HERRAMIENTA",
+   "categoria": "Depreciación y amortización",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": null,
+   "nombre": "DEPRECIACION DE EQUIPO DE TRANSPORTE",
+   "categoria": "Depreciación y amortización",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": null,
+   "nombre": "DEPRECIACION EQUIPO DE COMPUTO",
+   "categoria": "Depreciación y amortización",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": null,
+   "nombre": "DEPRECIACION DE MOB. Y EQUIPO DE OFICINA",
+   "categoria": "Depreciación y amortización",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": null,
+   "nombre": "ADAPTACIONES Y MEJORAS",
+   "categoria": "Depreciación y amortización",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": null,
+   "nombre": "INTERESES GANADOS EN INVERSIONES",
+   "categoria": "Otros ingresos/gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": null,
+   "nombre": "INTERESES COBRADOS A CLIENTES",
+   "categoria": "Otros ingresos/gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": null,
+   "nombre": "UTILIDAD CAMBIARIA",
+   "categoria": "Fluctuación cambiaria",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": null,
+   "nombre": "OTROS PRODUCTOS FINANCIEROS",
+   "categoria": "Otros ingresos/gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": null,
+   "nombre": "INTERESES POR PRESTAMOS",
+   "categoria": "Otros ingresos/gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": null,
+   "nombre": "PERDIDA CAMBIARIA",
+   "categoria": "Fluctuación cambiaria",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": null,
+   "nombre": "INTERESES POR DESCUENTO DE DOCUMENTOS",
+   "categoria": "Otros ingresos/gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": null,
+   "nombre": "COMISIONES BANCARIAS",
+   "categoria": "Otros ingresos/gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": null,
+   "nombre": "COMISION POR TARJETA",
+   "categoria": "Otros ingresos/gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": null,
+   "nombre": "ISR",
+   "categoria": "Impuestos",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": null,
+   "nombre": "EN VENTAS DE EQUIPO DE TRANSPORTE",
+   "categoria": "Otros ingresos/gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": null,
+   "nombre": "OTROS PRODUCTOS",
+   "categoria": "Otros ingresos/gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": null,
+   "nombre": "PERDIDA EN VENTA DE ACTIVO FIJO",
+   "categoria": "Otros ingresos/gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": null,
+   "nombre": "OTROS GASTOS",
+   "categoria": "Otros ingresos/gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": null,
+   "nombre": "PTU",
+   "categoria": "Otros ingresos/gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": null,
+   "nombre": "CAJA",
+   "categoria": "Caja Chica",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": null,
+   "nombre": "BANCOS",
+   "categoria": "Bancos",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": null,
+   "nombre": "INVERSIONES",
+   "categoria": "Inversiones temporales",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": null,
+   "nombre": "CLIENTES",
+   "categoria": "Clientes",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": null,
+   "nombre": "ESTIMACION DE CUENTAS INCOBRABLES",
+   "categoria": "Cuentas por cobrar",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": null,
+   "nombre": "DOCUMENTOS POR COBRAR",
+   "categoria": "Cuentas por cobrar",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": null,
+   "nombre": "DEUDORES DIVERSOS",
+   "categoria": "Cuentas por cobrar",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": null,
+   "nombre": "IMPUESTOS A FAVOR",
+   "categoria": "Impuestos por cobrar",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": null,
+   "nombre": "SUBSIDIO AL EMPLEO POR APLICAR",
+   "categoria": "Cuentas por cobrar",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": null,
+   "nombre": "INVENTARIOS",
+   "categoria": "Inventario",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": null,
+   "nombre": "IMPUESTOS ACREDITABLES",
+   "categoria": "Impuestos por cobrar",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": null,
+   "nombre": "IMPUESTOS POR ACREDITAR",
+   "categoria": "Impuestos por cobrar",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": null,
+   "nombre": "PAGOS ANTICIPADOS",
+   "categoria": "Pagos anticipados",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": null,
+   "nombre": "ANTICIPOS A PROVEEDORES",
+   "categoria": "Pagos anticipados",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": null,
+   "nombre": "ANTICIPOS DE IMPUESTOS",
+   "categoria": "Impuestos por cobrar",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": null,
+   "nombre": "PROPIEDADES PLANTA Y EQUIPO",
+   "categoria": "Activo Fijo",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": null,
+   "nombre": "DEPRECIACION",
+   "categoria": "Depreciación acumulada",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": null,
+   "nombre": "DEPOSITOS EN GARANTIA",
+   "categoria": "Otros activos LP",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": null,
+   "nombre": "Limpieza Jorge Llaca",
+   "categoria": "Cuentas por cobrar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": null,
+   "nombre": "PROVEEDORES",
+   "categoria": "Proveedores",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": null,
+   "nombre": "ACREEDORES DIVERSOS",
+   "categoria": "Cuentas por pagar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": null,
+   "nombre": "DOCUMENTOS POR PAGAR",
+   "categoria": "Deuda corto plazo",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": null,
+   "nombre": "IMPUESTOS Y DERECHOS POR PAGAR",
+   "categoria": "Impuestos por pagar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": null,
+   "nombre": "IMPUESTOS Y CONTRIBUCIONES RETENIDOS",
+   "categoria": "Impuestos por pagar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": null,
+   "nombre": "PROVISION DE NOMINA",
+   "categoria": "Cuentas por pagar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": null,
+   "nombre": "PROVISION DE CONTRIBUCIONES POR PAGAR",
+   "categoria": "Cuentas por pagar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": null,
+   "nombre": "IMPUESTOS TRASLADADOS COBRADOS",
+   "categoria": "Impuestos por pagar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": null,
+   "nombre": "IMPUESTOS TRASLADADOS POR COBRAR",
+   "categoria": "Impuestos por pagar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": null,
+   "nombre": "P.T.U. POR PAGAR",
+   "categoria": "Cuentas por pagar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": null,
+   "nombre": "ANTICIPOS DE CLIENTES",
+   "categoria": "Cobros anticipados",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": null,
+   "nombre": "OTROS PASIVOS A CORTO PLAZO",
+   "categoria": "Cuentas por pagar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": null,
+   "nombre": "CAPITAL SOCIAL",
+   "categoria": "Capital de accionistas",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": null,
+   "nombre": "RESERVA LEGAL",
+   "categoria": "Capital de accionistas",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": null,
+   "nombre": "RESULTADO DE EJERCICIOS ANTERIORES",
+   "categoria": "Utilidades retenidas",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": null,
+   "nombre": "RESULTADO DEL EJERCICIO",
+   "categoria": "Utilidades retenidas",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": null,
+   "nombre": "Dividendo Jorge Llaca",
+   "categoria": "Utilidades retenidas",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": null,
+   "nombre": "Utilidad ejercicios anteriores (limpieza)",
+   "categoria": "Utilidades retenidas",
+   "concepto": null
+  }
+ ]
+}

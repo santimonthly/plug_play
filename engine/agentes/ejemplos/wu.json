@@ -1,0 +1,1600 @@
+{
+ "cliente": "Wu",
+ "giro": "productos de consumo, venta en línea y a cadenas de tiendas",
+ "categorias": {
+  "Ingreso": [
+   "Ingreso neto"
+  ],
+  "Costo": [
+   "Comisiones y plataformas de venta",
+   "Materia prima, embalaje e inventarios",
+   "Muestras y regalos de producto",
+   "Logística y envíos",
+   "Descuentos y Devoluciones"
+  ],
+  "Gasto": [
+   "Nómina y beneficios",
+   "Gastos administrativos y otros",
+   "Honorarios y servicios profesionales",
+   "Ocupación y servicios básicos",
+   "Marketing y publicidad"
+  ]
+ },
+ "cuentas": [
+  {
+   "seccion": "Ingreso",
+   "codigo": "401.01.01",
+   "nombre": "Ventas de productos (IVA 16%) - offline",
+   "categoria": "Ingreso neto",
+   "concepto": "Ventas de productos - offline"
+  },
+  {
+   "seccion": "Ingreso",
+   "codigo": "401.01.02",
+   "nombre": "Ventas de productos (IVA 16%) - online",
+   "categoria": "Ingreso neto",
+   "concepto": "Ventas de productos - online"
+  },
+  {
+   "seccion": "Ingreso",
+   "codigo": "403.01.01",
+   "nombre": "Otros ingresos",
+   "categoria": "Ingreso neto",
+   "concepto": "Otros ingresos"
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "501.01.01",
+   "nombre": "Comisiones sobre ventas",
+   "categoria": "Comisiones y plataformas de venta",
+   "concepto": "Comisiones sobre ventas"
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "501.01.02",
+   "nombre": "Comisiones por tarjetas de crédito",
+   "categoria": "Comisiones y plataformas de venta",
+   "concepto": "Comisiones por tarjetas de crédito"
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "501.01.11",
+   "nombre": "Portales de clientes",
+   "categoria": "Comisiones y plataformas de venta",
+   "concepto": "Portales y costos atribuidos a clientes"
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "501.01.12",
+   "nombre": "Costos de venta atribuidos a clientes",
+   "categoria": "Comisiones y plataformas de venta",
+   "concepto": "Portales y costos atribuidos a clientes"
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "501.03.01",
+   "nombre": "Costo de materias primas",
+   "categoria": "Materia prima, embalaje e inventarios",
+   "concepto": "Costo de materias primas"
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "501.03.02",
+   "nombre": "Envios de proveedor",
+   "categoria": "Materia prima, embalaje e inventarios",
+   "concepto": "Envíos de proveedor"
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "501.03.03",
+   "nombre": "Costo de embalaje",
+   "categoria": "Materia prima, embalaje e inventarios",
+   "concepto": "Costo de embalaje"
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "501.08.01",
+   "nombre": "Ajustes de inventarios",
+   "categoria": "Materia prima, embalaje e inventarios",
+   "concepto": "Mermas y ajustes de inventarios"
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "501.08.10",
+   "nombre": "Muestras y regalo de producto (Comercial Offline)",
+   "categoria": "Muestras y regalos de producto",
+   "concepto": "Muestras y regalo - Comercial"
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "501.08.11",
+   "nombre": "Muestras y regalo de producto (Marketing)",
+   "categoria": "Muestras y regalos de producto",
+   "concepto": "Muestras y regalo - Marketing"
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "501.08.12",
+   "nombre": "Muestras y regalo de producto (Administracion)",
+   "categoria": "Muestras y regalos de producto",
+   "concepto": "Muestras y regalo - Administración"
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "501.08.13",
+   "nombre": "Muestras y regalo de producto (Comercial Online)",
+   "categoria": "Muestras y regalos de producto",
+   "concepto": "Muestras y regalo - Comercial"
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "501.08.30",
+   "nombre": "Fletes y acarreos",
+   "categoria": "Logística y envíos",
+   "concepto": "Fletes y gastos logísticos varios"
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "501.08.31",
+   "nombre": "Envios a cliente - offline",
+   "categoria": "Logística y envíos",
+   "concepto": "Envíos a cliente - offline"
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "501.08.32",
+   "nombre": "Envios a cliente - online",
+   "categoria": "Logística y envíos",
+   "concepto": "Envíos a cliente - online"
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "501.08.33",
+   "nombre": "Gastos logisticos varios",
+   "categoria": "Logística y envíos",
+   "concepto": "Fletes y gastos logísticos varios"
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "501.03.04",
+   "nombre": "Costo de mermas",
+   "categoria": "Materia prima, embalaje e inventarios",
+   "concepto": "Mermas y ajustes de inventarios"
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "402.01.01",
+   "nombre": "Descuentos condiciones comerciales",
+   "categoria": "Descuentos y Devoluciones",
+   "concepto": "Descuentos condiciones comerciales"
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "402.01.02",
+   "nombre": "Descuentos mermas",
+   "categoria": "Descuentos y Devoluciones",
+   "concepto": "Descuentos mermas"
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "402.01.03",
+   "nombre": "Descuentos promociones",
+   "categoria": "Descuentos y Devoluciones",
+   "concepto": "Descuentos promociones"
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "402.01.04",
+   "nombre": "Descuentos multas y recargos de entregas (fill rate)",
+   "categoria": "Descuentos y Devoluciones",
+   "concepto": "Descuentos multas y recargos (fill rate)"
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "402.02.01",
+   "nombre": "Devoluciones de venta",
+   "categoria": "Descuentos y Devoluciones",
+   "concepto": "Devoluciones de venta"
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "402.09.01",
+   "nombre": "Provisión descuentos condiciones comerciales (no fiscal)",
+   "categoria": "Descuentos y Devoluciones",
+   "concepto": "Provisión descuentos condiciones comerciales (no fiscal)"
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "402.09.02",
+   "nombre": "Provisión descuentos mermas (no fiscal)",
+   "categoria": "Descuentos y Devoluciones",
+   "concepto": null
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "402.09.03",
+   "nombre": "Provisión descuentos promociones (no fiscal)",
+   "categoria": "Descuentos y Devoluciones",
+   "concepto": null
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "402.09.04",
+   "nombre": "Provisión descuentos logísticos (no fiscal)",
+   "categoria": "Descuentos y Devoluciones",
+   "concepto": null
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "501.08.14",
+   "nombre": "Muestras y regalo de producto (Patrocinios)",
+   "categoria": "Muestras y regalos de producto",
+   "concepto": "Muestras y regalo de producto (Patrocinios)"
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "601.72.03",
+   "nombre": "Descuentos logisticos facturados por clientes",
+   "categoria": "Descuentos y Devoluciones",
+   "concepto": "Descuentos logisticos facturados por clientes"
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "602.84.05",
+   "nombre": "Fill rate facturado por clientes",
+   "categoria": "Descuentos y Devoluciones",
+   "concepto": "Fill rate facturado por clientes"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "601.01.01",
+   "nombre": "Sueldos y salarios",
+   "categoria": "Nómina y beneficios",
+   "concepto": "Sueldos y salarios"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "601.06.01",
+   "nombre": "Vacaciones",
+   "categoria": "Nómina y beneficios",
+   "concepto": "Prestaciones"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "601.07.01",
+   "nombre": "Prima vacacional",
+   "categoria": "Nómina y beneficios",
+   "concepto": "Prestaciones"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "601.09.99",
+   "nombre": "Gastos no categorizados",
+   "categoria": "Gastos administrativos y otros",
+   "concepto": "Otros gastos (overheads, eventos, saldos iniciales)"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "601.10.01",
+   "nombre": "Gratificaciones",
+   "categoria": "Nómina y beneficios",
+   "concepto": "Prestaciones"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "601.11.01",
+   "nombre": "Primas de antigüedad",
+   "categoria": "Nómina y beneficios",
+   "concepto": "Prestaciones"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "601.12.01",
+   "nombre": "Aguinaldo",
+   "categoria": "Nómina y beneficios",
+   "concepto": "Prestaciones"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "601.17.01",
+   "nombre": "Servicio médico",
+   "categoria": "Nómina y beneficios",
+   "concepto": "Prestaciones"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "601.19.01",
+   "nombre": "Fondo de ahorro",
+   "categoria": "Nómina y beneficios",
+   "concepto": "Prestaciones"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "601.26.01",
+   "nombre": "Cuotas al IMSS",
+   "categoria": "Nómina y beneficios",
+   "concepto": "Cuotas IMSS, Infonavit y SAR"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "601.27.01",
+   "nombre": "Aportaciones al infonavit",
+   "categoria": "Nómina y beneficios",
+   "concepto": "Cuotas IMSS, Infonavit y SAR"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "601.28.01",
+   "nombre": "Aportaciones al SAR",
+   "categoria": "Nómina y beneficios",
+   "concepto": "Cuotas IMSS, Infonavit y SAR"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "601.29.01",
+   "nombre": "Impuesto estatal sobre nóminas",
+   "categoria": "Nómina y beneficios",
+   "concepto": "Impuesto estatal sobre nóminas"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "601.34.01",
+   "nombre": "Honorarios a personas físicas residentes nacionales",
+   "categoria": "Honorarios y servicios profesionales",
+   "concepto": "Honorarios personas físicas nacionales"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "601.35.01",
+   "nombre": "Honorarios a personas físicas residentes nacionales partes relacionadas",
+   "categoria": "Honorarios y servicios profesionales",
+   "concepto": "Honorarios partes relacionadas"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "601.36.01",
+   "nombre": "Honorarios a personas físicas residentes del extranjero",
+   "categoria": "Honorarios y servicios profesionales",
+   "concepto": "Honorarios residentes del extranjero"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "601.38.01",
+   "nombre": "Honorarios a personas morales residentes nacionales",
+   "categoria": "Honorarios y servicios profesionales",
+   "concepto": "Honorarios personas morales nacionales"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "601.39.01",
+   "nombre": "Honorarios a personas morales residentes nacionales partes relacionadas",
+   "categoria": "Honorarios y servicios profesionales",
+   "concepto": "Honorarios partes relacionadas"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "601.40.01",
+   "nombre": "Honorarios a personas morales residentes del extranjero",
+   "categoria": "Honorarios y servicios profesionales",
+   "concepto": "Honorarios residentes del extranjero"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "601.45.01",
+   "nombre": "Arrendamiento a personas físicas residentes nacionales",
+   "categoria": "Ocupación y servicios básicos",
+   "concepto": "Arrendamiento"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "601.46.01",
+   "nombre": "Arrendamiento a personas morales residentes nacionales",
+   "categoria": "Ocupación y servicios básicos",
+   "concepto": "Arrendamiento"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "601.48.01",
+   "nombre": "Combustibles y lubricantes",
+   "categoria": "Gastos administrativos y otros",
+   "concepto": "Viáticos, viajes y combustibles"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "601.49.01",
+   "nombre": "Viáticos y gastos de viaje",
+   "categoria": "Gastos administrativos y otros",
+   "concepto": "Viáticos, viajes y combustibles"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "601.50.01",
+   "nombre": "Teléfono, internet",
+   "categoria": "Ocupación y servicios básicos",
+   "concepto": "Teléfono e internet"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "601.51.01",
+   "nombre": "Agua potable (SIAPA)",
+   "categoria": "Ocupación y servicios básicos",
+   "concepto": "Agua y energía eléctrica"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "601.51.02",
+   "nombre": "Agua de consumo",
+   "categoria": "Ocupación y servicios básicos",
+   "concepto": "Agua y energía eléctrica"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "601.52.01",
+   "nombre": "Energía eléctrica",
+   "categoria": "Ocupación y servicios básicos",
+   "concepto": "Agua y energía eléctrica"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "601.54.01",
+   "nombre": "Limpieza",
+   "categoria": "Ocupación y servicios básicos",
+   "concepto": "Mantenimiento, conservación y limpieza"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "601.55.01",
+   "nombre": "Papelería y artículos de oficina",
+   "categoria": "Gastos administrativos y otros",
+   "concepto": "Papelería, uniformes y activos menores"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "601.56.01",
+   "nombre": "Mantenimiento y conservación",
+   "categoria": "Ocupación y servicios básicos",
+   "concepto": "Mantenimiento, conservación y limpieza"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "601.57.01",
+   "nombre": "Seguros y fianzas",
+   "categoria": "Gastos administrativos y otros",
+   "concepto": "Seguros y fianzas"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "601.58.01",
+   "nombre": "Otros impuestos y derechos",
+   "categoria": "Gastos administrativos y otros",
+   "concepto": "Recargos fiscales e impuestos"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "601.59.01",
+   "nombre": "Recargos fiscales",
+   "categoria": "Gastos administrativos y otros",
+   "concepto": "Recargos fiscales e impuestos"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "601.60.01",
+   "nombre": "Cuotas y suscripciones",
+   "categoria": "Gastos administrativos y otros",
+   "concepto": "Cuotas y suscripciones"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "601.61.09",
+   "nombre": "Propaganda y publicidad",
+   "categoria": "Marketing y publicidad",
+   "concepto": "Publicidad externa y propaganda"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "601.64.01",
+   "nombre": "Asistencia técnica",
+   "categoria": "Honorarios y servicios profesionales",
+   "concepto": "Asistencia técnica"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "601.73.01",
+   "nombre": "Gastos de importación",
+   "categoria": "Gastos administrativos y otros",
+   "concepto": "Patentes, marcas e importación"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "601.76.01",
+   "nombre": "Patentes y marcas",
+   "categoria": "Gastos administrativos y otros",
+   "concepto": "Patentes, marcas e importación"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "601.77.01",
+   "nombre": "Uniformes",
+   "categoria": "Gastos administrativos y otros",
+   "concepto": "Papelería, uniformes y activos menores"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "601.81.01",
+   "nombre": "Gastos no deducibles (sin requisitos fiscales)",
+   "categoria": "Gastos administrativos y otros",
+   "concepto": "Gastos no deducibles"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "601.83.01",
+   "nombre": "Gastos no deducibles (sin requisitos fiscales)",
+   "categoria": "Gastos administrativos y otros",
+   "concepto": "Gastos no deducibles"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "601.84.01",
+   "nombre": "Other overheads",
+   "categoria": "Gastos administrativos y otros",
+   "concepto": "Otros gastos (overheads, eventos, saldos iniciales)"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "601.84.02",
+   "nombre": "Activos fijos menores",
+   "categoria": "Gastos administrativos y otros",
+   "concepto": "Papelería, uniformes y activos menores"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "601.84.10",
+   "nombre": "Saldos Iniciales",
+   "categoria": "Gastos administrativos y otros",
+   "concepto": "Otros gastos (overheads, eventos, saldos iniciales)"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "601.84.11",
+   "nombre": "Eventos internos de la compañia",
+   "categoria": "Gastos administrativos y otros",
+   "concepto": "Otros gastos (overheads, eventos, saldos iniciales)"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "602.61.01",
+   "nombre": "Publicidad digital",
+   "categoria": "Marketing y publicidad",
+   "concepto": "Publicidad digital"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "602.61.02",
+   "nombre": "Publicidad y/o inversion en punto de venta",
+   "categoria": "Marketing y publicidad",
+   "concepto": "Publicidad en punto de venta"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "602.61.03",
+   "nombre": "Publicidad externa",
+   "categoria": "Marketing y publicidad",
+   "concepto": "Publicidad externa y propaganda"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "602.61.04",
+   "nombre": "Produccion de campañas",
+   "categoria": "Marketing y publicidad",
+   "concepto": "Producción de campañas"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "602.61.05",
+   "nombre": "Produccion de eventos",
+   "categoria": "Marketing y publicidad",
+   "concepto": "Producción de eventos y expos"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "602.61.06",
+   "nombre": "Expos",
+   "categoria": "Marketing y publicidad",
+   "concepto": "Producción de eventos y expos"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "602.61.07",
+   "nombre": "Material promocional",
+   "categoria": "Marketing y publicidad",
+   "concepto": "Material promocional"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "603.62.01",
+   "nombre": "Capacitación al personal",
+   "categoria": "Nómina y beneficios",
+   "concepto": "Capacitación y reclutamiento"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "603.62.03",
+   "nombre": "Reclutamiento y seleccion",
+   "categoria": "Nómina y beneficios",
+   "concepto": "Capacitación y reclutamiento"
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": "613.03.01",
+   "nombre": "Depreciación de automóviles, autobuses, camiones de carga, tractocamiones, montacargas y remolques",
+   "categoria": "Depreciación y amortización",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": "613.04.01",
+   "nombre": "Depreciación de mobiliario y equipo de oficina",
+   "categoria": "Depreciación y amortización",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": "613.05.01",
+   "nombre": "Depreciación de equipo de cómputo",
+   "categoria": "Depreciación y amortización",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": "613.17.01",
+   "nombre": "Depreciación de adaptaciones y mejoras",
+   "categoria": "Depreciación y amortización",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": "701.01.01",
+   "nombre": "Pérdida cambiaria",
+   "categoria": "Fluctuación Cambiaria",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": "701.04.01",
+   "nombre": "Interes a cargo bancario nacional",
+   "categoria": "Gasto financiero",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": "701.04.02",
+   "nombre": "Intereses a cargo sobre créditos",
+   "categoria": "Gasto financiero",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": "701.04.04",
+   "nombre": "Gastos financieros factoraje",
+   "categoria": "Otros Ingresos/Gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": "701.08.01",
+   "nombre": "Intereses a cargo de personas morales nacional",
+   "categoria": "Gasto financiero",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": "701.10.01",
+   "nombre": "Comisiones bancarias",
+   "categoria": "Otros Ingresos/Gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": "701.97.01",
+   "nombre": "Intereses cobrados a parte relacionada",
+   "categoria": "Gasto financiero",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": "702.01.01",
+   "nombre": "Utilidad cambiaria",
+   "categoria": "Fluctuación Cambiaria",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": "703.21.01",
+   "nombre": "Otros gastos",
+   "categoria": "Otros Ingresos/Gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": "704.09.01",
+   "nombre": "Ganancia en venta y/o baja de otros activos fijos",
+   "categoria": "Otros Ingresos/Gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": "704.23.01",
+   "nombre": "Otros productos",
+   "categoria": "Otros Ingresos/Gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": "999000001",
+   "nombre": "Cash Difference Gain",
+   "categoria": "Otros Ingresos/Gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": "701.04.05",
+   "nombre": "Intereses Banregio - CFDI pendiente",
+   "categoria": "Gasto financiero",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": "613.02.01",
+   "nombre": "Depreciación de maquinaria y equipo",
+   "categoria": "Depreciación y amortización",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": "999000002",
+   "nombre": "Cash Difference Loss",
+   "categoria": "Otros Ingresos/Gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "101.01.01",
+   "nombre": "Caja Chica WU",
+   "categoria": "Caja Chica",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "101.01.02",
+   "nombre": "COMPENSACION",
+   "categoria": "Caja Chica",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "102.01.02",
+   "nombre": "Cuenta por conciliar",
+   "categoria": "Bancos",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "102.01.03",
+   "nombre": "Liquidity Transfer",
+   "categoria": "Bancos",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "102.01.04",
+   "nombre": "BANREGIO WU - 0010",
+   "categoria": "Bancos",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "102.01.08",
+   "nombre": "Factorajes en proceso",
+   "categoria": "Cuentas por Cobrar",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "102.01.14",
+   "nombre": "BANORTE WU - 1251625055",
+   "categoria": "Bancos",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "102.01.17",
+   "nombre": "BBVA WU - 0113611434",
+   "categoria": "Bancos",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "102.01.31",
+   "nombre": "Recibos pendientes",
+   "categoria": "Bancos",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "102.01.32",
+   "nombre": "Pagos pendientes",
+   "categoria": "Bancos",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "102.01.33",
+   "nombre": "Comisiones pendientes Banregio",
+   "categoria": "Bancos",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "104.01.07",
+   "nombre": "Mercadopago WU",
+   "categoria": "Bancos",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "104.01.08",
+   "nombre": "Tiktok WU",
+   "categoria": "Bancos",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "104.01.09",
+   "nombre": "Kueski WU",
+   "categoria": "Bancos",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "104.01.11",
+   "nombre": "PayPal WU",
+   "categoria": "Bancos",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "104.01.12",
+   "nombre": "Conekta WU",
+   "categoria": "Bancos",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "104.01.15",
+   "nombre": "Amazon WU",
+   "categoria": "Bancos",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "104.01.16",
+   "nombre": "Shopify Payments WU",
+   "categoria": "Bancos",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "105.01.01",
+   "nombre": "Domestic customers",
+   "categoria": "Clientes",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "105.03.01",
+   "nombre": "Clientes nacionales parte relacionada",
+   "categoria": "Clientes",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "107.01.01",
+   "nombre": "Funcionarios y empleados",
+   "categoria": "Cuentas por Cobrar",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "107.02.01",
+   "nombre": "Socios y accionistas",
+   "categoria": "Cuentas por Cobrar",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "107.03.01",
+   "nombre": "Grupo Come Verde",
+   "categoria": "Cuentas por Cobrar",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "107.03.02",
+   "nombre": "Kroni",
+   "categoria": "Cuentas por Cobrar",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "107.03.03",
+   "nombre": "Jomesa",
+   "categoria": "Cuentas por Cobrar",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "107.05.01",
+   "nombre": "Otros deudores diversos",
+   "categoria": "Cuentas por Cobrar",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "113.01.01",
+   "nombre": "IVA a favor",
+   "categoria": "Impuestos por Cobrar",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "115.01.01",
+   "nombre": "Inventory",
+   "categoria": "Inventario",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "115.03.01",
+   "nombre": "Producción en proceso CV",
+   "categoria": "Inventario",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "115.05.01",
+   "nombre": "Mercancías en tránsito de entradas CV",
+   "categoria": "Inventario",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "115.05.02",
+   "nombre": "Mercancías en tránsito de salidas CV",
+   "categoria": "Inventario",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "118.01.01",
+   "nombre": "Creditable VAT paid",
+   "categoria": "Impuestos por Cobrar",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "118.02.01",
+   "nombre": "IVA acreditable de importación pagado",
+   "categoria": "Impuestos por Cobrar",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "118.03.01",
+   "nombre": "IEPS creditable paid",
+   "categoria": "Impuestos por Cobrar",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "119.01.01",
+   "nombre": "VAT due",
+   "categoria": "Impuestos por Cobrar",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "119.03.01",
+   "nombre": "IEPS due",
+   "categoria": "Impuestos por Cobrar",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "120.01.01",
+   "nombre": "Advance to national suppliers",
+   "categoria": "Pagos Anticipados",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "153.01.01",
+   "nombre": "Maquinaria y equipo",
+   "categoria": "Activo Fijo",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "154.01.01",
+   "nombre": "Automóviles, autobuses, camiones de carga, tractocamiones, montacargas y remolques",
+   "categoria": "Activo Fijo",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "155.01.01",
+   "nombre": "Mobiliario y equipo de oficina",
+   "categoria": "Activo Fijo",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "156.01.01",
+   "nombre": "Equipo de computo",
+   "categoria": "Activo Fijo",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "169.01.01",
+   "nombre": "Otra maquinaria y equipo",
+   "categoria": "Activo Fijo",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "170.01.01",
+   "nombre": "Adaptaciones y mejoras",
+   "categoria": "Activo Fijo",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "171.03.01",
+   "nombre": "Depreciación acumulada de automóviles, autobuses, camiones de carga, tractocamiones, montacargas y remolques",
+   "categoria": "Depreciación Acumulada",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "171.04.01",
+   "nombre": "Depreciación acumulada de mobiliario y equipo de oficina",
+   "categoria": "Depreciación Acumulada",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "171.05.01",
+   "nombre": "Depreciación acumulada de equipo de cómputo",
+   "categoria": "Depreciación Acumulada",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "171.17.01",
+   "nombre": "Depreciación acumulada de adaptaciones y mejoras",
+   "categoria": "Depreciación Acumulada",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "171.18.01",
+   "nombre": "Depreciación acumulada de otra maquinaria y equipo",
+   "categoria": "Depreciación Acumulada",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "173.01.01",
+   "nombre": "Deferred expenses",
+   "categoria": "Activo Intangible",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "183.01.01",
+   "nombre": "Amortización acumulada de gastos diferidos",
+   "categoria": "Amortización Acumulada",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "184.02.01",
+   "nombre": "Depósitos de arrendamiento de bienes inmuebles",
+   "categoria": "Otros Activos LP",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "184.03.01",
+   "nombre": "Otros depósitos en garantía",
+   "categoria": "Otros Activos LP",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "102.01.01",
+   "nombre": "FINTOC WU",
+   "categoria": "Bancos",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "103.02.02",
+   "nombre": "Cuenta BBVA FONDO DE AHORRO WU 3221",
+   "categoria": "Bancos",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "113.02.01",
+   "nombre": "ISR Withheld",
+   "categoria": "Impuestos por Cobrar",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "115.05.04",
+   "nombre": "Importaciones en proceso (costos en destino)",
+   "categoria": "Inventario",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "184.03.02",
+   "nombre": "Depósitos en garantía - contenedores",
+   "categoria": "Otros Activos LP",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "102.01.11",
+   "nombre": "BBVA WU Inversión",
+   "categoria": "Bancos",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "108.01.01",
+   "nombre": "Allowance for doubtful accounts national",
+   "categoria": "Clientes",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "114.01.02",
+   "nombre": "Pagos provisionales de ISR personas morales",
+   "categoria": "Impuestos por Cobrar",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "115.06.01",
+   "nombre": "Goods held by third parties",
+   "categoria": "Inventario",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "171.02.01",
+   "nombre": "Depreciación acumulada de maquinaria y equipo",
+   "categoria": "Depreciación Acumulada",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "201.01.01",
+   "nombre": "National suppliers",
+   "categoria": "Proveedores",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "201.02.01",
+   "nombre": "Proveedores extranjeros",
+   "categoria": "Proveedores",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "201.03.01",
+   "nombre": "Proveedores nacionales parte relacionada",
+   "categoria": "Proveedores",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "202.01.01",
+   "nombre": "Tarjeta de Credito BanRegio",
+   "categoria": "Deuda Corto Plazo",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "202.01.02",
+   "nombre": "Credito revolvente BBVA TC",
+   "categoria": "Deuda Corto Plazo",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "202.01.03",
+   "nombre": "Banregio Revolvente: 140980850109001",
+   "categoria": "Deuda Corto Plazo",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "202.01.16",
+   "nombre": "American Express TDC- WU",
+   "categoria": "Deuda Corto Plazo",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "202.07.01",
+   "nombre": "Intereses por pagar a corto plazo nacional",
+   "categoria": "Deuda Corto Plazo",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "204.01.01",
+   "nombre": "Capital X - WU",
+   "categoria": "Deuda Corto Plazo",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "204.01.03",
+   "nombre": "Clara TDC WU - 000000000423",
+   "categoria": "Deuda Corto Plazo",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "205.02.01",
+   "nombre": "Acreedores diversos nacionales",
+   "categoria": "Cuentas por Pagar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "205.02.07",
+   "nombre": "Andres Barba Cid",
+   "categoria": "Cuentas por Pagar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "205.02.08",
+   "nombre": "Come Verde Holdings",
+   "categoria": "Cuentas por Pagar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "205.04.01",
+   "nombre": "Acreedores diversos a corto plazo nacional parte relacionada",
+   "categoria": "Cuentas por Pagar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "206.05.01",
+   "nombre": "Other customer advances",
+   "categoria": "Cobros Anticipados",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "208.01.01",
+   "nombre": "VAT carried forward collected",
+   "categoria": "Impuestos por Pagar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "208.02.01",
+   "nombre": "IEPS carried forward collected",
+   "categoria": "Impuestos por Pagar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "209.01.01",
+   "nombre": "VAT carried forward not collected",
+   "categoria": "Impuestos por Pagar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "209.02.01",
+   "nombre": "IEPS carried forward not collected",
+   "categoria": "Impuestos por Pagar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "210.01.01",
+   "nombre": "Provision of wages and salaries to pay",
+   "categoria": "Cuentas por Pagar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "210.04.02",
+   "nombre": "Provision for savings fund to pay",
+   "categoria": "Cuentas por Pagar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "210.04.01",
+   "nombre": "Provision for savings fund to pay",
+   "categoria": "Cuentas por Pagar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "210.07.01",
+   "nombre": "Provisión de otros sueldos y salarios por pagar",
+   "categoria": "Cuentas por Pagar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "211.01.01",
+   "nombre": "Provision for employer IMSS to pay",
+   "categoria": "Impuestos por Pagar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "211.02.01",
+   "nombre": "Provision for SAR to pay",
+   "categoria": "Impuestos por Pagar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "211.03.01",
+   "nombre": "Provision for infonavit to pay",
+   "categoria": "Impuestos por Pagar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "212.01.01",
+   "nombre": "Provisión de impuesto estatal sobre nómina por pagar",
+   "categoria": "Impuestos por Pagar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "213.01.01",
+   "nombre": "IVA por pagar",
+   "categoria": "Impuestos por Pagar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "213.03.01",
+   "nombre": "ISR por pagar",
+   "categoria": "Impuestos por Pagar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "213.04.01",
+   "nombre": "Impuesto estatal sobre nómina por pagar",
+   "categoria": "Impuestos por Pagar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "216.01.01",
+   "nombre": "Withholding or income tax for wages and salaries",
+   "categoria": "Impuestos por Pagar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "216.01.02",
+   "nombre": "Retenciones ISR para sueldos y salarios",
+   "categoria": "Impuestos por Pagar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "216.02.01",
+   "nombre": "Impuestos retenidos de ISR por asimilados a salarios",
+   "categoria": "Impuestos por Pagar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "216.03.01",
+   "nombre": "Withholding of income tax for leasing",
+   "categoria": "Impuestos por Pagar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "216.03.02",
+   "nombre": "Provisión Impuestos retenidos de ISR por arrendamiento",
+   "categoria": "Impuestos por Pagar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "216.04.01",
+   "nombre": "Taxes withheld from income tax for professional services",
+   "categoria": "Impuestos por Pagar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "216.04.02",
+   "nombre": "Provisión Impuestos retenidos de ISR por servicios profesionales",
+   "categoria": "Impuestos por Pagar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "216.04.03",
+   "nombre": "Impuestos retenidos de ISR por RESICO",
+   "categoria": "Impuestos por Pagar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "216.04.04",
+   "nombre": "Provision de impuestos retenidos de ISR por RESICO",
+   "categoria": "Impuestos por Pagar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "216.10.10",
+   "nombre": "VAT withholding taxes",
+   "categoria": "Impuestos por Pagar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "216.10.20",
+   "nombre": "IVA retenciones",
+   "categoria": "Impuestos por Pagar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "216.11.01",
+   "nombre": "IMSS withholding tax",
+   "categoria": "Impuestos por Pagar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "216.12.02",
+   "nombre": "Retencion infonavit empleado",
+   "categoria": "Impuestos por Pagar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "216.12.03",
+   "nombre": "Retencion por pagar pension alimenticia",
+   "categoria": "Cuentas por Pagar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "217.01.02",
+   "nombre": "Pago hecho por terceros reembolsos",
+   "categoria": "Cuentas por Pagar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "252.01.01",
+   "nombre": "BBVA Bancomer P: 9823010031",
+   "categoria": "Deuda Largo Plazo",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "252.01.02",
+   "nombre": "BBVA Bancomer P: 9802212157",
+   "categoria": "Deuda Largo Plazo",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "252.01.03",
+   "nombre": "BBVA Bancomer P: 9899318705",
+   "categoria": "Deuda Largo Plazo",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "252.01.04",
+   "nombre": "BBVA Bancomer P: 9899321544",
+   "categoria": "Deuda Largo Plazo",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "252.01.06",
+   "nombre": "Banregio Simple: 140980850087001",
+   "categoria": "Deuda Largo Plazo",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "899.01.01",
+   "nombre": "Otras cuentas de orden",
+   "categoria": "Cobros Anticipados",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "899.01.99",
+   "nombre": "Taxable Cash Flow Tax Basis",
+   "categoria": "Cobros Anticipados",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "304.01.01",
+   "nombre": "Profit from previous years",
+   "categoria": "Utilidades Retenidas",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": null,
+   "nombre": "Utilidad acumulada (ejercicios y meses anteriores)",
+   "categoria": "Utilidades Retenidas",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": null,
+   "nombre": "Utilidad del ejercicio (utilidad neta del mes)",
+   "categoria": "Utilidades Retenidas",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "205.06.03",
+   "nombre": "Provisión de descuentos comerciales (NC y deducciones)",
+   "categoria": "Cuentas por Pagar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "304.03.01",
+   "nombre": "Correcciones de saldos iniciales",
+   "categoria": "Utilidades Retenidas",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": null,
+   "nombre": "Utilidad ejercicios anteriores (limpieza)",
+   "categoria": "Utilidades retenidas",
+   "concepto": null
+  }
+ ]
+}

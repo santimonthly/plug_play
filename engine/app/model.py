@@ -29,10 +29,26 @@ def _div(a: float, b: float) -> float | None:
     return None if not b else a / b
 
 
-def run_model(tb: TrialBalance, mapping: list[dict]) -> dict:
+def pl_catalog(mapping: list[dict], categories: list[dict] | None = None) -> dict[str, list[tuple[str, str]]]:
+    """Categorías del estado de resultados de esta empresa, en orden: las que definió el alta (o las fijas del
+    catálogo) más cualquier otra que traiga el mapeo."""
+    base: dict[str, list[tuple[str, str]]] = {s: [] for s in PL_CATEGORIES}
+    fuente = categories or [{"section": s, "category": c, "segment": seg} for s, cats in PL_CATEGORIES.items() for c, seg in cats]
+    for c in fuente:
+        if c["section"] in base and c["category"] not in [x for x, _ in base[c["section"]]]:
+            base[c["section"]].append((c["category"], c.get("segment", "")))
+    for m in mapping:
+        sec = m.get("section")
+        if sec in base and m["category"] not in [x for x, _ in base[sec]]:
+            base[sec].append((m["category"], m.get("segment", "")))
+    return base
+
+
+def run_model(tb: TrialBalance, mapping: list[dict], categories: list[dict] | None = None) -> dict:
     months = tb.months
     mp = {m["code"]: m for m in mapping}
-    pl_cats = {c for cats in PL_CATEGORIES.values() for c, _ in cats}
+    pl_catalog_ = pl_catalog(mapping, categories)
+    pl_cats = {c for cats in pl_catalog_.values() for c, _ in cats}
     asset_cats = BS_CATEGORIES["Activo circulante"] + BS_CATEGORIES["Activo no circulante"]
 
     # ------------------------------------------------------ estado de resultados
@@ -50,7 +66,7 @@ def run_model(tb: TrialBalance, mapping: list[dict]) -> dict:
                 unmapped.append(a.code)
             continue
         cat = m["category"]
-        if cat in pl_cats:
+        if m.get("section") in PL_CATEGORIES and cat in pl_cats:
             key = (m["section"], cat, m.get("concept") or a.name)
             for mo in months:
                 lines[key][mo] += -a.net[mo]
@@ -79,7 +95,7 @@ def run_model(tb: TrialBalance, mapping: list[dict]) -> dict:
     finx = cat_total("Gasto financiero")
 
     pl_struct = []
-    for sec, cats in PL_CATEGORIES.items():
+    for sec, cats in pl_catalog_.items():
         sec_lines = []
         for cat, seg in cats:
             concepts = sorted({k[2] for k in lines if k[1] == cat})

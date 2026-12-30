@@ -24,7 +24,7 @@ npm install
 npm run dev        # http://localhost:5173
 ```
 
-Para probar: busca "Come Verde", reclama el perfil y sube el libro mayor de Odoo.
+Para probar: busca "Come Verde", reclama el perfil y sube su contabilidad en cualquier formato que conozca el Lector.
 Si subes solo 2026, el balance arranca en cero: sube también la historia (ver abajo)
 o una balanza de saldos iniciales.
 
@@ -32,9 +32,9 @@ o una balanza de saldos iniciales.
 
 | Paso | Dónde | IA |
 |---|---|---|
-| Leer libro mayor de Odoo (CSV/XLSX) | `engine/app/ledger.py` | No |
-| Balanza mensual + validaciones de cuadre | `engine/app/trial_balance.py` | No |
-| Mapeo de cuentas al Input | `engine/app/mapping.py` | Opcional (agente) |
+| Reconocer el formato y leer la contabilidad (balanzas, libro mayor y auxiliares de CONTPAQi, Aspel COI, Odoo, QuickBooks, estados por mes) | `engine/app/lector.py` + `engine/agentes/` (Lector de formatos) | No |
+| Balanza mensual + validaciones de cuadre | `engine/app/lector.py`, `engine/app/trial_balance.py` | No |
+| Alta de cliente: categorías de la empresa y mapeo de cada cuenta | `engine/app/alta.py` + `engine/agentes/categorizar.py` | Sí |
 | Modelo: ER, balance, flujo, KPIs | `engine/app/model.py` | No |
 | Exportar el Input para el Excel | `engine/app/export.py` | No |
 | API | `engine/app/main.py` | — |
@@ -42,22 +42,33 @@ o una balanza de saldos iniciales.
 
 **Regla:** la IA interpreta y mapea; las sumas y los cálculos son código.
 
-### Mapeo
+### Los agentes dentro del motor
 
-Para cada cuenta, en orden:
-1. **Memoria**: mapeos que ya hicieron los financieros (`engine/seed/mapping_library.json`,
-   sacado del Input de Come Verde) + lo que confirman los clientes (`storage/library_learned.json`).
-2. **Reglas del código agrupador SAT** (Odoo México lo usa).
-3. **Parecido de nombre** contra la memoria.
-4. **Agente** (si `MONTHLY_AGENT_URL` está configurado) para lo dudoso. Contrato en
-   [`docs/contrato-agente.md`](docs/contrato-agente.md).
+`engine/agentes/` es una copia de los módulos de `agente_monthly` (ver su README). Cuando se corrija un lector o
+el alta en `agente_monthly`, se copia aquí el mismo archivo.
 
-Debajo de 80% de confianza, la cuenta va a la cola de confirmación del cliente.
+**Lector.** Cada archivo que sube el cliente se clasifica hoja por hoja. Si el libro trae un reporte de varios meses
+(libro mayor, auxiliar, base de pólizas, balanzas con un mes por columna) y además balanzas sueltas, se usa la
+lectura en la que cuadran más meses. Se juntan todos los archivos en una balanza mensual (si dos traen el mismo mes,
+gana el último). Si algunos meses no cuadran, se usa el tramo más largo de meses seguidos que cuadran y se avisa
+cuáles quedaron fuera. El libro mayor de Odoo con un archivo de saldos iniciales aparte sigue entrando por el
+lector original (`ledger.py`).
 
-Prueba con Come Verde, **solo con reglas** (sin memoria): 237 de 243 cuentas iguales a
-como las mapearon los financieros; 39 van a revisión; 2 se van con confianza alta pero
-distinto (factoraje y comisiones bancarias → el motor dice "Gasto financiero", los
-financieros pusieron "Otros Ingresos/Gastos").
+**Alta de cliente, sin aprobación.** La IA (Claude Sonnet, `MODELO_MAPA`) define hasta 5 categorías por bloque de
+Ingreso, Costo y Gasto, como en los modelos de los analistas, y asigna cada cuenta siguiendo sus precedentes
+(`engine/agentes/ejemplos/`, un archivo por modelo de analista). Nadie aprueba el mapeo antes de entregar el modelo:
+
+1. El código valida la respuesta: categoría que exista, sección coherente con el tipo de cuenta, depreciación
+   siempre en Otras Cuentas, balance solo con las categorías fijas.
+2. Lo que la IA no contestó o contestó mal va a una **categoría segura** y queda **marcado**: resultados debajo
+   del EBITDA (Otros Ingresos/Gastos, para no distorsionarlo); balance con la categoría de las reglas.
+3. Sin llave de IA, o si la IA falla, se usan las reglas del catálogo fijo y las del agente; lo dudoso queda marcado.
+4. El modelo se arma de una vez si la balanza cuadra. Las cuentas marcadas se ven en `GET /api/workspaces/{id}/alta`
+   para la revisión posterior de un analista; el cliente puede cambiar cualquier categoría y recalcular.
+
+**Candado antes de producción.** En `agente_monthly`, `medir_alta.py` corre el alta con la IA sobre todos los
+clientes que tienen modelo de analista (cada uno sin ver el suyo) y mide cuántas cuentas caen en la misma sección y
+categoría que el analista. Se prende en la página cuando pase la meta acordada.
 
 ### Verificación contra el Excel
 
@@ -111,7 +122,8 @@ El logo sale del sitio web de cada empresa (favicon). Si no tiene sitio, se mues
 - Supabase: auth, storage privado para libros y tablas (`supabase/migrations/0001_init.sql`).
 - Pago real (Stripe / Mercado Pago) en `POST /checkout`.
 - Verificación del reclamo (correo con dominio de la empresa o revisión manual).
-- Más formatos de libros (CONTPAQi, Aspel, XML del SAT).
+- XML del SAT y los formatos que el Lector todavía no lee (ver FORMATOS.md en agente_monthly).
+- Correr `medir_alta.py` con la IA y acordar la meta antes de abrir la página sin aprobación del analista.
 - Benchmarks anónimos por giro en el perfil público.
 - Correos de "reclama tu perfil" desde un dominio aparte de monthly.la.
 
@@ -138,6 +150,14 @@ export SUPABASE_SERVICE_ROLE_KEY=...   # Supabase → Settings → API keys. Nun
 python scripts/scrape_logos.py --limit 200     # prueba
 python scripts/scrape_logos.py --concurrency 25
 ```
+
+### Datos de LinkedIn (vía Monid)
+
+`engine/scripts/enriquecer_linkedin.py` busca en Monid el endpoint de perfiles de empresa de LinkedIn, lo prueba
+con una empresa y luego lo corre por lotes: logo, industria, descripción y tamaño. Solo acepta un perfil si su sitio
+web es el dominio de la empresa (o, sin sitio, si el nombre coincide casi igual). El logo de LinkedIn se copia al
+bucket `logos` y se usa cuando la empresa no tiene uno bueno; la descripción, recortada, solo si no hay una del
+sitio web. Antes de correrlo hay que aplicar `supabase/migrations/0002_linkedin.sql`. Instrucciones en el script.
 
 ### Descripciones ("a qué se dedica")
 

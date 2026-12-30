@@ -1,0 +1,1661 @@
+{
+ "cliente": "Motto 100 y Geo",
+ "giro": "venta de motocicletas, refacciones y taller (dos empresas relacionadas)",
+ "categorias": {
+  "Ingreso": [
+   "Ventas",
+   "Descuentos y devoluciones"
+  ],
+  "Costo": [
+   "Costo de ventas",
+   "Sueldo operativo"
+  ],
+  "Gasto": [
+   "Otros gastos",
+   "Gastos de local",
+   "Gastos de administración",
+   "Marketing",
+   "Sueldo administrativo"
+  ]
+ },
+ "cuentas": [
+  {
+   "seccion": "Ingreso",
+   "codigo": "4100-001-000",
+   "nombre": "VENTAS AL 16%",
+   "categoria": "Ventas",
+   "concepto": null
+  },
+  {
+   "seccion": "Ingreso",
+   "codigo": "4100-002-000",
+   "nombre": "DESCUENTOS Y DEVOLUCIONES I.V.A. AL 16%",
+   "categoria": "Descuentos y devoluciones",
+   "concepto": null
+  },
+  {
+   "seccion": "Ingreso",
+   "codigo": "4100-001-000",
+   "nombre": "VENTAS AL 16%",
+   "categoria": "Ventas",
+   "concepto": null
+  },
+  {
+   "seccion": "Ingreso",
+   "codigo": "4200-001-000",
+   "nombre": "DESCUENTOS Y DEVOLUCIONES I.V.A. AL 16%",
+   "categoria": "Descuentos y devoluciones",
+   "concepto": null
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "5000-001-000",
+   "nombre": "COSTO DE VENTAS",
+   "categoria": "Costo de ventas",
+   "concepto": "COSTO DE VENTAS"
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "6100-043-000",
+   "nombre": "COMBUSTIBLES Y LUBRICANTES",
+   "categoria": "Costo de ventas",
+   "concepto": "COMBUSTIBLES Y LUBRICANTES"
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "6100-049-000",
+   "nombre": "FLETES Y ACARREOS",
+   "categoria": "Costo de ventas",
+   "concepto": "FLETES Y ACARREOS"
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "5000-001-000",
+   "nombre": "COSTO DE VENTAS",
+   "categoria": "Costo de ventas",
+   "concepto": "COSTO DE VENTAS"
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "6100-043-000",
+   "nombre": "COMBUSTIBLES Y LUBRICANTES",
+   "categoria": "Costo de ventas",
+   "concepto": "COMBUSTIBLES Y LUBRICANTES"
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "6100-049-000",
+   "nombre": "FLETES Y ACARREOS",
+   "categoria": "Costo de ventas",
+   "concepto": "FLETES Y ACARREOS"
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "6100-001-000",
+   "nombre": "SUELDOS Y SALARIOS",
+   "categoria": "Sueldo operativo",
+   "concepto": "SUELDOS Y SALARIOS"
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "6100-004-000",
+   "nombre": "COMISIONES",
+   "categoria": "Sueldo operativo",
+   "concepto": "COMISIONES"
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "6100-005-000",
+   "nombre": "BONOS",
+   "categoria": "Sueldo operativo",
+   "concepto": "OTRAS PRESTACIONES"
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "6100-006-000",
+   "nombre": "AGUINALDO",
+   "categoria": "Sueldo operativo",
+   "concepto": "VACACIONES"
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "6100-007-000",
+   "nombre": "VACACIONES",
+   "categoria": "Sueldo operativo",
+   "concepto": "VACACIONES"
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "6100-008-000",
+   "nombre": "PRIMA VACACIONAL",
+   "categoria": "Sueldo operativo",
+   "concepto": "VACACIONES"
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "6100-011-000",
+   "nombre": "OTRAS PRESTACIONES",
+   "categoria": "Sueldo operativo",
+   "concepto": "OTRAS PRESTACIONES"
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "6100-013-000",
+   "nombre": "CURSOS Y BECAS",
+   "categoria": "Sueldo operativo",
+   "concepto": "OTRAS PRESTACIONES"
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "6100-017-000",
+   "nombre": "CUOTA I.M.S.S.",
+   "categoria": "Sueldo operativo",
+   "concepto": "CUOTA I.M.S.S."
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "6100-018-000",
+   "nombre": "APORTACIONES AL SAR",
+   "categoria": "Sueldo operativo",
+   "concepto": "APORTACIONES AL SAR"
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "6100-019-000",
+   "nombre": "APORTACIONES AL INFONAVIT",
+   "categoria": "Sueldo operativo",
+   "concepto": "APORTACIONES AL INFONAVIT"
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "6100-020-000",
+   "nombre": "IMPUESTO SOBRE NOMINA",
+   "categoria": "Sueldo operativo",
+   "concepto": "IMPUESTO SOBRE NOMINA"
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "6100-001-000",
+   "nombre": "SUELDOS Y SALARIOS",
+   "categoria": "Sueldo operativo",
+   "concepto": "SUELDOS Y SALARIOS"
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "6100-004-000",
+   "nombre": "COMISIONES",
+   "categoria": "Sueldo operativo",
+   "concepto": "COMISIONES"
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "6100-006-000",
+   "nombre": "AGUINALDO",
+   "categoria": "Sueldo operativo",
+   "concepto": "AGUINALDO"
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "6100-007-000",
+   "nombre": "VACACIONES",
+   "categoria": "Sueldo operativo",
+   "concepto": "VACACIONES"
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "6100-008-000",
+   "nombre": "PRIMA VACACIONAL",
+   "categoria": "Sueldo operativo",
+   "concepto": "VACACIONES"
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "6100-013-000",
+   "nombre": "CURSOS Y BECAS",
+   "categoria": "Sueldo operativo",
+   "concepto": "SUELDOS Y SALARIOS"
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "6100-015-000",
+   "nombre": "AYUDA DE COMEDOR",
+   "categoria": "Sueldo operativo",
+   "concepto": "OTRAS PRESTACIONES"
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "6100-017-000",
+   "nombre": "CUOTA I.M.S.S.",
+   "categoria": "Sueldo operativo",
+   "concepto": "CUOTA I.M.S.S."
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "6100-018-000",
+   "nombre": "APORTACIONES AL SAR",
+   "categoria": "Sueldo operativo",
+   "concepto": "APORTACIONES AL SAR"
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "6100-019-000",
+   "nombre": "APORTACIONES AL INFONAVIT",
+   "categoria": "Sueldo operativo",
+   "concepto": "APORTACIONES AL INFONAVIT"
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "6100-020-000",
+   "nombre": "IMPUESTO SOBRE NOMINA",
+   "categoria": "Sueldo operativo",
+   "concepto": "OTRAS PRESTACIONES"
+  },
+  {
+   "seccion": "Costo",
+   "codigo": "6100-021-000",
+   "nombre": "DESPENSA Y ART. ASEO PARA OFNA",
+   "categoria": "Sueldo operativo",
+   "concepto": "OTRAS PRESTACIONES"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-021-000",
+   "nombre": "DESPENSA Y ART. ASEO PARA OFNA",
+   "categoria": "Otros gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-022-000",
+   "nombre": "LIMPIEZA",
+   "categoria": "Otros gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-023-000",
+   "nombre": "MANTTO. EQUIPO DE TRANSPORTE",
+   "categoria": "Gastos de local",
+   "concepto": "MANTTO. EQUIPO DE TRANSPORTE"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-024-000",
+   "nombre": "MANTTO. DE EQUIPO COMPUTO",
+   "categoria": "Gastos de local",
+   "concepto": "MANTTO. DE EQUIPO COMPUTO"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-025-000",
+   "nombre": "MANTTO. DE OFICINAS",
+   "categoria": "Gastos de local",
+   "concepto": "MANTTO. DE OFICINAS"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-026-000",
+   "nombre": "SEGUROS Y FIANZAS",
+   "categoria": "Gastos de administración",
+   "concepto": "SEGUROS Y FIANZAS"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-027-000",
+   "nombre": "RENTA DE LOCALES",
+   "categoria": "Gastos de local",
+   "concepto": "RENTA DE LOCALES"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-028-000",
+   "nombre": "RENTA DE EQUIPO",
+   "categoria": "Gastos de local",
+   "concepto": "RENTA DE EQUIPO"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-029-000",
+   "nombre": "PAPELERIA Y ARTICULOS PARA OFICINA",
+   "categoria": "Otros gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-030-000",
+   "nombre": "HONORARIOS PERSONAS MORALES",
+   "categoria": "Otros gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-031-000",
+   "nombre": "HONORARIOS PERSONAS FISICAS",
+   "categoria": "Otros gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-032-000",
+   "nombre": "CUOTAS Y SUSCRIPCIONES",
+   "categoria": "Otros gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-035-000",
+   "nombre": "RECARGOS FISCALES",
+   "categoria": "Otros gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-036-000",
+   "nombre": "AGUA",
+   "categoria": "Otros gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-037-000",
+   "nombre": "OTROS IMPUESTOS Y DERECHOS",
+   "categoria": "Otros gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-038-000",
+   "nombre": "MENSAJERIA",
+   "categoria": "Otros gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-039-000",
+   "nombre": "TELEFONOS",
+   "categoria": "Otros gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-040-000",
+   "nombre": "INTERNET",
+   "categoria": "Otros gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-041-000",
+   "nombre": "ENERGIA ELECTRICA",
+   "categoria": "Gastos de administración",
+   "concepto": "ENERGIA ELECTRICA"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-042-000",
+   "nombre": "VIGILANCIA",
+   "categoria": "Otros gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-045-000",
+   "nombre": "PASAJES Y TRANSPORTES LOCALES",
+   "categoria": "Otros gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-046-000",
+   "nombre": "HOSPEDAJE",
+   "categoria": "Otros gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-047-000",
+   "nombre": "ALIMENTACION",
+   "categoria": "Otros gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-048-000",
+   "nombre": "OTROS GASTOS DE VIAJE",
+   "categoria": "Otros gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-050-000",
+   "nombre": "PUBLICIDAD",
+   "categoria": "Marketing",
+   "concepto": "PUBLICIDAD"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-051-000",
+   "nombre": "ARTICULOS PROMOCIONALES",
+   "categoria": "Otros gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-052-000",
+   "nombre": "COMIDAS CON EL PERSONAL",
+   "categoria": "Otros gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-055-000",
+   "nombre": "NO DEDUCIBLES",
+   "categoria": "Otros gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-056-000",
+   "nombre": "OTROS GASTOS DE VENTA",
+   "categoria": "Otros gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-057-000",
+   "nombre": "SOFTWARE Y LICENCIAS",
+   "categoria": "Gastos de administración",
+   "concepto": "SOFTWARE Y LICENCIAS"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-058-000",
+   "nombre": "CONSUMIBLES PARA TALLER",
+   "categoria": "Gastos de administración",
+   "concepto": "CONSUMIBLES PARA TALLER"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-059-000",
+   "nombre": "UNIFORMES",
+   "categoria": "Otros gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-062-000",
+   "nombre": "ARRENDAMIENTO DE VEHICULOS",
+   "categoria": "Gastos de local",
+   "concepto": "ARRENDAMIENTO DE VEHICULOS"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-063-000",
+   "nombre": "CASETAS",
+   "categoria": "Otros gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-064-000",
+   "nombre": "TRABAJOS EN OTROS TALLERES",
+   "categoria": "Otros gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6200-001-000",
+   "nombre": "SUELDOS Y SALARIOS",
+   "categoria": "Sueldo administrativo",
+   "concepto": "SUELDOS Y SALARIOS"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6200-005-000",
+   "nombre": "AGUINALDO",
+   "categoria": "Sueldo administrativo",
+   "concepto": "AGUINALDO"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6200-006-000",
+   "nombre": "VACACIONES",
+   "categoria": "Sueldo administrativo",
+   "concepto": "VACACIONES"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6200-007-000",
+   "nombre": "PRIMA VACACIONAL",
+   "categoria": "Sueldo administrativo",
+   "concepto": "VACACIONES"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6200-016-000",
+   "nombre": "CUOTA I.M.S.S.",
+   "categoria": "Sueldo administrativo",
+   "concepto": "CUOTA I.M.S.S."
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6200-017-000",
+   "nombre": "APORTACIONES AL SAR",
+   "categoria": "Sueldo administrativo",
+   "concepto": "APORTACIONES AL SAR"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6200-018-000",
+   "nombre": "APORTACIONES AL INFONAVIT",
+   "categoria": "Sueldo administrativo",
+   "concepto": "APORTACIONES AL INFONAVIT"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6200-019-000",
+   "nombre": "IMPUESTO SOBRE NOMINA",
+   "categoria": "Sueldo administrativo",
+   "concepto": "IMPUESTO SOBRE NOMINA"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6200-020-000",
+   "nombre": "DESPENSA Y ART. ASEO PARA OFNA",
+   "categoria": "Sueldo administrativo",
+   "concepto": "DESPENSA Y ART. ASEO PARA OFNA"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6200-023-000",
+   "nombre": "MANTTO. DE EQUIPO COMPUTO",
+   "categoria": "Gastos de local",
+   "concepto": "MANTTO. DE EQUIPO COMPUTO"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6200-024-000",
+   "nombre": "MANTTO. DE OFICINAS",
+   "categoria": "Gastos de local",
+   "concepto": "MANTTO. DE OFICINAS"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6200-027-000",
+   "nombre": "RENTA DE EQUIPO",
+   "categoria": "Gastos de local",
+   "concepto": "RENTA DE EQUIPO"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6200-028-000",
+   "nombre": "PAPELERIA Y ARTICULOS PARA OFICINA",
+   "categoria": "Otros gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6200-030-000",
+   "nombre": "HONORARIOS PERSONAS FISICAS",
+   "categoria": "Gastos de administración",
+   "concepto": "HONORARIOS PERSONAS FISICAS"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6200-039-000",
+   "nombre": "INTERNET",
+   "categoria": "Gastos de administración",
+   "concepto": "INTERNET"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6200-040-000",
+   "nombre": "ENERGIA ELECTRICA",
+   "categoria": "Gastos de administración",
+   "concepto": "ENERGIA ELECTRICA"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6200-042-000",
+   "nombre": "COMBUSTIBLES Y LUBRICANTES",
+   "categoria": "Gastos de administración",
+   "concepto": "OTROS"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6200-049-000",
+   "nombre": "PUBLICIDAD",
+   "categoria": "Marketing",
+   "concepto": "PUBLICIDAD"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6200-051-000",
+   "nombre": "COMIDAS CON EL PERSONAL",
+   "categoria": "Otros gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6200-055-000",
+   "nombre": "OTROS GASTOS DE ADMINISTRACION",
+   "categoria": "Otros gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6200-057-000",
+   "nombre": "UNIFORMES",
+   "categoria": "Otros gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6500-001-000",
+   "nombre": "MANTENIMIENTO DE OFICINAS",
+   "categoria": "Gastos de local",
+   "concepto": "MANTTO. DE OFICINAS"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-022-000",
+   "nombre": "LIMPIEZA",
+   "categoria": "Otros gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-024-000",
+   "nombre": "MANTTO. DE EQUIPO COMPUTO",
+   "categoria": "Gastos de local",
+   "concepto": "MANTTO. DE EQUIPO COMPUTO"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-025-000",
+   "nombre": "MANTTO. DE OFICINAS",
+   "categoria": "Gastos de local",
+   "concepto": "MANTTO. DE OFICINAS"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-026-000",
+   "nombre": "SEGUROS Y FIANZAS",
+   "categoria": "Gastos de administración",
+   "concepto": "SEGUROS Y FIANZAS"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-027-000",
+   "nombre": "RENTA DE LOCALES",
+   "categoria": "Gastos de local",
+   "concepto": "RENTA DE LOCALES"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-028-000",
+   "nombre": "RENTA DE EQUIPO",
+   "categoria": "Gastos de local",
+   "concepto": "RENTA DE EQUIPO"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-029-000",
+   "nombre": "PAPELERIA Y ARTICULOS PARA OFICINA",
+   "categoria": "Otros gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-031-000",
+   "nombre": "HONORARIOS PERSONAS FISICAS",
+   "categoria": "Gastos de administración",
+   "concepto": "HONORARIOS PERSONAS FISICAS"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-032-000",
+   "nombre": "CUOTAS Y SUSCRIPCIONES",
+   "categoria": "Gastos de administración",
+   "concepto": "OTROS"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-035-000",
+   "nombre": "RECARGOS FISCALES",
+   "categoria": "Otros gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-036-000",
+   "nombre": "AGUA",
+   "categoria": "Otros gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-037-000",
+   "nombre": "OTROS IMPUESTOS Y DERECHOS",
+   "categoria": "Otros gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-038-000",
+   "nombre": "MENSAJERIA",
+   "categoria": "Otros gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-039-000",
+   "nombre": "TELEFONOS",
+   "categoria": "Otros gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-040-000",
+   "nombre": "INTERNET",
+   "categoria": "Otros gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-041-000",
+   "nombre": "ENERGIA ELECTRICA",
+   "categoria": "Otros gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-042-000",
+   "nombre": "VIGILANCIA",
+   "categoria": "Gastos de administración",
+   "concepto": "OTROS"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-044-000",
+   "nombre": "BOLETOS DE AVION",
+   "categoria": "Otros gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-045-000",
+   "nombre": "PASAJES Y TRANSPORTES LOCALES",
+   "categoria": "Otros gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-046-000",
+   "nombre": "HOSPEDAJE",
+   "categoria": "Otros gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-047-000",
+   "nombre": "ALIMENTACION",
+   "categoria": "Otros gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-048-000",
+   "nombre": "OTROS GASTOS DE VIAJE",
+   "categoria": "Otros gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-050-000",
+   "nombre": "PUBLICIDAD",
+   "categoria": "Marketing",
+   "concepto": "PUBLICIDAD"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-054-000",
+   "nombre": "GASTOS DE FIN DE AÑO",
+   "categoria": "Otros gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-055-000",
+   "nombre": "NO DEDUCIBLES",
+   "categoria": "Otros gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-056-000",
+   "nombre": "OTROS GASTOS DE VENTA",
+   "categoria": "Otros gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-057-000",
+   "nombre": "SOFTWARE Y LICENCIAS",
+   "categoria": "Gastos de administración",
+   "concepto": "SOFTWARE Y LICENCIAS"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-058-000",
+   "nombre": "CONSUMIBLES PARA TALLER",
+   "categoria": "Gastos de administración",
+   "concepto": "CONSUMIBLES PARA TALLER"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-059-000",
+   "nombre": "UNIFORMES",
+   "categoria": "Otros gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-060-000",
+   "nombre": "SOFTWARE Y LICENCIAS",
+   "categoria": "Gastos de administración",
+   "concepto": "SOFTWARE Y LICENCIAS"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-061-000",
+   "nombre": "UNIFORMES",
+   "categoria": "Otros gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6100-062-000",
+   "nombre": "ARRENDAMIENTO DE VEHICULOS",
+   "categoria": "Gastos de local",
+   "concepto": "ARRENDAMIENTO DE VEHICULOS"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6200-001-000",
+   "nombre": "SUELDOS Y SALARIOS",
+   "categoria": "Sueldo administrativo",
+   "concepto": "Depreciación"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6200-016-000",
+   "nombre": "CUOTA I.M.S.S.",
+   "categoria": "Sueldo administrativo",
+   "concepto": "SUELDOS Y SALARIOS"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6200-017-000",
+   "nombre": "APORTACIONES AL SAR",
+   "categoria": "Sueldo administrativo",
+   "concepto": "APORTACIONES AL SAR"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6200-018-000",
+   "nombre": "APORTACIONES AL INFONAVIT",
+   "categoria": "Sueldo administrativo",
+   "concepto": "APORTACIONES AL INFONAVIT"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6200-019-000",
+   "nombre": "IMPUESTO SOBRE NOMINA",
+   "categoria": "Sueldo administrativo",
+   "concepto": "IMPUESTO SOBRE NOMINA"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6200-028-000",
+   "nombre": "PAPELERIA Y ARTICULOS PARA OFICINA",
+   "categoria": "Otros gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6200-046-000",
+   "nombre": "ALIMENTACION",
+   "categoria": "Otros gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6500-001-000",
+   "nombre": "MANTENIMIENTO DE OFICINAS",
+   "categoria": "Gastos de local",
+   "concepto": "MANTTO. DE OFICINAS"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6500-002-000",
+   "nombre": "RENTA DE LOCALES",
+   "categoria": "Gastos de local",
+   "concepto": "RENTA DE LOCALES"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6500-003-000",
+   "nombre": "RENTA DE EQUIPO",
+   "categoria": "Gastos de local",
+   "concepto": "RENTA DE EQUIPO"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6500-004-000",
+   "nombre": "EQUIPO DE SEGURIDAD Y VIGILANCIA",
+   "categoria": "Otros gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6500-005-000",
+   "nombre": "PUBLICIDAD",
+   "categoria": "Marketing",
+   "concepto": "PUBLICIDAD"
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6500-007-000",
+   "nombre": "OTROS GASTOS DE OPERACION",
+   "categoria": "Otros gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Gasto",
+   "codigo": "6500-008-000",
+   "nombre": "MANTTO EQUIPO COMPUTO",
+   "categoria": "Gastos de local",
+   "concepto": "MANTTO. DE EQUIPO COMPUTO"
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": "6300-002-000",
+   "nombre": "DEPRECIACION EQUIPO DE TRANSPORTE",
+   "categoria": "Depreciación",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": "6300-003-000",
+   "nombre": "DEPRECIACION EQUIPO DE COMPUTO",
+   "categoria": "Depreciación",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": "6300-004-000",
+   "nombre": "DEPRECIACION DE EQUIPO DE OFICINA",
+   "categoria": "Depreciación",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": "6300-008-000",
+   "nombre": "DEPRECACION DE EQUIO DE SEG Y VIGILANCIA",
+   "categoria": "Depreciación",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": "6300-009-000",
+   "nombre": "DEPRECIACION DE EQUIPO DE COMUNICACION",
+   "categoria": "Depreciación",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": "6300-010-000",
+   "nombre": "DEPRECIACION DE MAQUINAS Y EQ DE TALLER",
+   "categoria": "Depreciación",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": "6400-001-000",
+   "nombre": "AMORTIZACION DE PATENTES Y MARCAS",
+   "categoria": "Depreciación",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": "6400-002-000",
+   "nombre": "AMORTIZACION DE GASTOS DE INSTALACION",
+   "categoria": "Depreciación",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": "6400-003-000",
+   "nombre": "AMORTIZACION DE OTROS GASTOS DIFERIDOS",
+   "categoria": "Depreciación",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": "7100-004-000",
+   "nombre": "OTROS PRODUCTOS FINANCIEROS",
+   "categoria": "Otros ingresos/gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": "7200-004-000",
+   "nombre": "COMISIONES BANCARIAS",
+   "categoria": "Intereses",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": "7200-005-000",
+   "nombre": "INTERESES MORATORIOS",
+   "categoria": "Intereses",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": "7200-006-000",
+   "nombre": "INTERESES PAGADOS A PERSONAS MORALES",
+   "categoria": "Intereses",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": "7300-002-000",
+   "nombre": "OTROS PRODUCTOS",
+   "categoria": "Otros ingresos/gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": "6300-003-000",
+   "nombre": "DEPRECIACION EQUIPO DE COMPUTO",
+   "categoria": "Depreciación",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": "6300-004-000",
+   "nombre": "DEPRECIACION DE EQUIPO DE OFICINA",
+   "categoria": "Depreciación",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": "6300-005-000",
+   "nombre": "DEPRECIACION DE MAQUINARIA Y EQUIPO",
+   "categoria": "Depreciación",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": "7200-001-000",
+   "nombre": "INTERESES BANCARIOS A CARGO",
+   "categoria": "Intereses",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": "7100-002-000",
+   "nombre": "INTERESES COBRADOS A CLIENTES",
+   "categoria": "Intereses",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": "7200-003-000",
+   "nombre": "COMISION POR APERTURA DE CREDITOS",
+   "categoria": "Intereses",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": "7200-004-000",
+   "nombre": "COMISIONES BANCARIAS",
+   "categoria": "Intereses",
+   "concepto": null
+  },
+  {
+   "seccion": "Otras Cuentas",
+   "codigo": "7300-002-000",
+   "nombre": "OTROS PRODUCTOS",
+   "categoria": "Otros ingresos/gastos",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "1110-000-000",
+   "nombre": "FONDO FIJO DE CAJA",
+   "categoria": "Efectivo y bancos",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "1120-000-000",
+   "nombre": "BANCOS",
+   "categoria": "Efectivo y bancos",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "1140-000-000",
+   "nombre": "INVERSIONES EN VALORES",
+   "categoria": "Inversiones temporales",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "1150-000-000",
+   "nombre": "CLIENTES",
+   "categoria": "Clientes",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "1155-000-000",
+   "nombre": "ESTIMACION DE CUENTAS INCOBRABLES",
+   "categoria": "Cuentas por cobrar",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "1160-000-000",
+   "nombre": "DOCUMENTOS POR COBRAR",
+   "categoria": "Cuentas por cobrar",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "1170-000-000",
+   "nombre": "DEUDORES DIVERSOS",
+   "categoria": "Cuentas por cobrar",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "1180-000-000",
+   "nombre": "IMPUESTOS A FAVOR",
+   "categoria": "Impuestos por cobrar",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "1190-000-000",
+   "nombre": "INVENTARIOS",
+   "categoria": "Inventario",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "1200-000-000",
+   "nombre": "IMPUESTOS ACREDITABLES",
+   "categoria": "Impuestos por cobrar",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "1201-000-000",
+   "nombre": "IMPUESTOS POR ACREDITAR",
+   "categoria": "Impuestos por cobrar",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "1210-000-000",
+   "nombre": "PAGOS ANTICIPADOS",
+   "categoria": "Pagos anticipados",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "1215-000-000",
+   "nombre": "ANTICIPOS A PROVEEDORES",
+   "categoria": "Pagos anticipados",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "1220-000-000",
+   "nombre": "ANTICIPOS DE IMPUESTOS",
+   "categoria": "Pagos anticipados",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "1310-000-000",
+   "nombre": "PROPIEDADES PLANTA Y EQUIPO",
+   "categoria": "Activos fijos",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "1360-000-000",
+   "nombre": "DEPRECIACION",
+   "categoria": "Depreciación acumulada",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "1410-000-000",
+   "nombre": "PATENTES Y MARCAS",
+   "categoria": "Activos intangibles",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "1420-000-000",
+   "nombre": "GASTOS DE INSTALACION",
+   "categoria": "Otros activos LP",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "1440-000-000",
+   "nombre": "OTROS GASTOS Y CARGOS DIFERIDOS",
+   "categoria": "Otros activos LP",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "1460-000-000",
+   "nombre": "AMORTIZACION DE GASTOS DIFERIDOS",
+   "categoria": "Amortización acumulada",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "1470-000-000",
+   "nombre": "DEPOSITOS EN GARANTIA",
+   "categoria": "Otros activos LP",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "1110-000-000",
+   "nombre": "FONDO FIJO DE CAJA",
+   "categoria": "Efectivo y bancos",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "1120-000-000",
+   "nombre": "BANCOS",
+   "categoria": "Efectivo y bancos",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "1140-000-000",
+   "nombre": "INVERSIONES EN VALORES",
+   "categoria": "Inversiones temporales",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "1150-000-000",
+   "nombre": "CLIENTES",
+   "categoria": "Clientes",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "1170-000-000",
+   "nombre": "DEUDORES DIVERSOS",
+   "categoria": "Cuentas por cobrar",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "1180-000-000",
+   "nombre": "IMPUESTOS A FAVOR",
+   "categoria": "Impuestos por cobrar",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "1190-000-000",
+   "nombre": "INVENTARIOS",
+   "categoria": "Inventario",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "1200-000-000",
+   "nombre": "IMPUESTOS ACREDITABLES",
+   "categoria": "Impuestos por cobrar",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "1201-000-000",
+   "nombre": "IMPUESTOS POR ACREDITAR",
+   "categoria": "Impuestos por cobrar",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "1210-000-000",
+   "nombre": "PAGOS ANTICIPADOS",
+   "categoria": "Pagos anticipados",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "1215-000-000",
+   "nombre": "ANTICIPOS A PROVEEDORES",
+   "categoria": "Pagos anticipados",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "1220-000-000",
+   "nombre": "ANTICIPOS DE IMPUESTOS",
+   "categoria": "Pagos anticipados",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "1310-000-000",
+   "nombre": "PROPIEDADES PLANTA Y EQUIPO",
+   "categoria": "Activos fijos",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "1360-000-000",
+   "nombre": "DEPRECIACION",
+   "categoria": "Depreciación acumulada",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "1470-000-000",
+   "nombre": "DEPOSITOS EN GARANTIA",
+   "categoria": "Otros activos LP",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "1170-003-061",
+   "nombre": "GEOMOTTOS",
+   "categoria": "Clientes",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "1150-004-862",
+   "nombre": "GEOMOTTOS",
+   "categoria": "Clientes",
+   "concepto": null
+  },
+  {
+   "seccion": "Activo",
+   "codigo": "1170-003-006",
+   "nombre": "GRUPO MOTTO CIEN",
+   "categoria": "Cuentas por cobrar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "2110-000-000",
+   "nombre": "PROVEEDORES",
+   "categoria": "Proveedores",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "2120-000-000",
+   "nombre": "ACREEDORES DIVERSOS",
+   "categoria": "Cuentas por pagar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "2130-000-000",
+   "nombre": "DOCUMENTOS POR PAGAR",
+   "categoria": "Cuentas por pagar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "2140-000-000",
+   "nombre": "IMPUESTOS Y DERECHOS POR PAGAR",
+   "categoria": "Impuestos por pagar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "2145-000-000",
+   "nombre": "PTU POR PAGAR",
+   "categoria": "Impuestos por pagar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "2150-000-000",
+   "nombre": "IMPUESTOS Y CONTRIBUCIONES RETENIDOS",
+   "categoria": "Impuestos por pagar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "2160-000-000",
+   "nombre": "PROVISION DE NOMINA",
+   "categoria": "Otros pasivos LP",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "2170-000-000",
+   "nombre": "PROVISION DE CONTRIBUCIONES POR PAGAR",
+   "categoria": "Otros pasivos LP",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "2180-000-000",
+   "nombre": "IMPUESTOS TRASLADADOS COBRADOS",
+   "categoria": "Impuestos por pagar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "2181-000-000",
+   "nombre": "IMPUESTOS TRASLADADOS POR COBRAR",
+   "categoria": "Impuestos por pagar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "2190-000-000",
+   "nombre": "ANTICIPOS DE CLIENTES",
+   "categoria": "Cobros anticipados",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "2200-000-000",
+   "nombre": "CREDITOS HIPOTECARIOS",
+   "categoria": "Otros pasivos LP",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "2220-000-000",
+   "nombre": "ACREEDORES DIVERSOS A LARGO PLAZO",
+   "categoria": "Deuda largo plazo",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "2240-000-000",
+   "nombre": "DOCUMENTOS POR PAGAR A LARGO PLAZO",
+   "categoria": "Otros pasivos LP",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "3100-000-000",
+   "nombre": "CAPITAL SOCIAL",
+   "categoria": "Capital de accionistas",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "3200-000-000",
+   "nombre": "RESERVA LEGAL",
+   "categoria": "Capital de accionistas",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "3210-000-000",
+   "nombre": "RESERVA PARA REINVERSION",
+   "categoria": "Capital de accionistas",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "3300-000-000",
+   "nombre": "RESULTADO DE EJERCICIOS ANTERIORES",
+   "categoria": "Utilidades retenidas",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "3400-000-000",
+   "nombre": "RESULTADO DEL EJERCICIO",
+   "categoria": "Utilidades retenidas",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "2110-000-000",
+   "nombre": "PROVEEDORES",
+   "categoria": "Proveedores",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "2120-000-000",
+   "nombre": "ACREEDORES DIVERSOS",
+   "categoria": "Cuentas por pagar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "2140-000-000",
+   "nombre": "IMPUESTOS Y DERECHOS POR PAGAR",
+   "categoria": "Impuestos por pagar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "2145-000-000",
+   "nombre": "PTU POR PAGAR",
+   "categoria": "Impuestos por pagar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "2150-000-000",
+   "nombre": "IMPUESTOS Y CONTRIBUCIONES RETENIDOS",
+   "categoria": "Impuestos por pagar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "2180-000-000",
+   "nombre": "IMPUESTOS TRASLADADOS COBRADOS",
+   "categoria": "Impuestos por pagar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "2181-000-000",
+   "nombre": "IMPUESTOS TRASLADADOS POR COBRAR",
+   "categoria": "Impuestos por pagar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "2190-000-000",
+   "nombre": "ANTICIPOS DE CLIENTES",
+   "categoria": "Cobros anticipados",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "2220-000-000",
+   "nombre": "ACREEDORES DIVERSOS A LARGO PLAZO",
+   "categoria": "Deuda largo plazo",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "2240-000-000",
+   "nombre": "DOCUMENTOS POR PAGAR A LARGO PLAZO",
+   "categoria": "Otros pasivos LP",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "3100-000-000",
+   "nombre": "CAPITAL SOCIAL",
+   "categoria": "Capital de accionistas",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "3300-000-000",
+   "nombre": "RESULTADO DE EJERCICIOS ANTERIORES",
+   "categoria": "Utilidades retenidas",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "2220-001-000",
+   "nombre": "GRUPO MOTTOCIEN",
+   "categoria": "Proveedores",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "2110-002-000",
+   "nombre": "GRUPO MOTTOCIEN",
+   "categoria": "Proveedores",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": "2120-051-000",
+   "nombre": "GEOMOTTOS",
+   "categoria": "Cuentas por pagar",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": null,
+   "nombre": "Cuadre",
+   "categoria": "Utilidades retenidas",
+   "concepto": null
+  },
+  {
+   "seccion": "Pasivo y Capital",
+   "codigo": null,
+   "nombre": "Utilidad ejercicios anteriores (limpieza)",
+   "categoria": "Utilidades retenidas",
+   "concepto": null
+  }
+ ]
+}
